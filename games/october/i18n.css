@@ -1,0 +1,5 @@
+/* Allow the longer translated brand and all five languages to wrap naturally. */
+.page-header{height:auto;min-height:72px;padding:14px 0}
+.page-header .brand{min-width:0}
+.page-header .languages{flex-shrink:0}
+@media(max-width:600px){.page-header{min-height:62px;padding:10px 0}}

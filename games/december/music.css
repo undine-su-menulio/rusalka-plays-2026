@@ -1,0 +1,6 @@
+.round-actions{display:grid;gap:9px}
+.round-actions .primary-button{padding:8px 12px}
+.secondary-button{background:#f0e9de;color:#743d33;border-color:#b78c7d}
+.secondary-button:hover:not(:disabled){background:#e5d9cb}
+#end-screen #song-progress{font-size:var(--type-detail,13px);line-height:1.5}
+#pause-screen #audio-error{font-size:13px;color:#8c2933;line-height:1.5}

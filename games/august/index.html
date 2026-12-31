@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3ecdd">
+  <meta name="description" content="Август. Собери керамическое панно из расписных плиток: поворачивай, отзеркаливай и находи место каждому фрагменту.">
+  <title>Август · Расписной август</title>
+  <link rel="icon" href="assets/prepared/1/8x6/0.webp">
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="chrome.css?v=11">
+  <link rel="stylesheet" href="workshop.css?v=9">
+  <link rel="stylesheet" href="finish.css?v=1">
+  <script src="data.js?v=8" defer></script>
+  <script src="engine.js?v=9" defer></script>
+  <script src="export.js?v=4" defer></script>
+  <script src="game.js?v=22" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html"><span aria-hidden="true">✧</span><span>2026 год Русалки с Луны</span></a>
+      <span class="chapter">08 / 12 · АВГУСТ</span>
+    </header>
+    <main class="game-shell">
+      <section id="welcome-screen" class="welcome-screen" aria-labelledby="welcome-title">
+        <div class="panel welcome-panel">
+          <span class="eyebrow">АВГУСТ · МАСТЕРСКАЯ МАЙОЛИКИ</span>
+          <div class="ornament" aria-hidden="true">✧</div>
+          <h1 id="welcome-title">Расписной <br><em>август</em></h1>
+          <p class="lead">Из вороха расписных плиток — целая история.</p>
+          <div class="instructions"><p>Майолика — расписная керамика. Собери цельное панно: найди для каждого фрагмента нужное место и верный ракурс.</p></div>
+          <div class="welcome-controls"><strong>Как управлять</strong><span>Перетащи плитку на поле или нажми на неё, а затем на клетку. <span class="control-example"><kbd aria-label="Кнопка поворота">↻</kbd> — повернуть</span>, <span class="control-example"><kbd aria-label="Кнопка отзеркаливания">↔</kbd> — отзеркалить</span>. Верная плитка засветится зелёным и закрепится.</span></div>
+          <button class="primary" id="welcome-start">К игре →</button>
+        </div>
+      </section>
+      <section id="gallery" aria-labelledby="title" hidden>
+        <button class="text-button" id="gallery-home">← На главный экран</button>
+        <div class="intro">
+          <div><p class="eyebrow">АВГУСТ · МАСТЕРСКАЯ МАЙОЛИКИ</p><h1 id="title">Расписной <em>август</em></h1></div>
+          <p class="intro-copy">Из вороха расписных плиток — целая история.<br>Поворачивай, отзеркаливай, собирай картину.</p>
+        </div>
+        <div class="gallery-heading"><h2>Выбери панно</h2></div>
+        <div id="artworks" class="artworks"></div>
+        <div class="gallery-bottom"><p>Без спешки. Без таймера. Просто собирай красоту.</p><button class="text-button" id="rules-open">Как играть ↗</button></div>
+      </section>
+
+      <section id="workshop" hidden aria-labelledby="art-title">
+        <div class="workshop-heading">
+          <button id="back" class="text-button">← Все панно</button>
+          <div class="workshop-title"><p class="eyebrow">НА ТВОЁМ РАБОЧЕМ СТОЛЕ</p><h1 id="art-title" tabindex="-1"></h1></div>
+          <div class="top-actions"><button id="reference-open" class="secondary" aria-expanded="false" aria-controls="reference-peek">Подсмотреть картинку</button><button id="reset-open" class="secondary">Сбросить</button><button id="game-rules" class="icon-button" aria-label="Как играть">?</button><button id="pause" class="icon-button" aria-label="Пауза" title="Пауза — Escape или P">Ⅱ</button></div>
+        </div>
+        <section id="workshop-controls" class="workshop-controls" aria-label="Управление плитками">
+          <div class="tools">
+            <div id="preview" class="preview" aria-hidden="true"><span>✧</span></div>
+            <div class="tool-buttons"><span id="selection-label">Выбери плитку</span>
+              <div><button id="rotate" class="tool-button" aria-label="Повернуть выбранную плитку на 90° по часовой стрелке" title="Повернуть (R)" disabled>↻ <span>Повернуть</span></button><button id="flip" class="tool-button" aria-label="Отзеркалить выбранную плитку по горизонтали" title="Отзеркалить (F)" disabled>↔ <span>Отзеркалить</span></button><button id="return" class="secondary" disabled>Вернуть в россыпь ↓</button></div>
+            </div>
+          </div>
+          <div id="result-actions" class="result-actions" hidden><button id="export-open" class="primary download-button" hidden disabled>Скачать картинку ↓</button><button id="admire-next" class="secondary" hidden>Следующее панно →</button></div>
+          <div class="selection-controls"><button id="multi-select" class="secondary" aria-pressed="false">Выбрать несколько</button><button id="selection-move" class="secondary" aria-pressed="false" disabled>Перенести выбранное</button><button id="selection-clear" class="secondary" disabled>Снять выбор</button><p id="selection-hint">Для группы: Shift/Ctrl + клик или «Выбрать несколько».</p></div>
+        </section>
+        <aside class="tray-panel" aria-label="Россыпь плиток">
+          <div class="panel-heading"><h2>Россыпь плиток</h2><span id="tray-count"></span></div>
+          <p class="tray-hint">Выбери плитку, затем клетку на холсте.<br>Или просто перетащи.</p>
+          <div class="tray-actions"><span>Найди продолжение рисунка</span><button id="shuffle" class="text-button small">Перемешать ↝</button></div>
+          <div id="tray" class="tray" role="group" aria-label="Доступные плитки; сюда можно вернуть незакреплённую плитку"></div>
+        </aside>
+        <div class="workbench">
+          <section class="canvas-panel" aria-label="Поле для сборки">
+            <div class="panel-heading"><span id="grid-label"></span><span id="progress-label"></span></div>
+            <div id="board" class="board" role="group" aria-label="Холст: выбери клетку для плитки"></div>
+            <div class="progress-track"><div id="progress-fill"></div></div>
+            <p id="board-caption" class="board-caption">У каждого фрагмента есть своё место.</p>
+          </section>
+          <section id="reference-peek" class="reference-peek reference-panel" aria-label="Цельная картинка для сверки" hidden><div class="panel-heading"><h2>Цельная картинка</h2><button id="reference-large" class="text-button small" aria-label="Увеличить оригинал" title="Открыть оригинал крупнее"><span class="reference-enlarge-label">Увеличить </span>↗</button></div><div class="reference-art"><img id="peek-image" alt="Собранное панно — подсказка для сверки"></div></section>
+        </div>
+        <div class="workshop-footer"><span id="save-status">Прогресс сохраняется на этом устройстве</span><button id="restart" class="text-button">Сбросить панно</button></div>
+        <section id="completion" class="completion" hidden aria-labelledby="completion-title"><svg class="maiolica-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true"><defs><g id="maiolica-tile"><rect x="2" y="2" width="28" height="28" rx="3" fill="#fffaf0" stroke="currentColor" stroke-width="2"/><path d="M6 16Q16 13 16 6Q19 16 26 16Q16 19 16 26Q13 16 6 16Z" fill="currentColor"/><circle cx="16" cy="16" r="3" fill="#b77b25"/></g></defs><use href="#maiolica-tile"/><use href="#maiolica-tile" x="32"/><use href="#maiolica-tile" y="32"/><use href="#maiolica-tile" x="32" y="32"/></svg><div><p class="eyebrow">ВСЕ КУСОЧКИ НА СВОИХ МЕСТАХ</p><h2 id="completion-title">Вот и целая история.</h2><p>Пусть это маленькое лето останется с тобой.</p></div><button id="next-art" class="primary">Следующее панно →</button><button id="complete-gallery" class="secondary">Все панно</button></section>
+      </section>
+      <p id="notice" class="notice" role="status" hidden></p>
+      <p id="live" class="sr-only" aria-live="polite" aria-atomic="true"></p>
+    </main>
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span aria-hidden="true">•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span aria-hidden="true">•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </div>
+
+  <dialog id="rules-dialog" aria-labelledby="rules-title">
+    <button class="dialog-close icon-button" data-close aria-label="Закрыть">×</button>
+    <p class="eyebrow">МАСТЕРСКАЯ МАЙОЛИКИ</p><h2 id="rules-title">Собирай не спеша</h2>
+    <ol class="rules-list">
+      <li>Выбери панно и размер сетки. Все плитки в россыпи — части выбранной картинки.</li>
+      <li>Перетащи плитку на холст или нажми на плитку в россыпи, а затем на нужную клетку. После установки, переноса, поворота и возврата в россыпь выделение сохраняется.</li>
+      <li>Поверни выбранную плитку кнопкой ↻ или отзеркаль по горизонтали кнопкой ↔. Это можно сделать и до, и после размещения.</li>
+      <li>Когда место и ракурс совпадут, плитка засветится зелёным на две секунды и закрепится.</li>
+      <li>Чтобы передвинуть плитку с поля, перетащи её или выбери и нажми «Перенести выбранное», затем клетку. Без этой команды клик по пустой клетке или вне поля просто снимает выбор.</li>
+      <li>Для группы используй Shift/Ctrl/Cmd + клик или включи «Выбрать несколько». Выбирай плитки либо с поля, либо из россыпи. Перетащи выделенную группу или нажми «Перенести выбранное», затем клетку для первой выбранной плитки.</li>
+      <li>Группа с поля сохраняет взаимное расположение. Из россыпи плитки размещаются подряд по строкам в порядке выбора. Вытеснённые группой незакреплённые плитки возвращаются в россыпь. Если группа выходит за край или задевает закреплённую плитку, весь перенос отменяется.</li>
+      <li>Россыпь плиток расположена над полем и образцом: листай её горизонтально. Меню, поле и цельная картинка помещаются в одном окне; в низком горизонтальном окне меню находится справа. Поле и образец всегда рядом. «Скрыть картинку» убирает образец, а «Подсмотреть картинку» возвращает. Стрелка ↗ открывает его крупнее. Скачать картинку можно после полной сборки.</li>
+    </ol>
+    <p>С клавиатуры: Tab и Enter — выбор, R — повернуть, F — отзеркалить, Delete — вернуть выбранное в россыпь, P — пауза. Повернуть и отзеркалить можно одну плитку. Escape снимает выбор, а без выбранной плитки открывает паузу.</p>
+    <p class="muted">Прогресс каждого панно и каждой сетки сохраняется отдельно на этом устройстве, если браузер разрешает сохранение.</p>
+    <button class="primary" data-close>Всё понятно</button>
+  </dialog>
+  <dialog id="reference-dialog" class="reference-dialog" aria-labelledby="reference-title"><button class="dialog-close icon-button" data-close aria-label="Закрыть образец">×</button><p class="eyebrow">ОБРАЗЕЦ</p><h2 id="reference-title"></h2><img id="reference-image" alt="Цельное панно — образец для сборки"><button class="primary" data-close>Вернуться к плиткам</button></dialog>
+  <dialog id="restart-dialog" aria-labelledby="restart-title"><p class="eyebrow">НОВАЯ РОССЫПЬ</p><h2 id="restart-title">Сбросить сборку этого панно?</h2><p>Все плитки вернутся в россыпь, снова перемешаются и перевернутся. Прогресс только этой сетки будет сброшен; остальные панно сохранятся.</p><div class="dialog-actions"><button class="secondary" data-close>Продолжить сборку</button><button id="restart-confirm" class="primary">Сбросить</button></div></dialog>
+  <dialog id="pause-dialog" class="monthly-dialog" aria-labelledby="pause-title"><section class="panel"><span class="eyebrow">НЕБОЛЬШАЯ ОСТАНОВКА</span><div class="ornament" aria-hidden="true">✧</div><h2 id="pause-title">Плитки подождут</h2><p class="lead">Можно немного выдохнуть.<br>Все кусочки останутся на своих местах.</p><p class="details">Выбери плитку и клетку на холсте. R — повернуть, F — отзеркалить. Escape или P — вернуться к сборке.</p><button class="primary" data-close>Продолжить →</button><button class="secondary" id="pause-home">На главный экран</button></section></dialog>
+  <dialog id="finish-dialog" class="monthly-dialog" aria-labelledby="finish-title"><section class="panel"><span class="eyebrow">ВСЕ КУСОЧКИ НА СВОИХ МЕСТАХ</span><h2 id="finish-title">Сложилось<br><em>целое лето</em></h2><p class="lead" id="finish-art"></p><img id="finish-preview" alt="Готовое панно целиком"><div class="results"><div><strong id="finish-tiles">48</strong><span>плиток на месте</span></div></div><p class="wish">Пусть из маленьких радостей<br>складывается большая история.</p><div class="finish-actions"><button class="primary" id="finish-download">Скачать картинку</button><button class="secondary" id="finish-next">Следующее панно →</button><button class="secondary" id="finish-view" data-close>Полюбоваться панно</button><button class="secondary" id="finish-gallery">Все панно</button></div></section></dialog>
+  <dialog id="export-dialog" aria-labelledby="export-title">
+    <button class="dialog-close icon-button" data-close aria-label="Закрыть">×</button>
+    <p class="eyebrow">ПАННО НА ПАМЯТЬ</p><h2 id="export-title">Подпиши своё лето</h2>
+    <p>Выбери версию картинки. Под ней — название, а следующей строкой — твоё имя и сегодняшняя дата.</p>
+    <fieldset id="export-options" class="export-options"><legend>Какую версию сохранить?</legend><label><input id="export-tiled" type="radio" name="export-version" value="tiled" checked> Плиточную — как на поле</label><label><input id="export-whole" type="radio" name="export-version" value="whole"> Цельную — без швов</label></fieldset>
+    <p id="export-description">Текущее расположение плиток со швами и глазурью, включая незаполненные клетки.</p>
+    <label class="export-label" for="export-name">Твоё имя (необязательно)</label>
+    <input id="export-name" type="text" maxlength="100" autocomplete="name" placeholder="Как подписать панно?" aria-describedby="export-date">
+    <p id="export-date"></p>
+    <canvas id="export-canvas" hidden aria-label="Предпросмотр PNG с подписью и датой"></canvas>
+    <p id="export-status" role="status" aria-live="polite"></p>
+    <div class="dialog-actions"><button class="secondary" data-close>К плиткам</button><button id="export-download" class="primary" disabled>Скачать PNG ↓</button></div>
+  </dialog>
+</body>
+</html>

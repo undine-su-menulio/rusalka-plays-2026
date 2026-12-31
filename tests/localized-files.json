@@ -1,0 +1,22 @@
+{
+  "january/index.html": "Load shared header/footer geometry; preserve game content.",
+  "february/index.html": "Load shared header/footer geometry; preserve game content.",
+  "august/index.html": "Load shared header/footer geometry; preserve game content.",
+  "september/index.html": "Load shared header/footer geometry; replace chapter dash with standard middle dot at author's request; preserve game content.",
+  "november/index.html": "Load local UI dictionaries/shared geometry; mark original multilingual word samples translate=no.",
+  "november/game.js": "Local UI and learning aids: translate collected-word meanings into the interface language and add Russian Latin readings outside RU. Preserve original vocabulary, flying sprites, physics and supplied audio.",
+  "october/index.html": "Load local dictionaries and shared header/footer geometry.",
+  "october/game.js": "Explicit local UI bindings, cues, errors and results; supplied music and rhythm unchanged. Three rounds tested with a silent media-clock fixture.",
+  "april/index.html": "Load shared language controls and local translation dictionaries.",
+  "april/i18n.js": "Expand explicit translation bindings from two to five languages.",
+  "may/index.html": "Load shared language controls and local translation dictionaries.",
+  "may/i18n.js": "Expand explicit translation bindings from two to five languages.",
+  "june/index.html": "Load shared language controls and local translation dictionaries.",
+  "june/i18n.js": "Five-language UI, item names and scenes; retain Turkish second.",
+  "july/index.html": "Load shared language controls and local translation dictionaries.",
+  "july/game.js": "Expand explicit localization to five languages, including names, places and countries.",
+  "march/index.html": "Load shared five-language text bindings; Turkish second.",
+  "march/game.js": "Bind dynamic captions, trust explanations, history and finish to local dictionaries.",
+  "december/index.html": "Load local five-language dictionaries and shared language controls.",
+  "december/game.js": "Bind UI messages and result plurals to local dictionaries; preserve supplied music and audio-clock gameplay."
+}

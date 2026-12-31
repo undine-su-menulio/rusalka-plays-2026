@@ -1,0 +1,73 @@
+{
+  "size": [
+    9265,
+    724
+  ],
+  "placements": [
+    0,
+    1947,
+    3645,
+    5318,
+    7262
+  ],
+  "joins": [
+    {
+      "between": [
+        1,
+        2
+      ],
+      "overlapRemoved": 225,
+      "cutX": 2059,
+      "featherPixels": 96
+    },
+    {
+      "between": [
+        2,
+        3
+      ],
+      "overlapRemoved": 474,
+      "cutX": 3882,
+      "featherPixels": 96
+    },
+    {
+      "between": [
+        3,
+        4
+      ],
+      "overlapRemoved": 499,
+      "cutX": 5567,
+      "featherPixels": 96
+    },
+    {
+      "between": [
+        4,
+        5
+      ],
+      "overlapRemoved": 228,
+      "cutX": 7376,
+      "featherPixels": 96
+    }
+  ],
+  "sources": [
+    {
+      "file": "Январь_Фон.png",
+      "sha256": "b42f1c22871b270e8d9da94a8952ccb27d2b9cb136a0be1b285ae84fdba1cfbb"
+    },
+    {
+      "file": "Январь_Фон_2.png",
+      "sha256": "99766eb1e088be02f1f7d7837c73edede796ba52873e6e5db712980509b230d2"
+    },
+    {
+      "file": "Январь_Фон_3.png",
+      "sha256": "d953ab36080593c12ba2ec6825416c4f4d21797df08273f65f951f3d374bcedf"
+    },
+    {
+      "file": "Январь_Фон_4.png",
+      "sha256": "42931e574e587df3139f601117d6abc40f15caf506ad05a9c39fb41a04cd4912"
+    },
+    {
+      "file": "Январь_Фон_5.png",
+      "sha256": "d66b9640a9fffa4d4e34e1e49d386415a4c90f11f99621b81b599488e3be3ff4"
+    }
+  ]
+}

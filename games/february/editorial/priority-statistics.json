@@ -1,0 +1,1431 @@
+{
+  "schema_version": 1,
+  "source_sha256": {
+    "dilemmas.source.json": "b635115284e297c0014c1f46c5500edb50b2ef1d08490495068a3493940f90ab",
+    "priority-annotations.source.json": "3b1509afefc545e660934cf7d1babf2098cdae5e55591d431f2a065f4fe9e758"
+  },
+  "cards": 100,
+  "answers": 300,
+  "frequencies": [
+    {
+      "tag": "responsibility",
+      "label": "Ответственность",
+      "answers": 122,
+      "cards": 72,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 14,
+        "Деньги и собственность": 8,
+        "Детство и школа": 10,
+        "Забота и уязвимость": 14,
+        "Общество и справедливость": 9,
+        "Работа и руководство": 17,
+        "Семья и близкие": 14,
+        "Слово и цифровая среда": 14,
+        "Совесть, прощение и смирение": 14,
+        "Учёба и начало взрослой жизни": 8
+      },
+      "by_answer_key": {
+        "harm": 0,
+        "fair": 66,
+        "gospel": 56
+      },
+      "invoked_only": 12
+    },
+    {
+      "tag": "autonomy",
+      "label": "Свобода выбора и согласие",
+      "answers": 99,
+      "cards": 66,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 10,
+        "Деньги и собственность": 9,
+        "Детство и школа": 6,
+        "Забота и уязвимость": 9,
+        "Общество и справедливость": 13,
+        "Работа и руководство": 8,
+        "Семья и близкие": 15,
+        "Слово и цифровая среда": 9,
+        "Совесть, прощение и смирение": 11,
+        "Учёба и начало взрослой жизни": 9
+      },
+      "by_answer_key": {
+        "harm": 0,
+        "fair": 45,
+        "gospel": 54
+      },
+      "invoked_only": 3
+    },
+    {
+      "tag": "care",
+      "label": "Забота",
+      "answers": 94,
+      "cards": 71,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 7,
+        "Деньги и собственность": 9,
+        "Детство и школа": 12,
+        "Забота и уязвимость": 16,
+        "Общество и справедливость": 10,
+        "Работа и руководство": 6,
+        "Семья и близкие": 10,
+        "Слово и цифровая среда": 10,
+        "Совесть, прощение и смирение": 8,
+        "Учёба и начало взрослой жизни": 6
+      },
+      "by_answer_key": {
+        "harm": 2,
+        "fair": 21,
+        "gospel": 71
+      },
+      "invoked_only": 11
+    },
+    {
+      "tag": "justice",
+      "label": "Справедливость",
+      "answers": 90,
+      "cards": 58,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 3,
+        "Деньги и собственность": 12,
+        "Детство и школа": 11,
+        "Забота и уязвимость": 6,
+        "Общество и справедливость": 14,
+        "Работа и руководство": 11,
+        "Семья и близкие": 8,
+        "Слово и цифровая среда": 9,
+        "Совесть, прощение и смирение": 4,
+        "Учёба и начало взрослой жизни": 12
+      },
+      "by_answer_key": {
+        "harm": 0,
+        "fair": 55,
+        "gospel": 35
+      },
+      "invoked_only": 8
+    },
+    {
+      "tag": "honesty",
+      "label": "Честность",
+      "answers": 88,
+      "cards": 55,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 4,
+        "Деньги и собственность": 11,
+        "Детство и школа": 9,
+        "Забота и уязвимость": 4,
+        "Общество и справедливость": 7,
+        "Работа и руководство": 14,
+        "Семья и близкие": 10,
+        "Слово и цифровая среда": 8,
+        "Совесть, прощение и смирение": 12,
+        "Учёба и начало взрослой жизни": 9
+      },
+      "by_answer_key": {
+        "harm": 0,
+        "fair": 50,
+        "gospel": 38
+      },
+      "invoked_only": 3
+    },
+    {
+      "tag": "safety",
+      "label": "Безопасность",
+      "answers": 64,
+      "cards": 40,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 13,
+        "Деньги и собственность": 8,
+        "Детство и школа": 5,
+        "Забота и уязвимость": 11,
+        "Общество и справедливость": 6,
+        "Работа и руководство": 5,
+        "Семья и близкие": 3,
+        "Слово и цифровая среда": 4,
+        "Совесть, прощение и смирение": 5,
+        "Учёба и начало взрослой жизни": 4
+      },
+      "by_answer_key": {
+        "harm": 0,
+        "fair": 29,
+        "gospel": 35
+      },
+      "invoked_only": 6
+    },
+    {
+      "tag": "benefit",
+      "label": "Выгода и удобство",
+      "answers": 45,
+      "cards": 41,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 1,
+        "Деньги и собственность": 8,
+        "Детство и школа": 3,
+        "Забота и уязвимость": 5,
+        "Общество и справедливость": 4,
+        "Работа и руководство": 8,
+        "Семья и близкие": 3,
+        "Слово и цифровая среда": 1,
+        "Совесть, прощение и смирение": 3,
+        "Учёба и начало взрослой жизни": 9
+      },
+      "by_answer_key": {
+        "harm": 41,
+        "fair": 3,
+        "gospel": 1
+      },
+      "invoked_only": 0
+    },
+    {
+      "tag": "recognition",
+      "label": "Признание и влияние",
+      "answers": 45,
+      "cards": 45,
+      "themes": 10,
+      "by_theme": {
+        "Вера и ответственность": 2,
+        "Деньги и собственность": 2,
+        "Детство и школа": 4,
+        "Забота и уязвимость": 4,
+        "Общество и справедливость": 2,
+        "Работа и руководство": 7,
+        "Семья и близкие": 4,
+        "Слово и цифровая среда": 6,
+        "Совесть, прощение и смирение": 9,
+        "Учёба и начало взрослой жизни": 5
+      },
+      "by_answer_key": {
+        "harm": 45,
+        "fair": 0,
+        "gospel": 0
+      },
+      "invoked_only": 0
+    },
+    {
+      "tag": "conviction",
+      "label": "Опора на убеждения и духовную практику",
+      "answers": 29,
+      "cards": 18,
+      "themes": 7,
+      "by_theme": {
+        "Вера и ответственность": 17,
+        "Забота и уязвимость": 2,
+        "Общество и справедливость": 1,
+        "Работа и руководство": 1,
+        "Семья и близкие": 1,
+        "Слово и цифровая среда": 4,
+        "Совесть, прощение и смирение": 3
+      },
+      "by_answer_key": {
+        "harm": 17,
+        "fair": 1,
+        "gospel": 11
+      },
+      "invoked_only": 0
+    },
+    {
+      "tag": "loyalty",
+      "label": "Верность близким и своей группе",
+      "answers": 28,
+      "cards": 23,
+      "themes": 8,
+      "by_theme": {
+        "Деньги и собственность": 3,
+        "Детство и школа": 7,
+        "Забота и уязвимость": 2,
+        "Общество и справедливость": 8,
+        "Работа и руководство": 2,
+        "Семья и близкие": 1,
+        "Слово и цифровая среда": 1,
+        "Учёба и начало взрослой жизни": 4
+      },
+      "by_answer_key": {
+        "harm": 18,
+        "fair": 2,
+        "gospel": 8
+      },
+      "invoked_only": 0
+    },
+    {
+      "tag": "mercy",
+      "label": "Милосердие",
+      "answers": 17,
+      "cards": 17,
+      "themes": 9,
+      "by_theme": {
+        "Деньги и собственность": 1,
+        "Детство и школа": 1,
+        "Забота и уязвимость": 3,
+        "Общество и справедливость": 1,
+        "Работа и руководство": 2,
+        "Семья и близкие": 1,
+        "Слово и цифровая среда": 1,
+        "Совесть, прощение и смирение": 3,
+        "Учёба и начало взрослой жизни": 4
+      },
+      "by_answer_key": {
+        "harm": 0,
+        "fair": 0,
+        "gospel": 17
+      },
+      "invoked_only": 2
+    },
+    {
+      "tag": "retaliation",
+      "label": "Возмездие",
+      "answers": 17,
+      "cards": 17,
+      "themes": 9,
+      "by_theme": {
+        "Деньги и собственность": 1,
+        "Детство и школа": 1,
+        "Забота и уязвимость": 4,
+        "Общество и справедливость": 2,
+        "Работа и руководство": 1,
+        "Семья и близкие": 1,
+        "Слово и цифровая среда": 3,
+        "Совесть, прощение и смирение": 3,
+        "Учёба и начало взрослой жизни": 1
+      },
+      "by_answer_key": {
+        "harm": 17,
+        "fair": 0,
+        "gospel": 0
+      },
+      "invoked_only": 0
+    },
+    {
+      "tag": "avoidance",
+      "label": "Избегание трудного решения или исправления",
+      "answers": 14,
+      "cards": 14,
+      "themes": 8,
+      "by_theme": {
+        "Вера и ответственность": 2,
+        "Деньги и собственность": 2,
+        "Детство и школа": 2,
+        "Забота и уязвимость": 2,
+        "Работа и руководство": 1,
+        "Семья и близкие": 1,
+        "Слово и цифровая среда": 1,
+        "Совесть, прощение и смирение": 3
+      },
+      "by_answer_key": {
+        "harm": 14,
+        "fair": 0,
+        "gospel": 0
+      },
+      "invoked_only": 0
+    }
+  ],
+  "cooccurrences": [
+    {
+      "tags": [
+        "honesty",
+        "responsibility"
+      ],
+      "answers": 61,
+      "jaccard": 0.4094
+    },
+    {
+      "tags": [
+        "care",
+        "autonomy"
+      ],
+      "answers": 51,
+      "jaccard": 0.3592
+    },
+    {
+      "tags": [
+        "care",
+        "responsibility"
+      ],
+      "answers": 50,
+      "jaccard": 0.3012
+    },
+    {
+      "tags": [
+        "justice",
+        "responsibility"
+      ],
+      "answers": 49,
+      "jaccard": 0.3006
+    },
+    {
+      "tags": [
+        "responsibility",
+        "autonomy"
+      ],
+      "answers": 46,
+      "jaccard": 0.2629
+    },
+    {
+      "tags": [
+        "justice",
+        "honesty"
+      ],
+      "answers": 41,
+      "jaccard": 0.2993
+    },
+    {
+      "tags": [
+        "autonomy",
+        "safety"
+      ],
+      "answers": 36,
+      "jaccard": 0.2835
+    },
+    {
+      "tags": [
+        "responsibility",
+        "safety"
+      ],
+      "answers": 36,
+      "jaccard": 0.24
+    },
+    {
+      "tags": [
+        "justice",
+        "autonomy"
+      ],
+      "answers": 33,
+      "jaccard": 0.2115
+    },
+    {
+      "tags": [
+        "care",
+        "safety"
+      ],
+      "answers": 31,
+      "jaccard": 0.2441
+    },
+    {
+      "tags": [
+        "care",
+        "honesty"
+      ],
+      "answers": 30,
+      "jaccard": 0.1974
+    },
+    {
+      "tags": [
+        "care",
+        "justice"
+      ],
+      "answers": 29,
+      "jaccard": 0.1871
+    },
+    {
+      "tags": [
+        "honesty",
+        "autonomy"
+      ],
+      "answers": 28,
+      "jaccard": 0.1761
+    },
+    {
+      "tags": [
+        "benefit",
+        "recognition"
+      ],
+      "answers": 14,
+      "jaccard": 0.1842
+    },
+    {
+      "tags": [
+        "justice",
+        "safety"
+      ],
+      "answers": 12,
+      "jaccard": 0.0845
+    },
+    {
+      "tags": [
+        "honesty",
+        "safety"
+      ],
+      "answers": 11,
+      "jaccard": 0.078
+    },
+    {
+      "tags": [
+        "mercy",
+        "autonomy"
+      ],
+      "answers": 10,
+      "jaccard": 0.0943
+    },
+    {
+      "tags": [
+        "care",
+        "mercy"
+      ],
+      "answers": 9,
+      "jaccard": 0.0882
+    },
+    {
+      "tags": [
+        "recognition",
+        "retaliation"
+      ],
+      "answers": 8,
+      "jaccard": 0.1481
+    },
+    {
+      "tags": [
+        "autonomy",
+        "conviction"
+      ],
+      "answers": 7,
+      "jaccard": 0.0579
+    },
+    {
+      "tags": [
+        "care",
+        "loyalty"
+      ],
+      "answers": 7,
+      "jaccard": 0.0609
+    },
+    {
+      "tags": [
+        "honesty",
+        "loyalty"
+      ],
+      "answers": 7,
+      "jaccard": 0.0642
+    },
+    {
+      "tags": [
+        "mercy",
+        "safety"
+      ],
+      "answers": 7,
+      "jaccard": 0.0946
+    },
+    {
+      "tags": [
+        "responsibility",
+        "conviction"
+      ],
+      "answers": 7,
+      "jaccard": 0.0486
+    },
+    {
+      "tags": [
+        "benefit",
+        "avoidance"
+      ],
+      "answers": 6,
+      "jaccard": 0.1132
+    },
+    {
+      "tags": [
+        "care",
+        "conviction"
+      ],
+      "answers": 6,
+      "jaccard": 0.0513
+    },
+    {
+      "tags": [
+        "honesty",
+        "mercy"
+      ],
+      "answers": 6,
+      "jaccard": 0.0606
+    },
+    {
+      "tags": [
+        "loyalty",
+        "benefit"
+      ],
+      "answers": 6,
+      "jaccard": 0.0896
+    },
+    {
+      "tags": [
+        "recognition",
+        "avoidance"
+      ],
+      "answers": 6,
+      "jaccard": 0.1132
+    },
+    {
+      "tags": [
+        "responsibility",
+        "mercy"
+      ],
+      "answers": 6,
+      "jaccard": 0.0451
+    },
+    {
+      "tags": [
+        "safety",
+        "conviction"
+      ],
+      "answers": 6,
+      "jaccard": 0.069
+    },
+    {
+      "tags": [
+        "recognition",
+        "conviction"
+      ],
+      "answers": 5,
+      "jaccard": 0.0725
+    },
+    {
+      "tags": [
+        "benefit",
+        "retaliation"
+      ],
+      "answers": 4,
+      "jaccard": 0.069
+    },
+    {
+      "tags": [
+        "justice",
+        "benefit"
+      ],
+      "answers": 4,
+      "jaccard": 0.0305
+    },
+    {
+      "tags": [
+        "loyalty",
+        "recognition"
+      ],
+      "answers": 4,
+      "jaccard": 0.058
+    },
+    {
+      "tags": [
+        "autonomy",
+        "benefit"
+      ],
+      "answers": 3,
+      "jaccard": 0.0213
+    },
+    {
+      "tags": [
+        "justice",
+        "mercy"
+      ],
+      "answers": 3,
+      "jaccard": 0.0288
+    },
+    {
+      "tags": [
+        "loyalty",
+        "autonomy"
+      ],
+      "answers": 3,
+      "jaccard": 0.0242
+    },
+    {
+      "tags": [
+        "loyalty",
+        "retaliation"
+      ],
+      "answers": 3,
+      "jaccard": 0.0714
+    },
+    {
+      "tags": [
+        "conviction",
+        "avoidance"
+      ],
+      "answers": 2,
+      "jaccard": 0.0488
+    },
+    {
+      "tags": [
+        "justice",
+        "loyalty"
+      ],
+      "answers": 2,
+      "jaccard": 0.0172
+    },
+    {
+      "tags": [
+        "loyalty",
+        "conviction"
+      ],
+      "answers": 2,
+      "jaccard": 0.0364
+    },
+    {
+      "tags": [
+        "responsibility",
+        "loyalty"
+      ],
+      "answers": 2,
+      "jaccard": 0.0135
+    },
+    {
+      "tags": [
+        "benefit",
+        "conviction"
+      ],
+      "answers": 1,
+      "jaccard": 0.0137
+    },
+    {
+      "tags": [
+        "care",
+        "recognition"
+      ],
+      "answers": 1,
+      "jaccard": 0.0072
+    },
+    {
+      "tags": [
+        "honesty",
+        "benefit"
+      ],
+      "answers": 1,
+      "jaccard": 0.0076
+    },
+    {
+      "tags": [
+        "honesty",
+        "conviction"
+      ],
+      "answers": 1,
+      "jaccard": 0.0086
+    },
+    {
+      "tags": [
+        "justice",
+        "conviction"
+      ],
+      "answers": 1,
+      "jaccard": 0.0085
+    },
+    {
+      "tags": [
+        "loyalty",
+        "safety"
+      ],
+      "answers": 1,
+      "jaccard": 0.011
+    },
+    {
+      "tags": [
+        "mercy",
+        "conviction"
+      ],
+      "answers": 1,
+      "jaccard": 0.0222
+    },
+    {
+      "tags": [
+        "mercy",
+        "loyalty"
+      ],
+      "answers": 1,
+      "jaccard": 0.0227
+    },
+    {
+      "tags": [
+        "responsibility",
+        "benefit"
+      ],
+      "answers": 1,
+      "jaccard": 0.006
+    },
+    {
+      "tags": [
+        "autonomy",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "autonomy",
+        "recognition"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "autonomy",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "avoidance",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "care",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "care",
+        "benefit"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "care",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "conviction",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "honesty",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "honesty",
+        "recognition"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "honesty",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "justice",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "justice",
+        "recognition"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "justice",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "loyalty",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "mercy",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "mercy",
+        "benefit"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "mercy",
+        "recognition"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "mercy",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "responsibility",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "responsibility",
+        "recognition"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "responsibility",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "safety",
+        "avoidance"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "safety",
+        "benefit"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "safety",
+        "recognition"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    },
+    {
+      "tags": [
+        "safety",
+        "retaliation"
+      ],
+      "answers": 0,
+      "jaccard": 0.0
+    }
+  ],
+  "risk_counts": {
+    "abuse-influence": 1,
+    "appropriation": 7,
+    "avoid-repair": 8,
+    "blame-shift": 1,
+    "broken-agreement": 2,
+    "broken-promise": 4,
+    "cheating": 1,
+    "coercion": 16,
+    "collective-punishment": 5,
+    "concealment": 7,
+    "danger-unaddressed": 5,
+    "deception": 17,
+    "dependency": 2,
+    "deprivation": 3,
+    "discrimination": 7,
+    "disproportionate": 2,
+    "escalation": 3,
+    "exclusion": 7,
+    "exploitation": 8,
+    "harassment": 11,
+    "medical": 6,
+    "misinformation": 4,
+    "misrepresentation": 7,
+    "neglect": 9,
+    "privacy": 16,
+    "sabotage": 2,
+    "self-risk": 4,
+    "unfair-allocation": 4,
+    "unfair-blame": 6,
+    "unfair-burden": 3,
+    "unfair-punishment": 1,
+    "unsafe-advice": 2,
+    "unsafe-arrangement": 1,
+    "unsafe-work": 2,
+    "unsupported-judgment": 1,
+    "withheld-payment": 2
+  },
+  "answers_with_risks": 100,
+  "answers_with_risks_by_key": {
+    "harm": 100,
+    "fair": 0,
+    "gospel": 0
+  },
+  "without_direct_priority": [
+    [
+      30,
+      "harm"
+    ],
+    [
+      38,
+      "harm"
+    ],
+    [
+      53,
+      "harm"
+    ],
+    [
+      65,
+      "harm"
+    ]
+  ],
+  "proposed_axes": [
+    "care",
+    "justice",
+    "honesty",
+    "responsibility",
+    "autonomy",
+    "safety"
+  ],
+  "covered_by_axes": 202,
+  "without_axis": [
+    [
+      1,
+      "harm"
+    ],
+    [
+      2,
+      "harm"
+    ],
+    [
+      3,
+      "harm"
+    ],
+    [
+      4,
+      "harm"
+    ],
+    [
+      5,
+      "harm"
+    ],
+    [
+      6,
+      "harm"
+    ],
+    [
+      7,
+      "harm"
+    ],
+    [
+      8,
+      "harm"
+    ],
+    [
+      9,
+      "harm"
+    ],
+    [
+      10,
+      "harm"
+    ],
+    [
+      11,
+      "harm"
+    ],
+    [
+      12,
+      "harm"
+    ],
+    [
+      13,
+      "harm"
+    ],
+    [
+      15,
+      "harm"
+    ],
+    [
+      16,
+      "harm"
+    ],
+    [
+      17,
+      "harm"
+    ],
+    [
+      18,
+      "harm"
+    ],
+    [
+      19,
+      "harm"
+    ],
+    [
+      21,
+      "harm"
+    ],
+    [
+      22,
+      "harm"
+    ],
+    [
+      23,
+      "harm"
+    ],
+    [
+      24,
+      "harm"
+    ],
+    [
+      25,
+      "harm"
+    ],
+    [
+      26,
+      "harm"
+    ],
+    [
+      27,
+      "harm"
+    ],
+    [
+      28,
+      "harm"
+    ],
+    [
+      29,
+      "harm"
+    ],
+    [
+      30,
+      "harm"
+    ],
+    [
+      31,
+      "harm"
+    ],
+    [
+      32,
+      "harm"
+    ],
+    [
+      33,
+      "harm"
+    ],
+    [
+      34,
+      "harm"
+    ],
+    [
+      35,
+      "harm"
+    ],
+    [
+      36,
+      "harm"
+    ],
+    [
+      37,
+      "harm"
+    ],
+    [
+      38,
+      "harm"
+    ],
+    [
+      39,
+      "harm"
+    ],
+    [
+      40,
+      "harm"
+    ],
+    [
+      41,
+      "harm"
+    ],
+    [
+      42,
+      "harm"
+    ],
+    [
+      43,
+      "harm"
+    ],
+    [
+      44,
+      "harm"
+    ],
+    [
+      45,
+      "harm"
+    ],
+    [
+      46,
+      "harm"
+    ],
+    [
+      47,
+      "harm"
+    ],
+    [
+      48,
+      "harm"
+    ],
+    [
+      49,
+      "harm"
+    ],
+    [
+      50,
+      "harm"
+    ],
+    [
+      51,
+      "harm"
+    ],
+    [
+      52,
+      "harm"
+    ],
+    [
+      53,
+      "harm"
+    ],
+    [
+      54,
+      "harm"
+    ],
+    [
+      55,
+      "harm"
+    ],
+    [
+      56,
+      "harm"
+    ],
+    [
+      57,
+      "harm"
+    ],
+    [
+      58,
+      "harm"
+    ],
+    [
+      59,
+      "harm"
+    ],
+    [
+      60,
+      "harm"
+    ],
+    [
+      61,
+      "harm"
+    ],
+    [
+      62,
+      "harm"
+    ],
+    [
+      63,
+      "harm"
+    ],
+    [
+      64,
+      "harm"
+    ],
+    [
+      65,
+      "harm"
+    ],
+    [
+      66,
+      "harm"
+    ],
+    [
+      67,
+      "harm"
+    ],
+    [
+      68,
+      "harm"
+    ],
+    [
+      69,
+      "harm"
+    ],
+    [
+      70,
+      "harm"
+    ],
+    [
+      71,
+      "harm"
+    ],
+    [
+      72,
+      "harm"
+    ],
+    [
+      73,
+      "harm"
+    ],
+    [
+      74,
+      "harm"
+    ],
+    [
+      75,
+      "harm"
+    ],
+    [
+      76,
+      "harm"
+    ],
+    [
+      77,
+      "harm"
+    ],
+    [
+      78,
+      "harm"
+    ],
+    [
+      79,
+      "harm"
+    ],
+    [
+      80,
+      "harm"
+    ],
+    [
+      81,
+      "harm"
+    ],
+    [
+      82,
+      "harm"
+    ],
+    [
+      83,
+      "harm"
+    ],
+    [
+      84,
+      "harm"
+    ],
+    [
+      85,
+      "harm"
+    ],
+    [
+      86,
+      "harm"
+    ],
+    [
+      87,
+      "harm"
+    ],
+    [
+      88,
+      "harm"
+    ],
+    [
+      89,
+      "harm"
+    ],
+    [
+      90,
+      "harm"
+    ],
+    [
+      91,
+      "harm"
+    ],
+    [
+      92,
+      "harm"
+    ],
+    [
+      93,
+      "harm"
+    ],
+    [
+      94,
+      "harm"
+    ],
+    [
+      95,
+      "harm"
+    ],
+    [
+      96,
+      "harm"
+    ],
+    [
+      97,
+      "harm"
+    ],
+    [
+      98,
+      "harm"
+    ],
+    [
+      99,
+      "harm"
+    ],
+    [
+      100,
+      "harm"
+    ]
+  ],
+  "axis_coverage_by_key": {
+    "harm": 2,
+    "fair": 100,
+    "gospel": 100
+  },
+  "within_card_discrimination": {
+    "care": 69,
+    "justice": 58,
+    "honesty": 55,
+    "responsibility": 72,
+    "autonomy": 66,
+    "safety": 40
+  }
+}

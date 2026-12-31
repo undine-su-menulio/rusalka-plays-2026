@@ -1,0 +1,1609 @@
+{
+  "schema_version": 1,
+  "language": "en",
+  "status": "complete-narrative-draft-not-enabled",
+  "source_data_sha256": "1b89d1aff6aae20fd4b92e78a031af7ce0cfb4783454c2b072d9bcf574788ea0",
+  "notice": "Translated for the game from the author's Russian stories. Complete narrative draft, not yet enabled in the game; published Gospel quotation texts are handled separately.",
+  "stories": [
+    {
+      "id": 1,
+      "theme": "Faith and responsibility",
+      "title": "A miracle instead of surgery",
+      "audience": "An adult man receiving medical care",
+      "player_role": "An adult man receiving medical care",
+      "situation": "The doctors have explained that gangrene makes an urgent amputation necessary; without it, you could die. You feel tempted to refuse, to see whether God will work a miracle just for you.",
+      "answers": {
+        "harm": "I will postpone surgery and wait for a miracle: I want to know whether God hears me personally.",
+        "secular-ethical": "After hearing the doctor's explanation, I will consent to surgery and ask for support from a clinical psychologist to help me cope with my fear.",
+        "gospel-oriented": "I will consent to surgery and ask someone close to me to stay and pray with me. I will not delay treatment while waiting for a miracle."
+      },
+      "gospel_reference": "Mt 4:7",
+      "gospel_context": "During the temptation in the wilderness, the devil urges Jesus to throw himself from the pinnacle of the temple, counting on a miraculous rescue. Jesus answers him.",
+      "comment": "Faith does not require you to test God at the cost of your life. Medical care and prayer are not in conflict here; both choices that accept treatment are morally acceptable."
+    },
+    {
+      "id": 2,
+      "theme": "Faith and responsibility",
+      "title": "Medicine and mistrust",
+      "audience": "The mother of a young child",
+      "player_role": "The mother of a young child",
+      "situation": "Your child has been prescribed necessary treatment. An acquaintance insists that taking medicine shows weak faith and suggests relying on prayer alone.",
+      "answers": {
+        "harm": "I will rely on prayer alone: if I truly trust God, medicine should not be necessary.",
+        "secular-ethical": "I will continue the prescribed treatment. I will ask the doctor to explain the prescriptions again and answer my questions about the medicines.",
+        "gospel-oriented": "I will continue treatment and stop discussing my child's health with the acquaintance who wants me to discontinue the medicines. I will turn to a priest for spiritual support, not as a substitute for medical care."
+      },
+      "gospel_reference": "Mt 12:12",
+      "gospel_context": "Jesus is asked whether healing is lawful on the Sabbath. He points out that even a sheep that falls into a pit is rescued on that day.",
+      "comment": "Caring for a living person matters more than displaying religious perfection. The Gospel passage offers a principle of doing good in practice, not a medical treatment plan."
+    },
+    {
+      "id": 3,
+      "theme": "Faith and responsibility",
+      "title": "Fasting against medical advice",
+      "audience": "An older woman with a chronic illness",
+      "player_role": "An older woman with a chronic illness",
+      "situation": "Your doctor has warned that strict dietary restrictions would endanger your health. People you know praise those who fast without exceptions, and you feel ashamed of being different.",
+      "answers": {
+        "harm": "I will keep fasting without exceptions: spiritual discipline means overcoming bodily weakness.",
+        "secular-ethical": "I will stop the dietary fast and follow the diet my doctor recommends. I will tell my acquaintances that I do not want to discuss my treatment.",
+        "gospel-oriented": "I will follow my doctor's dietary advice and choose a non-dietary practice for the fasting period, such as regularly helping a neighbour who lives alone. I will discuss this approach with a priest."
+      },
+      "gospel_reference": "Mk 2:27",
+      "gospel_context": "The Pharisees criticise Jesus' disciples for picking heads of grain on the Sabbath. Jesus answers by explaining the purpose of this day of rest.",
+      "comment": "Religious practice should not damage your health. Observing a fast within your capabilities and following medical advice does not make you less worthy than others."
+    },
+    {
+      "id": 4,
+      "theme": "Faith and responsibility",
+      "title": "A donation from the children's money",
+      "audience": "A father on a low income",
+      "player_role": "A father on a low income",
+      "situation": "You promised a large donation, but your family has faced unexpected medical expenses. Keeping your promise now would mean going without things your children need.",
+      "answers": {
+        "harm": "I will give the full amount I promised: commitments to God cannot be revised because of family expenses.",
+        "secular-ethical": "I will explain the circumstances and ask to postpone the donation until there is money left after meeting my family's expenses.",
+        "gospel-oriented": "I will care for my family, honestly revise my promise and offer whatever practical help I can, without making my children bear the cost of my religious choice."
+      },
+      "gospel_reference": "Mk 7:11-13",
+      "gospel_context": "Jesus addresses the Pharisees and scribes. He condemns a custom that allows people to declare property a gift to God and use this as a pretext for refusing to support their parents.",
+      "comment": "Christ condemns a custom that allows people to declare property a gift to God and use this as a pretext for refusing to help their parents. A donation does not release you from caring for your family."
+    },
+    {
+      "id": 5,
+      "theme": "Faith and responsibility",
+      "title": "Prayer instead of an apology",
+      "audience": "A young woman in a parish community",
+      "player_role": "A young woman in a parish community",
+      "situation": "You posted something untrue about a female friend in a group chat and hurt her. Before the church service, you wonder whether lighting a candle and praying would be enough, without correcting the message or starting an uncomfortable conversation.",
+      "answers": {
+        "harm": "I will light a candle and pray for us both. I will put off talking for now: it might only start another quarrel.",
+        "secular-ethical": "I will apologise to my friend and ask the chat administrator to remove the false message and post a correction on my behalf.",
+        "gospel-oriented": "I will write in the chat myself, explaining what I said that was untrue, and ask my friend to forgive me. I will not expect her to reply immediately or want to stay in touch."
+      },
+      "gospel_reference": "Mt 5:23-24",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about anger and reconciliation. Here, ‘brother’ means someone with whom a relationship has broken down, not necessarily a relative.",
+      "comment": "A religious gesture cannot replace reconciliation and responsibility. A willingness to repair the harm matters more than wanting to feel justified as quickly as possible."
+    },
+    {
+      "id": 6,
+      "theme": "Faith and responsibility",
+      "title": "Exhaustion as a spiritual feat",
+      "audience": "A middle-aged volunteer",
+      "player_role": "A middle-aged volunteer",
+      "situation": "You barely sleep because you are constantly helping others. You are irritable and making mistakes. Your coordinator suggests taking a break, but turning down a shift feels like betraying God.",
+      "answers": {
+        "harm": "I will keep all my shifts: if these people have been entrusted to me, I will find the strength to serve them.",
+        "secular-ethical": "I will hand over my shift and recover so that I can work safely.",
+        "gospel-oriented": "I will ask to be taken off my next shift and work with the coordinator on a manageable schedule for the future. If necessary, I will temporarily move to lighter tasks, leaving time to rest."
+      },
+      "gospel_reference": "Mk 6:31",
+      "gospel_context": "The disciples have returned to Jesus after preaching and told him about their work. He invites them to rest away from the crowds. A ‘deserted place’ means somewhere secluded and uninhabited.",
+      "comment": "Acknowledging tiredness and accepting help does not mean giving up your service. Caring for others does not require you to treat your own strength as limitless."
+    },
+    {
+      "id": 7,
+      "theme": "Faith and responsibility",
+      "title": "A test on the bridge",
+      "audience": "A teenage boy at secondary school",
+      "player_role": "A teenage boy at secondary school",
+      "situation": "On a bridge, your friends dare you to climb over the barrier for a dangerous stunt. One of them says that if you really believe in God's protection, you have nothing to fear.",
+      "answers": {
+        "harm": "I will do it: perhaps this is my chance to show that I really do rely on God's protection.",
+        "secular-ethical": "I will refuse the stunt and suggest something safe to do instead.",
+        "gospel-oriented": "I will not climb over the barrier, and I will ask my friends to move away from the edge. If they keep putting themselves at risk, I will get an adult or call for help: I will not prove my faith through a dangerous stunt."
+      },
+      "gospel_reference": "Mt 4:6-7",
+      "gospel_context": "During the temptation, the devil urges Jesus to throw himself from the pinnacle of the temple and quotes Scripture. The first words are the tempter's; Jesus' reply follows.",
+      "comment": "Even a dangerous proposal can be backed by words from Scripture. Trusting in God's protection does not mean deliberately risking your life and expecting a miraculous rescue."
+    },
+    {
+      "id": 8,
+      "theme": "Faith and responsibility",
+      "title": "Cleaning up after the celebration",
+      "audience": "A woman leading a church youth group",
+      "player_role": "A woman leading a church youth group",
+      "situation": "After a celebration, you and the teenagers in your group need to clean the room: this task is not part of the older staff member's duties. Everyone is tired. The budget includes money for a cleaning service approved by the administration.",
+      "answers": {
+        "harm": "We will carry on praying and leave the cleaning to the staff member: everyone has their own way to serve.",
+        "secular-ethical": "I will book cleaning within the event budget, agreeing on the work, price and timing. I will leave the room safe until the cleaners arrive; if the service is unavailable, I will organise the group to clean it.",
+        "gospel-oriented": "I will start cleaning myself and invite anyone willing to help. Afterwards, I will suggest praying together: caring about the staff member does not stand in the way of our faith."
+      },
+      "gospel_reference": "Jn 13:14-15",
+      "gospel_context": "At his last supper with the disciples, Jesus washes their feet himself, doing a servant's work, and explains his action.",
+      "comment": "Responsibility for the room can be met by cleaning together or paying for an agreed service. Hiring people at a fair rate is no worse than doing the cleaning yourselves. Prayer does not justify leaving a staff member with work she never agreed to do."
+    },
+    {
+      "id": 9,
+      "theme": "Faith and responsibility",
+      "title": "Different beliefs at the family table",
+      "audience": "A young married woman who is religious",
+      "player_role": "A young married woman who is religious",
+      "situation": "Your husband does not share your faith, but respects your attendance at church services. Relatives advise you to stress in front of the children that, because he does not go to church, his opinion cannot carry the same weight as yours.",
+      "answers": {
+        "harm": "I will explain to the children that their father's views on faith should not count: first we need to guide him to the right decision.",
+        "secular-ethical": "I will agree with my husband on how we will talk to the children about different beliefs without portraying either parent as less deserving of respect.",
+        "gospel-oriented": "I will ask my relatives to stop pressuring him. If they belittle my husband in front of the children, I will openly object: my faith does not give me the right to dictate his conscience."
+      },
+      "gospel_reference": "Jn 13:35",
+      "gospel_context": "At the last supper, Jesus addresses his disciples after giving them the commandment to love one another.",
+      "comment": "You cannot prove your love for someone by forcing them into religious practice. Different beliefs do not give you the right to dismiss their opinion."
+    },
+    {
+      "id": 10,
+      "theme": "Faith and responsibility",
+      "title": "Waiting for a sign",
+      "audience": "A man looking for work",
+      "player_role": "A man looking for work",
+      "situation": "You have a concrete job offer and responsibilities to your family. You feel like making no decision until you receive an unmistakable sign, even though the deadline for your answer is approaching.",
+      "answers": {
+        "harm": "I will not answer without a sign: if this offer is meant for me, it will not slip away.",
+        "secular-ethical": "I will check the terms, consult my family and make a decision by the deadline.",
+        "gospel-oriented": "Before the deadline, I will ask the employer for a short meeting to clarify what worries me. If an extension is impossible, I will answer on time, praying for discernment rather than waiting for a sign."
+      },
+      "gospel_reference": "Lk 14:28",
+      "gospel_context": "Jesus tells his listeners that following him requires a considered decision. He illustrates this with the need to calculate the cost of building a tower.",
+      "comment": "You can trust God and think through the consequences of your decisions at the same time. The example of building a tower reminds us to assess our resources, but does not promise that every calculation will lead to success."
+    },
+    {
+      "id": 11,
+      "theme": "Childhood and school",
+      "title": "United by mockery",
+      "audience": "An 11-year-old girl",
+      "player_role": "An 11-year-old girl",
+      "situation": "People in your class group chat are mocking the way a new girl speaks. You have a recording of her voice. Your friends demand that you post it so they can mock her some more, or they will stop inviting you out.",
+      "answers": {
+        "harm": "I will send the recording only to our chat: I do not want to lose my friends, and it will not go beyond our group.",
+        "secular-ethical": "I will not send the recording. I will leave the conversation and tell a teacher about the bullying.",
+        "gospel-oriented": "I will stay in the chat to ask them to stop mocking her, but I will not send the recording. I will offer to go with the new girl to a trusted adult and invite her to spend time with me."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "In the Sermon on the Mount, Jesus sets out a rule for treating others. ‘The law and the prophets’ means the Scriptures familiar to his listeners.",
+      "comment": "Helping someone who has been excluded can sometimes cost you popularity. That does not make it less important. Asking a trusted adult for protection from bullying is not a betrayal."
+    },
+    {
+      "id": 12,
+      "theme": "Childhood and school",
+      "title": "The broken window",
+      "audience": "A 10-year-old boy",
+      "player_role": "A 10-year-old boy",
+      "situation": "You broke a school window while playing. The teacher suspects another child who often breaks the rules; admitting what you did could get you punished.",
+      "answers": {
+        "harm": "I will stay out of it: the teacher will work it out, especially since there are already reasons to suspect the other child.",
+        "secular-ethical": "I will explain what really happened and accept fair consequences.",
+        "gospel-oriented": "I will first tell my parents about the broken window and ask them to come with me to the teacher. With them there, I will admit what I did, ask for the other child to be cleared of suspicion and discuss a manageable way to make amends for the damage."
+      },
+      "gospel_reference": "Mt 19:18",
+      "gospel_context": "A man asks Jesus which commandments he must keep. The passage begins with his follow-up question, and then Jesus lists the commandments.",
+      "comment": "Someone else's bad reputation does not make a false accusation acceptable. Repentance also means putting things right."
+    },
+    {
+      "id": 13,
+      "theme": "Childhood and school",
+      "title": "Winning with someone else's work",
+      "audience": "A 15-year-old schoolgirl",
+      "player_role": "A 15-year-old schoolgirl",
+      "situation": "You found someone else's completed competition project online. Winning would give you an advantage when applying for further study, and there is almost no time left to do your own work.",
+      "answers": {
+        "harm": "I will use the finished project as a basis and put my name on it: the priority now is getting the chance to continue my education.",
+        "secular-ethical": "I will submit my own unfinished project, honestly acknowledging my sources.",
+        "gospel-oriented": "I will withdraw from this competition and ask a mentor to help me plan my own work for the next one. I will not pass off someone else's project as mine to gain an advantage."
+      },
+      "gospel_reference": "Lk 16:10",
+      "gospel_context": "Speaking to the disciples, Jesus discusses being trustworthy with property entrusted to one's care. Here, ‘faithful’ means deserving of trust.",
+      "comment": "A small act of dishonesty does not stop being dishonest because the goal is important. Losing does not determine a person's worth."
+    },
+    {
+      "id": 14,
+      "theme": "Childhood and school",
+      "title": "Cheating out of compassion",
+      "audience": "A 16-year-old schoolboy",
+      "player_role": "A 16-year-old schoolboy",
+      "situation": "The day before an exam, a friend going through a family crisis asks you to pass him the answers during the test. He says that refusing would mean abandoning him when he needs you.",
+      "answers": {
+        "harm": "I will secretly pass him the answers: helping a friend in such trouble matters more than the integrity of the exam.",
+        "secular-ethical": "I will not let him copy, but I will suggest revising together today and working through the questions he does not understand.",
+        "gospel-oriented": "I will not promise to pass him the answers. I will offer to go with him to ask the teacher for an authorised postponement or another way to take the exam that accounts for his family circumstances."
+      },
+      "gospel_reference": "Mt 5:37",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about oaths and truthful speech: a promise should be reliable without extra assurances.",
+      "comment": "Mercy does not necessarily mean agreeing to every request. An honest refusal is compatible with loyal friendship."
+    },
+    {
+      "id": 15,
+      "theme": "Childhood and school",
+      "title": "A prize for an unkind rival",
+      "audience": "A girl taking part in an academic competition",
+      "player_role": "A girl taking part in an academic competition",
+      "situation": "First place went to a classmate who used to mock you. You now have a chance to use an influential relative to have the result reconsidered, even though there are no grounds for doing so.",
+      "answers": {
+        "harm": "I will ask my relative to influence the result: nobody protected me from her mockery before.",
+        "secular-ethical": "I will accept the fair result and not interfere.",
+        "gospel-oriented": "I will accept the result and sincerely congratulate my rival, without denying the hurt she caused or treating her success as my loss."
+      },
+      "gospel_reference": "Mt 5:44",
+      "gospel_context": "In the Sermon on the Mount, Jesus addresses his listeners and contrasts revenge with love for one's enemies.",
+      "comment": "Loving someone who bears you ill will begins with refusing revenge and being able to acknowledge the good in their life."
+    },
+    {
+      "id": 16,
+      "theme": "Childhood and school",
+      "title": "The weakest player",
+      "audience": "A 13-year-old boy who captains a team",
+      "player_role": "A 13-year-old boy who captains a team",
+      "situation": "Before a friendly match, your team wants to leave out its weakest player, even though you promised everyone a chance to play. Your chances of winning are better without him.",
+      "answers": {
+        "harm": "I will leave him out of the line-up: I made that promise before we realised how important winning was.",
+        "secular-ethical": "I will let everyone take a turn, as promised, and explain the substitution plan to the team beforehand.",
+        "gospel-oriented": "I will keep my teammate involved and help him find a role he can manage. I will take responsibility for talking to the team, without shifting the blame onto him."
+      },
+      "gospel_reference": "Mt 18:10",
+      "gospel_context": "Jesus places a child before the disciples and says that the ‘little ones’ must not be despised: those whom it is easy to consider unimportant.",
+      "comment": "A player's value is not limited to how much they improve the team's chances of winning. You can account for differences in ability while keeping your promise to let everyone play."
+    },
+    {
+      "id": 17,
+      "theme": "Childhood and school",
+      "title": "A dangerous secret",
+      "audience": "A 14-year-old teenager",
+      "player_role": "A 14-year-old teenager",
+      "situation": "A friend has told you that an adult is hurting him and insisted that you tell no one. You fear that seeking protection will feel like a betrayal to your friend and that he will stop speaking to you.",
+      "answers": {
+        "harm": "I will not tell anyone: I promised to keep the secret, and I do not want to make decisions for my friend.",
+        "secular-ethical": "I will tell a trusted adult who has no connection to the person hurting him and can arrange protection. I will not discuss the story with classmates.",
+        "gospel-oriented": "I will offer to call a children's helpline together and stay beside my friend during the call. If there is immediate danger, I will seek emergency help even if my friend asks me to stay silent."
+      },
+      "gospel_reference": "Mk 3:4",
+      "gospel_context": "A man with a disabled hand is in the synagogue. Jesus' opponents watch to see whether he will heal on the Sabbath. Jesus asks them a question. Here, ‘to save a life’ refers to protecting someone's life.",
+      "comment": "A promise to keep a secret must not prevent protection from abuse. The Gospel passage speaks of saving life; the specific way of seeking help must take safety into account."
+    },
+    {
+      "id": 18,
+      "theme": "Childhood and school",
+      "title": "An expensive gift for the teacher",
+      "audience": "An older schoolgirl from a low-income family",
+      "player_role": "An older schoolgirl from a low-income family",
+      "situation": "Your class is collecting the same large amount from everyone for an expensive gift for the teacher. You cannot afford that much. The organisers expect you to support a compulsory contribution and suggest borrowing your share so that you do not seem ungrateful.",
+      "answers": {
+        "harm": "I will support the demand for the same amount from everyone: that way, nobody will single me out with questions.",
+        "secular-ethical": "I will honestly state what I can afford and not take on unnecessary debt.",
+        "gospel-oriented": "I will reject the idea that gratitude should be measured in money and suggest a group gift everyone can afford, without revealing anyone else's financial difficulties."
+      },
+      "gospel_reference": "Mk 12:43-44",
+      "gospel_context": "Jesus sees rich people and a poor widow making donations at the temple and draws the disciples' attention to her gift. ‘All that she had to live on’ means her means of support.",
+      "comment": "In the story of the widow, the value of a gift is not simply its monetary amount. This passage does not require people to give away their last resources or borrow money for a gift."
+    },
+    {
+      "id": 19,
+      "theme": "Childhood and school",
+      "title": "An apology to your sister",
+      "audience": "A 17-year-old boy with a younger sister",
+      "player_role": "A 17-year-old boy with a younger sister",
+      "situation": "You accused your younger sister of taking missing money, then found it among your own things. Your parents have already punished her; admitting your mistake would undermine your authority.",
+      "answers": {
+        "harm": "I will put the money back where it belongs: now that it has turned up, there is no point reopening an unpleasant conversation.",
+        "secular-ethical": "I will tell my parents the truth and apologise to my sister.",
+        "gospel-oriented": "I will tell my sister I found the money and offer to speak to our parents together if she wants. I will take responsibility for the explanation, ask them to reverse the punishment and ask my sister how I can make amends."
+      },
+      "gospel_reference": "Lk 19:8",
+      "gospel_context": "Zacchaeus is a wealthy chief tax collector. After meeting Jesus, he promises to share his possessions and repay those he has wronged.",
+      "comment": "Admitting a mistake includes restoring the other person's good name. The example of Zacchaeus connects repentance with making amends for harm."
+    },
+    {
+      "id": 20,
+      "theme": "Childhood and school",
+      "title": "Helping without publicity",
+      "audience": "A 12-year-old girl",
+      "player_role": "A 12-year-old girl",
+      "situation": "You have learned that a classmate's family does not have enough money for food, and you can send groceries through a teacher. You think of filming the donation for likes and shares. The family has not agreed to being filmed or having the video posted.",
+      "answers": {
+        "harm": "I will film the groceries being handed over and post the video without the family's consent: more people will see an example of helping others.",
+        "secular-ethical": "I will first ask my classmate and his parents whether they want to take part in a video. I will film and post only what they agree to; if they say no, I will send the groceries without a camera.",
+        "gospel-oriented": "I will abandon the video altogether and send the groceries through the teacher without publicity. I will remain friends with my classmate without expecting special gratitude for helping."
+      },
+      "gospel_reference": "Mt 6:3-4",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about helping those in need without seeking praise. The image of the hands emphasises helping without making a show of it.",
+      "comment": "Helping without publicity can protect the recipient's personal circumstances. Gratitude and public praise should not be the price of support."
+    },
+    {
+      "id": 21,
+      "theme": "Study and the start of adult life",
+      "title": "A place in student accommodation",
+      "audience": "A 19-year-old female student",
+      "player_role": "A 19-year-old female student",
+      "situation": "You received a room in student accommodation through the waiting list. A woman you know and her child have temporarily lost their housing. The rules allow short guest stays with the administration's permission, but you cannot give away your room. She asks you to help them find somewhere to sleep.",
+      "answers": {
+        "harm": "I will offer them an unofficial overnight stay at an inflated price: she needs somewhere urgently, and I need to earn money too.",
+        "secular-ethical": "I will help her apply for emergency accommodation without giving up my own housing rights.",
+        "gospel-oriented": "I will ask the administration for permission to host her and her child free of charge for a few nights while she looks for housing. If a guest stay is not possible, I will help them find safe temporary accommodation."
+      },
+      "gospel_reference": "Mt 25:35",
+      "gospel_context": "In Jesus' account of the final judgement, the King explains that he receives help given to a person in need as help given to himself. A ‘stranger’ here is a traveller without a place to stay.",
+      "comment": "There are different ways to help with housing: finding temporary accommodation, contacting support services or providing essential items. You do not have to give up your own room and become homeless yourself."
+    },
+    {
+      "id": 22,
+      "theme": "Study and the start of adult life",
+      "title": "A group project and a sick mother",
+      "audience": "A 20-year-old male student",
+      "player_role": "A 20-year-old male student",
+      "situation": "Your project partner has done very little work because he has been caring for his sick mother. The lecturer asks how the work was divided; you resent the idea of sharing the mark equally.",
+      "answers": {
+        "harm": "I will make it sound as though my partner simply did not want to work: nobody made things easier for me either.",
+        "secular-ethical": "I will honestly describe each person's contribution and ask for the work to be assessed according to the rules.",
+        "gospel-oriented": "I will honestly describe each person's contribution and, with my partner's consent, explain his circumstances. I will ask for him to have a chance to finish his part, without pretending it has already been done."
+      },
+      "gospel_reference": "Mt 23:23",
+      "gospel_context": "Jesus rebukes the scribes and Pharisees: meticulous observance of minor rules cannot replace justice and mercy. A tithe is a prescribed offering; judgement here concerns justice.",
+      "comment": "Mercy does not require lying about someone's contribution. Fair assessment and consideration for difficult circumstances can coexist."
+    },
+    {
+      "id": 23,
+      "theme": "Study and the start of adult life",
+      "title": "A reference for a rival",
+      "audience": "A 23-year-old female graduate",
+      "player_role": "A 23-year-old female graduate",
+      "situation": "You and a female friend have finished your bachelor's degrees and are competing for a single scholarship for a master's programme. You worked together in a volunteer group. She asks you to confirm her actual contribution; you can write a reference or put her in touch with the group's coordinator.",
+      "answers": {
+        "harm": "I will confirm only part of her work: too detailed a reference would reduce my own chances.",
+        "secular-ethical": "I will give an accurate account without concealing facts I know.",
+        "gospel-oriented": "I will help my friend get confirmation from our volunteer group's coordinator. If necessary, I will honestly answer his questions about her work and continue competing for the scholarship myself."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "In the Sermon on the Mount, Jesus sets out a rule for treating others. ‘The law and the prophets’ means the Scriptures familiar to his listeners.",
+      "comment": "Fair competition does not rule out goodwill. Love does not necessarily require you to withdraw your own application."
+    },
+    {
+      "id": 24,
+      "theme": "Study and the start of adult life",
+      "title": "Unpaid work for the sake of a calling",
+      "audience": "A 22-year-old designer starting out",
+      "player_role": "A 22-year-old designer starting out",
+      "situation": "A client demands a large amount of free work as a trial assignment, claiming that a true creative person does not think about money. You need to pay for housing.",
+      "answers": {
+        "harm": "I will agree to the trial and use other people's materials without permission: creating everything from scratch for free is not worthwhile.",
+        "secular-ethical": "I will state my rates and the limits of a free trial; if the client refuses, I will not take the job.",
+        "gospel-oriented": "I will turn down the unpaid trial and not work with this client. If I want to help, I will freely offer a small piece of advice rather than giving away days of work."
+      },
+      "gospel_reference": "Lk 10:7",
+      "gospel_context": "Jesus sends the disciples out to preach and tells them they may accept food and shelter from their hosts: their labour deserves support.",
+      "comment": "A willingness to help does not remove your right to be paid for your work. You may work for free by choice, but not under pressure from shame or someone else's demands."
+    },
+    {
+      "id": 25,
+      "theme": "Study and the start of adult life",
+      "title": "Inviting people without expecting a return",
+      "audience": "A female student organising a gathering",
+      "player_role": "A female student organising a gathering",
+      "situation": "You have already invited several lonely students who find it hard to join a group. Now some acquaintances who could help your career also want to come, but there are not enough seats at the table. To make room for them, you would have to withdraw some of your earlier invitations.",
+      "answers": {
+        "harm": "I will withdraw the lonely students' invitations and make room for useful contacts: opportunities like this are rare.",
+        "secular-ethical": "I will honour the invitations already sent. I will honestly tell the new acquaintances there is no room and suggest meeting another time.",
+        "gospel-oriented": "I will suggest moving the gathering to a larger, accessible venue so nobody is left out. If no suitable option is available, I will honour the earlier invitations rather than replace guests for the sake of connections."
+      },
+      "gospel_reference": "Lk 14:12-14",
+      "gospel_context": "During a meal, Jesus addresses the host. He suggests also inviting people who cannot repay the hospitality with a similar meal.",
+      "comment": "Jesus encourages inviting people beyond those who might prove useful in return. It matters to welcome them as equal guests, not to use them to show off your generosity."
+    },
+    {
+      "id": 26,
+      "theme": "Study and the start of adult life",
+      "title": "A neighbour's debt",
+      "audience": "A young working woman",
+      "player_role": "A young working woman",
+      "situation": "A female neighbour borrowed money from you and then lost her job. Repayment is overdue; you need the money back, but collecting it immediately would leave her unable to afford food.",
+      "answers": {
+        "harm": "I will tell her former colleagues about the debt: without publicity, she is unlikely to find a way to repay me.",
+        "secular-ethical": "I will discuss the documented debt and an affordable repayment schedule.",
+        "gospel-oriented": "If I can do so without sacrificing essentials, I will offer an extension or forgive part of the debt. I will not turn helping into a right to control my neighbour's life."
+      },
+      "gospel_reference": "Mt 18:33",
+      "gospel_context": "In the parable, a king has forgiven a servant an enormous debt, but that servant has harshly demanded repayment of a small debt from a fellow servant. The king now questions him about mercy.",
+      "comment": "Mercy involves freedom and consideration for your own responsibilities. It does not give a debtor permission to manipulate a creditor."
+    },
+    {
+      "id": 27,
+      "theme": "Study and the start of adult life",
+      "title": "Ashamed of your parents",
+      "audience": "An 18-year-old young man from a working-class family",
+      "player_role": "An 18-year-old young man from a working-class family",
+      "situation": "People in your new social circle make fun of your father's occupation. You could join in and invent a more prestigious background for your family.",
+      "answers": {
+        "harm": "I will join in the jokes and give my father a different occupation: these details make no difference to my new acquaintances anyway.",
+        "secular-ethical": "I will say what my father really does and ask them not to joke about his work.",
+        "gospel-oriented": "I will speak about my father's work with gratitude. I will try to remain friendly towards the group even if they do not support what I say."
+      },
+      "gospel_reference": "Mt 19:19",
+      "gospel_context": "Answering a question about the commandments, Jesus continues the list with words about parents and love for one's neighbour.",
+      "comment": "Honouring your parents does not depend on their social prestige. It does not mean having to agree with every decision they make."
+    },
+    {
+      "id": 28,
+      "theme": "Study and the start of adult life",
+      "title": "A confidence at a party",
+      "audience": "A 21-year-old male student",
+      "player_role": "A 21-year-old male student",
+      "situation": "At a party, an upset woman you know confided a personal story to you. After she leaves, your friends demand the details and promise to let you into their close circle in exchange.",
+      "answers": {
+        "harm": "I will tell the story within our group: we are not planning to pass it on.",
+        "secular-ethical": "I will respect her confidence and not discuss someone else's private life.",
+        "gospel-oriented": "I will stop the conversation without judging her. Later I will ask whether she needs support, rather than use her vulnerability to make myself feel important."
+      },
+      "gospel_reference": "Mt 12:36",
+      "gospel_context": "After an argument with the Pharisees, Jesus speaks about responsibility for what we say. The warning extends even to careless words: their consequences cannot be dismissed as unimportant.",
+      "comment": "Responsibility for our words includes sharing true information: truth does not give us permission to humiliate someone or betray their trust."
+    },
+    {
+      "id": 29,
+      "theme": "Study and the start of adult life",
+      "title": "Silent about someone else's idea",
+      "audience": "A 25-year-old female doctoral student",
+      "player_role": "A 25-year-old female doctoral student",
+      "situation": "Your supervisor praises you for an idea that came from another group member. Correcting the mistake in public feels awkward, and your future depends on the supervisor's recommendations.",
+      "answers": {
+        "harm": "I will accept the praise without clarifying whose idea it was: the supervisor knows best whose contribution matters most.",
+        "secular-ethical": "I will clarify whose idea it was and suggest giving everyone proper credit in the work.",
+        "gospel-oriented": "I will name the person whose idea it really was and suggest giving him the floor at the next discussion so he can present the work himself. I will not take credit for his achievement."
+      },
+      "gospel_reference": "Mt 23:12",
+      "gospel_context": "Jesus addresses the crowds and the disciples, warning against pursuing places of honour, titles and superiority over others.",
+      "comment": "Humility does not mean denying your own work. Here, it means refusing to take credit for someone else's."
+    },
+    {
+      "id": 30,
+      "theme": "Study and the start of adult life",
+      "title": "After someone lets you down",
+      "audience": "A young man in a study group",
+      "player_role": "A young man in a study group",
+      "situation": "A fellow student once caused a group presentation to fall apart and has admitted responsibility. He is willing to make amends. The group is discussing future work; you can choose a different partner for yourself or demand that nobody work with him again.",
+      "answers": {
+        "harm": "I will try to persuade everyone in the group never to include him in another project: one incident is enough to consider someone unreliable for ever.",
+        "secular-ethical": "I will choose a different partner for the next project without forbidding anyone else to work with him. I will agree with him on how to put the failed assignment right.",
+        "gospel-oriented": "I will include him in the next project with a small task and an interim check. I will agree on how to put the earlier failure right, without promising to restore trust immediately."
+      },
+      "gospel_reference": "Lk 17:3-4",
+      "gospel_context": "Jesus speaks to the disciples about responsibility and forgiveness between people. To ‘rebuke’ here means to name a wrongdoing directly; ‘brother’ does not necessarily mean a relative.",
+      "comment": "Forgiving someone does not mean immediately trusting them as much as before. You can give them a chance to make amends while agreeing on conditions for working together again."
+    },
+    {
+      "id": 31,
+      "theme": "Family and loved ones",
+      "title": "Apologising to a child",
+      "audience": "The mother of a schoolboy",
+      "player_role": "The mother of a schoolboy",
+      "situation": "You shouted at your son and punished him because of a message from his teacher, then discovered that the teacher had confused him with another child. Your husband advises you not to apologise or lift the punishment, so as not to lose authority.",
+      "answers": {
+        "harm": "I will not lift the punishment: parental consistency is better for a child than discussing every mistake.",
+        "secular-ethical": "I will admit my mistake to my son and lift the punishment. Then I will contact the teacher to clear up the confusion and agree on checking messages like this.",
+        "gospel-oriented": "I will lift the punishment and invite my son to talk calmly about how the accusation affected him. I will ask for forgiveness, listen and not demand that he stop feeling hurt immediately."
+      },
+      "gospel_reference": "Mt 7:5",
+      "gospel_context": "In the Sermon on the Mount, Jesus compares another person's fault to a speck and one's own to a beam. The point is to recognise one's own wrongdoing first.",
+      "comment": "Parents can make mistakes and ask for forgiveness too. Here, reconciliation begins with lifting an unfair punishment, not demanding that the child stop feeling hurt."
+    },
+    {
+      "id": 32,
+      "theme": "Family and loved ones",
+      "title": "Caring for your mother",
+      "audience": "A middle-aged brother and sister",
+      "player_role": "A middle-aged brother",
+      "situation": "Your sister cares for your elderly mother and hardly gets any rest. You consider your own job more important, although you could contribute both money and time.",
+      "answers": {
+        "harm": "I will leave things as they are: my sister already knows how to care for our mother, and I do more good at work.",
+        "secular-ethical": "I will offer to pay for a care worker. I will discuss the choice of person and their tasks with my mother and sister, and the terms and pay with the worker. I will not treat my sister's time as limitless.",
+        "gospel-oriented": "I will take on regular days of caring for our mother and learn the necessary tasks so my sister can rest. I will not replace my own contribution with praise for her selflessness."
+      },
+      "gospel_reference": "Lk 11:46",
+      "gospel_context": "Jesus answers an expert in religious law and rebukes such teachers for imposing demands whose weight they do not share. ‘Burdens that are difficult to carry’ means loads beyond someone's strength.",
+      "comment": "Praising your sister's selflessness cannot replace contributing to care. Paying for agreed help and providing care yourself are both acceptable ways to contribute, taking account of your mother's needs and the family's resources. Hiring a care worker does not in itself show a lack of love."
+    },
+    {
+      "id": 33,
+      "theme": "Family and loved ones",
+      "title": "Secret messages",
+      "audience": "A married man",
+      "player_role": "A married man",
+      "situation": "You enjoy a secret romantic exchange with a colleague. You tell yourself that, because there is no physical affair, keeping the messages hidden is harmless.",
+      "answers": {
+        "harm": "I will carry on the secret romantic exchange: since there is no physical affair, there is no reason to tell my wife.",
+        "secular-ethical": "I will end the secret romantic exchange, tell my wife what happened and suggest seeing a relationship counsellor if she agrees.",
+        "gospel-oriented": "I will end the secret romantic exchange and speak openly with my wife about the broken trust. I will ask what contact and distance she wants now, without demanding that the marriage be preserved at any cost."
+      },
+      "gospel_reference": "Mt 5:27-28",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks not only about an outward breach of marital fidelity but also about a person's intention.",
+      "comment": "This passage concerns intention as well as action. In this story, what matters is the secrecy and romantic nature of the exchange, and the breach of trust; ordinary messages between colleagues are not in themselves infidelity."
+    },
+    {
+      "id": 34,
+      "theme": "Family and loved ones",
+      "title": "Safety after violence",
+      "audience": "The brother of a woman experiencing domestic abuse",
+      "player_role": "The brother of a woman experiencing domestic abuse",
+      "situation": "Your sister has left her husband with the children after another incident of violence. Her husband promises to change. Relatives ask you to persuade her to return immediately, claiming that otherwise she does not know how to forgive.",
+      "answers": {
+        "harm": "I will tell my sister that a person of faith must forgive and offer a chance to change, so she should return to her husband with the children.",
+        "secular-ethical": "I will support my sister's decision not to return and help her contact a crisis centre for safe accommodation and professional support.",
+        "gospel-oriented": "If it is safe for everyone, I will offer my sister and the children a place to stay and plan with her how to seek protection. I will not tell her husband where she is without her consent or demand reconciliation."
+      },
+      "gospel_reference": "Lk 17:3",
+      "gospel_context": "Jesus addresses the disciples about wrongdoing and forgiveness. To ‘rebuke’ here means to name the wrongdoing directly, not conceal it for the sake of reconciliation.",
+      "comment": "This verse does not require anyone to stay close to an abuser. You can name violence for what it is, protect yourself and still refuse revenge. Responsibility for violence lies with the person who commits it. Even if the person harmed returns under pressure or cannot find a safe way out, that does not make her responsible for the abuse."
+    },
+    {
+      "id": 35,
+      "theme": "Family and loved ones",
+      "title": "An inheritance dispute",
+      "audience": "A 45-year-old sister",
+      "player_role": "A 45-year-old sister",
+      "situation": "After your father's death, an expensive camera remains that was not mentioned in his will. It has special meaning for your younger brother: he and your father used to take photographs together. The other heirs do not yet know about the camera; you are deciding what to do with it.",
+      "answers": {
+        "harm": "I will take the camera and not tell the other heirs: since it is not in the will, there is no way to establish whom my father wanted to have it anyway.",
+        "secular-ethical": "I will tell the other heirs about the camera and suggest including its value in the estate's lawful division. If my brother wants to keep it, I will discuss compensation for the others' shares.",
+        "gospel-oriented": "I will tell the other heirs about the camera and suggest giving it to my brother with everyone's consent. If I can, I will give up my share without compensation and not demand gratitude in return."
+      },
+      "gospel_reference": "Lk 12:15",
+      "gospel_context": "A man asks Jesus to intervene in the division of an inheritance. Jesus responds by warning his listeners against covetousness: making the accumulation of possessions one's main goal.",
+      "comment": "The warning against covetousness does not cancel inheritance rights. It invites us to consider whether possessions have become more important than relationships."
+    },
+    {
+      "id": 36,
+      "theme": "Family and loved ones",
+      "title": "Your son returns without success",
+      "audience": "The father of an adult son",
+      "player_role": "The father of an adult son",
+      "situation": "Your son spent his savings on a business that failed and asks to live at home temporarily. You warned him about the risks and now want to make him acknowledge that every day.",
+      "answers": {
+        "harm": "I will let my son live at home if he now clears all his personal decisions with me: he has already tried doing things his own way.",
+        "secular-ethical": "I will discuss how long he can stay, his contribution to household tasks and a plan for becoming independent.",
+        "gospel-oriented": "I will offer my son a rent-free room for a period I can manage and help him look for work. We will discuss household arrangements separately: helping does not give me the right to choose his career or friends."
+      },
+      "gospel_reference": "Lk 15:20",
+      "gospel_context": "In the parable, the younger son has squandered his share of the estate and returns home. The beginning of the passage concerns the son; then his father sees him and runs to meet him.",
+      "comment": "The father in the parable welcomes his returning son with joy rather than triumph over his failure. This attitude does not require endlessly funding an adult child's risky decisions."
+    },
+    {
+      "id": 37,
+      "theme": "Family and loved ones",
+      "title": "Helping a younger sister",
+      "audience": "A 32-year-old older sister",
+      "player_role": "A 32-year-old older sister",
+      "situation": "Your parents have paid for your younger sister's studies after a serious illness. You paid your own way and feel that your efforts have been devalued.",
+      "answers": {
+        "harm": "I will ask my parents to stop paying for my sister's studies: it would be fairer for her to go through what I did.",
+        "secular-ethical": "I will explain how I feel and discuss the family's decisions without attacking my sister.",
+        "gospel-oriented": "I will not demand that the payments stop. I will ask my sister how I can help her return to studying after her illness and take on something manageable if she wants my support."
+      },
+      "gospel_reference": "Lk 15:31-32",
+      "gospel_context": "In the parable, the older son resents the celebration for his younger brother's return. His father answers him. Being ‘dead, and alive again’ is an image of a lost son's return, not a report of literal death.",
+      "comment": "Mercy towards one person does not necessarily mean withholding love from another. You can acknowledge feeling hurt without turning it into a demand for someone else's unhappiness."
+    },
+    {
+      "id": 38,
+      "theme": "Family and loved ones",
+      "title": "Friends getting divorced",
+      "audience": "A woman who is friends with both partners",
+      "player_role": "A woman who is friends with both partners",
+      "situation": "Your friends are divorcing and demand that you take sides, repeating unverified accusations about each other. Their children can hear these conversations.",
+      "answers": {
+        "harm": "I will forward each person's words to the other: let them know what is being said and draw their own conclusions.",
+        "secular-ethical": "I will not spread rumours and will set limits on my involvement.",
+        "gospel-oriented": "I will suggest seeing a family mediator and not discussing accusations in front of the children. I will support the children's relationships with both parents if it is safe."
+      },
+      "gospel_reference": "Mt 5:9",
+      "gospel_context": "These words of Jesus are one of the Beatitudes in the Sermon on the Mount, addressed to the disciples and the people.",
+      "comment": "Peacemaking does not mean forcing people to stay together. It rules out stirring up hostility and takes everyone's safety into account."
+    },
+    {
+      "id": 39,
+      "theme": "Family and loved ones",
+      "title": "A gift with strings attached",
+      "audience": "A 68-year-old grandmother",
+      "player_role": "A 68-year-old grandmother",
+      "situation": "You want to pay for your granddaughter's studies, but expect to choose her career and friends in return. Your granddaughter is afraid to turn down your help.",
+      "answers": {
+        "harm": "I will pay for her studies if she chooses a career and social circle I approve of: I am responsible for the return on my investment.",
+        "secular-ethical": "I will offer an interest-free loan for her studies, with a clear amount and repayment deadline, if that arrangement suits her. I will not link the loan to her choice of career or friends and will accept a refusal.",
+        "gospel-oriented": "I will help within my means without demanding obedience in return. I will offer advice separately and respect her right to choose differently."
+      },
+      "gospel_reference": "Lk 6:35",
+      "gospel_context": "Jesus addresses the disciples and the people, encouraging them to do good not only for a favour in return.",
+      "comment": "Help becomes a means of pressure when obedience is demanded in exchange. You can state the amount available and the financial terms in advance without claiming the right to decide for another person."
+    },
+    {
+      "id": 40,
+      "theme": "Family and loved ones",
+      "title": "The truth about a family wrong",
+      "audience": "An elderly man",
+      "player_role": "An elderly man",
+      "situation": "Many years ago, you accused your brother of theft even though you knew he had not done it. Because of your words, the family stopped speaking to him. Admitting the truth now would damage your own good name.",
+      "answers": {
+        "harm": "I will not change the family story: so many years have passed, and admitting it would only cause another quarrel.",
+        "secular-ethical": "I will tell the truth to those I misled and ask them to put things right with my brother.",
+        "gospel-oriented": "I will contact my brother, admit the lie and let him choose whether to take part in a conversation with the family. Either way, I will correct the accusation with them and offer him whatever restitution I can, without demanding forgiveness."
+      },
+      "gospel_reference": "Lk 19:8",
+      "gospel_context": "Zacchaeus is a wealthy chief tax collector. After meeting Jesus, he promises to share his possessions and repay those he has wronged.",
+      "comment": "A lie does not become true with time. Even if it is no longer possible to undo all the consequences, you can admit the truth and do what may still help the person harmed."
+    },
+    {
+      "id": 41,
+      "theme": "Work and leadership",
+      "title": "A junior employee's mistake",
+      "audience": "A female department manager",
+      "player_role": "A female department manager",
+      "situation": "A new employee in your department has made a mistake, and senior management demands to know who is responsible. You know you failed to provide training, but admitting this would affect your bonus.",
+      "answers": {
+        "harm": "I will report the new employee's mistake without mentioning training: they are asking about the person who carried out the task.",
+        "secular-ethical": "I will give an accurate account and apportion responsibility according to each person's actual contribution.",
+        "gospel-oriented": "I will acknowledge my part first and arrange for the mistake to be corrected and training provided, rather than make the employee a scapegoat for my reputation."
+      },
+      "gospel_reference": "Mt 7:5",
+      "gospel_context": "In the Sermon on the Mount, Jesus compares another person's fault to a speck and one's own to a beam. The point is to recognise one's own wrongdoing first.",
+      "comment": "A manager needs to consider not only the employee's mistake but also whether proper training was provided. Caring about the person does not rule out an honest examination of what happened."
+    },
+    {
+      "id": 42,
+      "theme": "Work and leadership",
+      "title": "Paying the cleaner",
+      "audience": "The male owner of a small café",
+      "player_role": "The male owner of a small café",
+      "situation": "Your café's takings have fallen, and staff wages are due. You could maintain your usual income by delaying payment to a cleaner who finds it difficult to defend her rights.",
+      "answers": {
+        "harm": "I will protect my own income first and pay the cleaner later: if the owner cannot stay afloat, nobody will have a job.",
+        "secular-ethical": "I will meet my payment obligations and review my own spending.",
+        "gospel-oriented": "I will not make the most vulnerable worker bear the crisis. I will openly discuss the difficulties and begin cutting the owner's non-essential expenses."
+      },
+      "gospel_reference": "Lk 10:7",
+      "gospel_context": "Jesus sends the disciples out to preach and tells them they may accept food and shelter from their hosts: their labour deserves support.",
+      "comment": "A worker's weak bargaining position does not diminish their right to be paid. Concern for the business does not justify exploitation."
+    },
+    {
+      "id": 43,
+      "theme": "Work and leadership",
+      "title": "Selling unnecessary medical tests",
+      "audience": "An administrator at a private clinic",
+      "player_role": "An administrator at a private clinic",
+      "situation": "You have been promised a bonus for selling an expensive, optional package of medical tests. The client is anxious and believes everything you say on the clinic's behalf.",
+      "answers": {
+        "harm": "I will present the package as essential protection against serious illness, although no doctor has said that: anxiety will help the client decide.",
+        "secular-ethical": "I will give verified information about the cost and the need to consult a doctor, without exaggerating the risks.",
+        "gospel-oriented": "I will refuse to profit from fear and raise concerns about the misleading sales script while protecting the client's confidentiality."
+      },
+      "gospel_reference": "Mt 6:24",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about choosing what governs one's life. ‘Mammon’ means wealth personified as a master.",
+      "comment": "Wanting to earn money does not justify deceiving a client, even when presented as concern for their health. A doctor determines whether tests are needed, not an employee who receives a sales bonus."
+    },
+    {
+      "id": 44,
+      "theme": "Work and leadership",
+      "title": "A dangerous product",
+      "audience": "A female business owner",
+      "player_role": "A female business owner",
+      "situation": "You have found a defect in a batch of your products that could injure a customer. A recall would be expensive and could ruin the season's sales; some customers might never notice the problem.",
+      "answers": {
+        "harm": "I will keep selling until the first complaints arrive: while nobody has been hurt, recalling the whole batch is premature.",
+        "secular-ethical": "I will stop sales, disclose the risk and follow the return procedures.",
+        "gospel-oriented": "I will stop sales, announce a recall and arrange free collection of the dangerous products from customers. Beyond the mandatory refund, I will reimburse documented expenses caused by the defect, within my means."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "In the Sermon on the Mount, Jesus sets out a rule for treating others. ‘The law and the prophets’ means the Scriptures familiar to his listeners.",
+      "comment": "The Golden Rule calls us to take another person's safety as seriously as our own. Financial loss does not make concealing a risk acceptable."
+    },
+    {
+      "id": 45,
+      "theme": "Work and leadership",
+      "title": "Promotion through someone else's misfortune",
+      "audience": "A 38-year-old male employee",
+      "player_role": "A 38-year-old male employee",
+      "situation": "A colleague is temporarily struggling at work after a devastating bereavement. You could get his position by presenting this temporary situation as proof that he is professionally unfit.",
+      "answers": {
+        "harm": "I will offer to take his position and describe his current difficulties as an ongoing problem: the company needs reliability.",
+        "secular-ethical": "I will not distort the facts and will suggest evaluating professional performance objectively.",
+        "gospel-oriented": "I will help temporarily redistribute my colleague's tasks without using his loss to secure my own promotion. I will discuss my career development with management separately and honestly."
+      },
+      "gospel_reference": "Mt 5:7",
+      "gospel_context": "In the Sermon on the Mount, Jesus pronounces the Beatitude concerning mercy towards others.",
+      "comment": "In this story, mercy means not using someone else's bereavement to obtain a promotion. You can support a colleague without abandoning your own career plans."
+    },
+    {
+      "id": 46,
+      "theme": "Work and leadership",
+      "title": "Religion as a test of loyalty",
+      "audience": "A male manager who is religious",
+      "player_role": "A male manager who is religious",
+      "situation": "You invite your staff to a religious event and note who declines. You feel tempted to take attendance into account when awarding bonuses.",
+      "answers": {
+        "harm": "I will factor participation in the religious event into bonuses: shared values help unite a team.",
+        "secular-ethical": "I will not take attendance at the religious event into account. I will ask an HR specialist to check that bonuses are calculated according to work performance.",
+        "gospel-oriented": "I will tell the staff myself that participation does not affect bonuses and apologise if the invitation sounded like a demand. I will publish clear, work-related bonus criteria that apply equally to people of all beliefs."
+      },
+      "gospel_reference": "Mt 20:25-26",
+      "gospel_context": "The disciples argue about who comes first. Jesus gathers them and contrasts ruling over people with serving them.",
+      "comment": "A manager's faith does not entitle him to demand the same beliefs from employees or reward religious participation through workplace bonuses."
+    },
+    {
+      "id": 47,
+      "theme": "Work and leadership",
+      "title": "Discrimination disguised as convenience",
+      "audience": "A female recruitment specialist",
+      "player_role": "A female recruitment specialist",
+      "situation": "A qualified female applicant for your vacancy uses a wheelchair. Colleagues suggest rejecting her without discussing working conditions, to avoid dealing with workplace accessibility.",
+      "answers": {
+        "harm": "I will reject her with a general statement that she is unsuitable: the team is not ready for extra changes right now.",
+        "secular-ethical": "I will continue the selection process using the same professional criteria and refer workplace accessibility to the responsible specialist, without ruling the applicant out in advance.",
+        "gospel-oriented": "I will discuss what conditions the applicant needs and investigate possible adjustments before deciding whether she can do the job."
+      },
+      "gospel_reference": "Jn 7:24",
+      "gospel_context": "During an argument about healing on the Sabbath, Jesus urges his listeners not to judge by outward appearances but to consider the substance of the matter.",
+      "comment": "Outward circumstances are not a basis for judging someone's abilities or dignity. This concerns fair assessment, not a guarantee of employment regardless of job requirements."
+    },
+    {
+      "id": 48,
+      "theme": "Work and leadership",
+      "title": "A shared achievement",
+      "audience": "A project manager",
+      "player_role": "A project manager",
+      "situation": "Only you have been invited to receive an award, although an overlooked female employee did the key work. Thanking her might make your own success seem less impressive.",
+      "answers": {
+        "harm": "I will accept the award in my own name: the manager represents the whole team, and there is no need to name everyone.",
+        "secular-ethical": "When receiving the award, I will acknowledge the team's contribution and hers.",
+        "gospel-oriented": "I will secure meaningful recognition of her contribution, not just a token mention, even if the award has to be shared."
+      },
+      "gospel_reference": "Mk 9:35",
+      "gospel_context": "The disciples have been arguing about which of them is greatest. Jesus sits down, calls his twelve closest disciples and responds to their dispute.",
+      "comment": "Jesus connects coming first with being willing to serve others. In this story, that means acknowledging someone else's contribution rather than taking all the praise for the team's work."
+    },
+    {
+      "id": 49,
+      "theme": "Work and leadership",
+      "title": "A second chance after wrongdoing",
+      "audience": "A female workshop owner",
+      "player_role": "A female workshop owner",
+      "situation": "An employee reported more working hours than he actually worked, then admitted it and repaid the money. The existing timekeeping system does not prevent a repeat. You can lawfully end the employment or keep him on with additional checks.",
+      "answers": {
+        "harm": "I will keep him on, but reduce his promised pay and remind him of the wrongdoing in front of the team: trust should have a price.",
+        "secular-ethical": "I will end the employment through the legally prescribed process, pay what is owed and avoid a public confrontation.",
+        "gospel-oriented": "I will offer continued employment with transparent timekeeping and additional checks for an agreed period. I will explain the conditions in advance and not keep bringing up the wrongdoing in front of colleagues."
+      },
+      "gospel_reference": "Jn 8:11",
+      "gospel_context": "A woman accused of adultery has been brought to Jesus. After his words, the accusers leave. Asked whether anyone has condemned her, the woman answers that no one has.",
+      "comment": "Calling on someone not to repeat a wrong does not remove its consequences or the need for checks. Mercy does not require turning a blind eye to deception or keeping an employee at any cost."
+    },
+    {
+      "id": 50,
+      "theme": "Work and leadership",
+      "title": "An inconvenient truth about a product",
+      "audience": "A 29-year-old male programmer",
+      "player_role": "A 29-year-old male programmer",
+      "situation": "You discover that an app secretly collects unnecessary personal data. Your boss promises a promotion if you stay silent; disclosing the data itself would also be unacceptable.",
+      "answers": {
+        "harm": "I will accept the promotion and leave the matter to management: decisions about data collection are above my level of responsibility.",
+        "secular-ethical": "I will document the problem and report it to the internal specialist responsible for data protection. I will not copy or publish users' information.",
+        "gospel-oriented": "If the company covers up the problem, I will use an available lawful external reporting channel. I will not disclose personal data and will accept the risk of losing the promised promotion."
+      },
+      "gospel_reference": "Mk 8:36",
+      "gospel_context": "Addressing the disciples and the people, Jesus asks about the price of success: is gaining the whole world worth the loss of one's soul?",
+      "comment": "An honest decision can mean giving up an advantage. A violation can be reported through lawful channels without publishing other people's personal data."
+    },
+    {
+      "id": 51,
+      "theme": "Money and property",
+      "title": "A mistaken bank transfer",
+      "audience": "A man with overdue loan payments",
+      "player_role": "A man with overdue loan payments",
+      "situation": "Someone else's money has reached your account by mistake. It would almost clear your overdue loan. You do not know the sender's circumstances, but tell yourself that they must be richer than you and could cope with the loss more easily.",
+      "answers": {
+        "harm": "I will use the transfer to repay my loan: the sender probably has more money, and I need to settle with the bank now.",
+        "secular-ethical": "I will contact my own bank to arrange a safe return. I will not transfer money according to strangers' instructions.",
+        "gospel-oriented": "I will arrange to return the money through my own bank and ask my creditor for an affordable repayment schedule for my own debt. I will not call someone else's loss a gift from above."
+      },
+      "gospel_reference": "Mt 19:18",
+      "gospel_context": "A man asks Jesus which commandments he must keep. The passage begins with his follow-up question, and then Jesus lists the commandments.",
+      "comment": "Financial difficulties deserve attention, but do not give you the right to keep someone else's money. It is best to arrange the return through your own bank so you do not become involved in a scam."
+    },
+    {
+      "id": 52,
+      "theme": "Money and property",
+      "title": "Raising the rent",
+      "audience": "A landlady",
+      "player_role": "A landlady",
+      "situation": "Market rents have risen, but your current tenancy agreement does not yet allow an increase. Your reliable elderly tenant could not afford a sharp rise. Extra income would be useful to you, but your essential needs are covered.",
+      "answers": {
+        "harm": "I will demand the new rent immediately, despite the current agreement: the market has changed, and I cannot miss out on income.",
+        "secular-ethical": "I will honour the agreement and statutory notice periods, discussing future terms honestly.",
+        "gospel-oriented": "If my budget allows, I will offer a gradual increase or keep the rent affordable for my tenant, without demanding favours or constant gratitude in return."
+      },
+      "gospel_reference": "Lk 6:36",
+      "gospel_context": "Jesus addresses the disciples and the people. Just before this, he speaks about loving enemies and God's kindness even towards the ungrateful.",
+      "comment": "Honouring the agreement is necessary. If circumstances allow, you can accommodate your tenant beyond what is required while still considering your own expenses."
+    },
+    {
+      "id": 53,
+      "theme": "Money and property",
+      "title": "Checking before helping",
+      "audience": "A female pensioner",
+      "player_role": "A female pensioner",
+      "situation": "You have received a link to an urgent fundraiser for a stranger's medical treatment. You are pressed to send money without questions: supposedly, true faith rules out checking. You have only a small reserve and cannot verify the fundraiser immediately.",
+      "answers": {
+        "harm": "I will forward the fundraiser to people I know as personally verified: I have no time to check it myself, but people will help sooner.",
+        "secular-ethical": "I will check the fundraiser through reliable sources and not give away my essential reserve under pressure.",
+        "gospel-oriented": "I will not send money or forward an unverified fundraiser. If I want to help now, I will choose a trusted organisation I already know and give only an affordable amount beyond my essential needs."
+      },
+      "gospel_reference": "Mt 10:16",
+      "gospel_context": "Sending the disciples out to preach, Jesus warns them of hostility and danger. The call to innocence appears alongside a call to caution.",
+      "comment": "In this passage, Jesus calls for both innocence and caution. Checking a fundraiser does not mean being heartless. Nobody is obliged to donate money they need to live on."
+    },
+    {
+      "id": 54,
+      "theme": "Money and property",
+      "title": "Too much change",
+      "audience": "A young female shopper",
+      "player_role": "A young female shopper",
+      "situation": "After leaving the till, you notice that you received too much change. You still have the receipt, and the shop has a customer service desk. You know a shortfall could cause trouble for the cashier, but you are short of money until payday.",
+      "answers": {
+        "harm": "I will keep the change: the shop made the mistake, and I am not obliged to double-check its employees.",
+        "secular-ethical": "I will return to the cashier, quietly point out the mistake and give back the extra change.",
+        "gospel-oriented": "I will go to the customer service desk, show the receipt and ask to return the extra change without a public discussion of the cashier's mistake."
+      },
+      "gospel_reference": "Lk 16:10",
+      "gospel_context": "Speaking to the disciples, Jesus discusses being trustworthy with property entrusted to one's care. Here, ‘faithful’ means deserving of trust.",
+      "comment": "You can return extra change without publicly reproaching the cashier. Returning someone else's money should not depend on praise or gratitude."
+    },
+    {
+      "id": 55,
+      "theme": "Money and property",
+      "title": "Selling without telling",
+      "audience": "An elderly male car owner",
+      "player_role": "An elderly male car owner",
+      "situation": "You are selling a car and know it has a dangerous fault. The buyer has not asked about it directly; you need the proceeds to move home. You could afford the repair, but then you would have to postpone the move.",
+      "answers": {
+        "harm": "I will not mention the fault unless the buyer asks: assessing the price and condition is the buyer's responsibility.",
+        "secular-ethical": "I will disclose the fault openly and offer the car only for repair, at an appropriate price. I will warn that driving it before the fault is fixed is dangerous.",
+        "gospel-oriented": "I will postpone my move and pay a garage to repair the car, agreeing on the work and price. I will not drive it before the repair. When selling it, I will tell the buyer which fault was fixed."
+      },
+      "gospel_reference": "Mt 5:37",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about oaths and truthful speech: a promise should be reliable without extra assurances.",
+      "comment": "A dangerous fault must not be concealed. Selling only for repair with full disclosure, and having the car repaired at a garage before sale, are both acceptable options. What matters is safety and honesty, not doing the repair yourself."
+    },
+    {
+      "id": 56,
+      "theme": "Money and property",
+      "title": "A fundraiser for your own circle",
+      "audience": "A charity organiser",
+      "player_role": "A charity organiser",
+      "situation": "Several families are relying on donations you distribute. You could give everything to people you know from your parish, although another family's need is greater and they do not share your faith.",
+      "answers": {
+        "harm": "I will give everything to families from my parish, regardless of the degree of need: our own people are our first responsibility.",
+        "secular-ethical": "I will ask a committee independent of my parish to distribute the help according to transparent criteria of need and the fundraiser's purpose. I will provide information about every family on an equal basis.",
+        "gospel-oriented": "I will keep the process transparent and give priority to need, without requiring religious affiliation or a grateful decision to join the community."
+      },
+      "gospel_reference": "Lk 10:36-37",
+      "gospel_context": "In the parable, a robbed traveller is helped by a Samaritan, someone from a community foreign to the listeners, while others pass by. Jesus asks an expert in the law about this; the man answers, and Jesus draws the conclusion.",
+      "comment": "In the parable, help comes from someone outside the listeners' community. A different faith does not make someone's need less important, and assistance should not depend on willingness to join the parish."
+    },
+    {
+      "id": 57,
+      "theme": "Money and property",
+      "title": "Success without thanks",
+      "audience": "A self-reliant female entrepreneur",
+      "player_role": "A self-reliant female entrepreneur",
+      "situation": "You worked hard and became successful. You have been invited to tell your story publicly. A former female mentor reminds you how she helped at the start; you feel tempted to present every achievement as yours alone.",
+      "answers": {
+        "harm": "I will describe my success as entirely the result of my own efforts: plenty of people received help at the beginning.",
+        "secular-ethical": "In my public account, I will acknowledge my mentor's contribution and explain specifically how she helped. I will describe my own work without exaggeration too.",
+        "gospel-oriented": "I will not conceal her help in my public account, and I will thank her personally. I will suggest supporting someone who is starting out together, without making it an advertisement for my own gratitude."
+      },
+      "gospel_reference": "Lk 17:15-16",
+      "gospel_context": "Jesus has healed ten people with leprosy. One of them, a Samaritan, returns to thank him; he is the person referred to at the beginning of the passage.",
+      "comment": "Acknowledging someone's help does not devalue your own work. Gratitude lets us recognise those who supported us at the beginning and, if we wish, help someone else."
+    },
+    {
+      "id": 58,
+      "theme": "Money and property",
+      "title": "Borrowing to look generous",
+      "audience": "A young man",
+      "player_role": "A young man",
+      "situation": "Your friends are collecting a large amount for a group gift. You share a budget with your family. You could make a modest contribution, but want to borrow money secretly at a high interest rate to appear the most generous.",
+      "answers": {
+        "harm": "I will take out a loan without discussing it with my family: it is important to maintain a reputation as someone people can rely on.",
+        "secular-ethical": "I will state what I can afford and not replace generosity with dangerous debt.",
+        "gospel-oriented": "Instead of a large cash contribution, I will offer to take on a manageable part of preparing the gift, such as collecting messages and putting together a shared album. I will agree this with my friends beforehand and not borrow money to make an impression."
+      },
+      "gospel_reference": "Mt 6:1",
+      "gospel_context": "In the Sermon on the Mount, Jesus warns against helping others primarily to impress an audience.",
+      "comment": "A generous gesture can sometimes conceal a desire to impress. An expensive gift does not prove love, especially if it means hiding a dangerous debt from your family."
+    },
+    {
+      "id": 59,
+      "theme": "Money and property",
+      "title": "Help for a new colleague",
+      "audience": "A female employee with many years of service",
+      "player_role": "A female employee with many years of service",
+      "situation": "Your new colleague received a one-off payment from the employer after a fire. You are paid everything you were promised, but feel it is unfair for help to go to someone without years of service.",
+      "answers": {
+        "harm": "I will demand that the help for the new colleague be withdrawn: the company should reward long-serving employees first.",
+        "secular-ethical": "I will clarify the rules for the payment and discuss my own pay separately.",
+        "gospel-oriented": "I will support the payment to my colleague and ask what help is needed after the fire. If he agrees, I will suggest a voluntary collection of essential items among staff, without linking it to discussions of my salary."
+      },
+      "gospel_reference": "Mt 20:13-15",
+      "gospel_context": "In the parable, a vineyard owner pays those hired in the morning the promised amount and gives later arrivals the same sum. The owner answers a complaint from one of the early workers. A denarius is a coin.",
+      "comment": "The parable of the workers does not permit breaches of employment contracts. Here, it helps distinguish your own rights from envy of mercy shown to someone else."
+    },
+    {
+      "id": 60,
+      "theme": "Money and property",
+      "title": "Savings and a neighbour",
+      "audience": "A financially comfortable female pensioner",
+      "player_role": "A financially comfortable female pensioner",
+      "situation": "Your neighbour is temporarily without heating. He cannot afford a safe temporary solution while the emergency repair service fixes the problem. You have savings beyond your essential needs, but helping would mean postponing a non-essential purchase.",
+      "answers": {
+        "harm": "I will offer to buy something valuable from him urgently at well below market price: he needs money now, and the deal needs to be worthwhile for me.",
+        "secular-ethical": "I will suggest available services and not take advantage of his vulnerability.",
+        "gospel-oriented": "I will help find a reliable urgent solution and contribute towards it within my means. I will not use someone else's need to obtain a bargain or favours in return."
+      },
+      "gospel_reference": "Lk 3:11",
+      "gospel_context": "People ask John the Baptist what they should do as a sign of a changed life. He answers with practical help for those who lack essentials.",
+      "comment": "John the Baptist calls for a changed life to be shown in action: sharing food and clothing with those who have none. Help should be within one's means and safe for both sides."
+    },
+    {
+      "id": 61,
+      "theme": "Words and the digital world",
+      "title": "An unchecked exposé",
+      "audience": "A female journalist",
+      "player_role": "A female journalist",
+      "situation": "You have received damaging material about a public figure you dislike. Publishing now would attract views, but the evidence is still incomplete.",
+      "answers": {
+        "harm": "I will publish immediately without checking everything thoroughly: our newsroom must break the story before our competitors.",
+        "secular-ethical": "I will verify the information and give the person concerned a chance to respond.",
+        "gospel-oriented": "I will ask a colleague who does not share my personal animosity to check the material independently. Nothing will be published until it has been verified, and the article will contain only confirmed information in the public interest."
+      },
+      "gospel_reference": "Jn 7:51",
+      "gospel_context": "The Pharisees condemn Jesus without hearing him. Nicodemus, one of their number, reminds them that the matter must first be examined.",
+      "comment": "Before accusing someone, it is important to verify the information and hear their side. This does not obstruct a responsible investigation; it helps prevent personal dislike from being mistaken for evidence of guilt."
+    },
+    {
+      "id": 62,
+      "theme": "Words and the digital world",
+      "title": "A mistake gone viral",
+      "audience": "A 24-year-old male blogger",
+      "player_role": "A 24-year-old male blogger",
+      "situation": "You published an accusation that gained you followers, then learned it was false. Other channels have already republished the post. Without a correction, an innocent person's reputation will continue to suffer, but admitting the mistake will damage trust in you.",
+      "answers": {
+        "harm": "I will delete the post without a correction: discussing it again would only draw attention to the mistake.",
+        "secular-ethical": "I will publish a prominent correction and provide verified information.",
+        "gospel-oriented": "I will publish a correction on my own channel and contact the channels that republished the accusation so they can correct it too. I will offer whatever help I can to restore the person's reputation, without demanding a public acceptance of my apology."
+      },
+      "gospel_reference": "Mt 5:23-24",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about anger and reconciliation. Here, ‘brother’ means someone with whom a relationship has broken down, not necessarily a relative.",
+      "comment": "It is important for a correction to reach the same people who read the false report. Regret alone, or quietly deleting a post, is not enough to restore the harmed person's reputation."
+    },
+    {
+      "id": 63,
+      "theme": "Words and the digital world",
+      "title": "Gossip disguised as a prayer request",
+      "audience": "A woman in a parish group chat",
+      "player_role": "A woman in a parish group chat",
+      "situation": "You have learned about an acquaintance's family crisis and want to describe it in detail in the chat under the guise of asking for prayers. You do not have permission to disclose it.",
+      "answers": {
+        "harm": "I will share all the details in the prayer chat without asking: the more people know, the more specifically they can pray.",
+        "secular-ethical": "I will ask her whether she wants a group prayer request and what information she allows me to share. If she declines, I will post nothing and not explain her reasons to the chat.",
+        "gospel-oriented": "I will offer practical support and pray privately. If a group request is needed, I will agree its wording with her."
+      },
+      "gospel_reference": "Mt 6:6",
+      "gospel_context": "In the Sermon on the Mount, Jesus contrasts private prayer with praying to attract other people's attention.",
+      "comment": "A message's religious form does not override the right to privacy. Private prayer does not require a public retelling of someone else's pain."
+    },
+    {
+      "id": 64,
+      "theme": "Words and the digital world",
+      "title": "A cruel reply to an insult",
+      "audience": "A middle-aged man",
+      "player_role": "A middle-aged man",
+      "situation": "A stranger insulted you online. Information about his children is easy to find on his profile; you want to reply in a way he will remember.",
+      "answers": {
+        "harm": "I will publish his family's details: people learn to control themselves sooner when their loved ones pay for their words.",
+        "secular-ethical": "I will save the evidence, report the violation and limit contact.",
+        "gospel-oriented": "I will calmly ask him once to stop the insults, then block him. I will not publish information about his family or wish harm on him or his loved ones."
+      },
+      "gospel_reference": "Lk 6:27-28",
+      "gospel_context": "Jesus addresses his listeners and speaks about showing goodwill even towards enemies and those who mistreat us.",
+      "comment": "Loving an enemy is compatible with blocking them and seeking protection. It does not require continuing a humiliating exchange."
+    },
+    {
+      "id": 65,
+      "theme": "Words and the digital world",
+      "title": "A portrait in place of a person",
+      "audience": "A community editor",
+      "player_role": "A community editor",
+      "situation": "You are choosing an illustration for a report about alleged fraud; the investigation is ongoing. Someone suggests a striking cover with the accused person's portrait and a large caption highlighting their ethnicity. This could turn readers against an entire group.",
+      "answers": {
+        "harm": "I will highlight the accused person's background as an explanation: readers should know whom to expect this sort of thing from.",
+        "secular-ethical": "I will choose a neutral illustration and report only verified facts, stating that guilt has not yet been established. I will remove any suggestion of collective responsibility.",
+        "gospel-oriented": "I will publish the report without a portrait or emphasis on ethnicity and describe what is known about the alleged scheme. I will also review my earlier posts and correct any that extended an accusation to a whole group."
+      },
+      "gospel_reference": "Jn 7:24",
+      "gospel_context": "During an argument about healing on the Sabbath, Jesus urges his listeners not to judge by outward appearances but to consider the substance of the matter.",
+      "comment": "Responsibility is individual. Exposing deception does not require humiliating an ethnic or any other group."
+    },
+    {
+      "id": 66,
+      "theme": "Words and the digital world",
+      "title": "A secret recording of someone close",
+      "audience": "An adult daughter",
+      "player_role": "An adult daughter",
+      "situation": "After a household argument, your mother began to cry. You recorded this without her knowledge. Publishing the clip without the preceding conversation could win sympathy from your followers, but your mother has not consented to publication.",
+      "answers": {
+        "harm": "I will publish the clip without my mother's permission: otherwise nobody will understand how hard things are for me.",
+        "secular-ethical": "I will not publish the recording. I will suggest discussing the argument with a family therapist or another mediator we both trust.",
+        "gospel-oriented": "I will keep the recording unpublished and try to talk with my mother about what hurt each of us. I will seek support for myself in a confidential conversation."
+      },
+      "gospel_reference": "Mt 18:15",
+      "gospel_context": "Jesus speaks to the disciples about addressing wrongdoing within the community, beginning with a personal conversation. This passage does not set out a procedure for protection from abuse.",
+      "comment": "In an ordinary argument, talking privately can help resolve things without public pressure. If abuse is involved, this advice does not prevent telling professionals or seeking protection."
+    },
+    {
+      "id": 67,
+      "theme": "Words and the digital world",
+      "title": "Fine words, no action",
+      "audience": "A woman running a charity channel",
+      "player_role": "A woman running a charity channel",
+      "situation": "You published an inspiring appeal to help lonely people. Calling a particular woman you support, as you promised to do, seems less important than writing another impressive post.",
+      "answers": {
+        "harm": "I will write another post first and postpone the call again: a post will reach more people than one conversation.",
+        "secular-ethical": "I will make the promised call or honestly hand the commitment over to someone who can help.",
+        "gospel-oriented": "With her consent, I will arrange regular calls from a small team rather than promise to manage alone. I will take on some of the calls and adjust our public promises to the team's actual capacity."
+      },
+      "gospel_reference": "Mt 7:21",
+      "gospel_context": "In the Sermon on the Mount, Jesus contrasts religious appeals to him with actually doing God's will.",
+      "comment": "Fine words about helping cannot replace a promised call. It is better to assess your capacity honestly and keep a small promise than constantly make new promises you do not keep."
+    },
+    {
+      "id": 68,
+      "theme": "Words and the digital world",
+      "title": "Someone else's downfall as entertainment",
+      "audience": "A male pensioner who follows the news",
+      "player_role": "A male pensioner who follows the news",
+      "situation": "A famous person you have long disliked is in serious trouble after doing something wrong. People you know are exchanging jokes about his misfortune and his family.",
+      "answers": {
+        "harm": "I will forward the jokes about his misfortune and family: a public figure should expect that kind of response.",
+        "secular-ethical": "I will distinguish discussing proven wrongdoing from mocking suffering.",
+        "gospel-oriented": "I will ask people to stop joking about his family and will not forward the jokes. I will suggest discussing the proven wrongdoing and support for those harmed, rather than the suffering of uninvolved loved ones."
+      },
+      "gospel_reference": "Jn 8:7",
+      "gospel_context": "The scribes and Pharisees demand that Jesus decide the fate of a woman accused of adultery. In the passage, ‘him’ refers to Jesus and ‘her’ to the accused woman.",
+      "comment": "Refusing to throw stones does not mean pretending no harm was done. It rules out turning moral judgement into a cruel spectacle."
+    },
+    {
+      "id": 69,
+      "theme": "Words and the digital world",
+      "title": "Truth intended to wound",
+      "audience": "A woman after a break-up",
+      "player_role": "A woman after a break-up",
+      "situation": "You know true but intimate details about your former partner's life. They have nothing to do with a threat to others; publishing them would help you feel you had got revenge.",
+      "answers": {
+        "harm": "I will share the intimate details publicly: if they really happened, I have the right to talk about them.",
+        "secular-ethical": "I will not publish private information. If disputes remain after the break-up, I will limit contact to resolving them through lawful procedures, without discussing intimate matters.",
+        "gospel-oriented": "I will not prepare an exposé. I will talk about my pain with a therapist or trusted person in confidence, without revealing unnecessary details of my former partner's life."
+      },
+      "gospel_reference": "Mt 15:11",
+      "gospel_context": "After an argument about ritual handwashing, Jesus addresses the people: the source of moral evil lies not in food but in what people express and do.",
+      "comment": "The moral assessment of speech depends on both its content and an intention to harm. Protection from a real danger remains legitimate."
+    },
+    {
+      "id": 70,
+      "theme": "Words and the digital world",
+      "title": "Being right at any cost",
+      "audience": "A man in a religious discussion",
+      "player_role": "A man in a religious discussion",
+      "situation": "You know the texts well and are winning an argument, but notice that you have begun insulting the woman you are debating. Stopping feels like admitting theological defeat.",
+      "answers": {
+        "harm": "I will keep making sharp personal replies: in matters of truth, gentleness sometimes only gets in the way.",
+        "secular-ethical": "I will stop the insults and return to a respectful discussion of the arguments.",
+        "gospel-oriented": "I will ask forgiveness for the insults and end the argument, suggesting we return to the subject later if we both want to. I will not insist on the last word to prove I am right."
+      },
+      "gospel_reference": "Jn 13:34-35",
+      "gospel_context": "At the last supper, Jesus addresses the disciples and gives them a commandment to love one another.",
+      "comment": "Even in a conversation about faith, we can forget to respect the other person. When defending our beliefs, it matters to notice whether the way we do so causes harm."
+    },
+    {
+      "id": 71,
+      "theme": "Care and vulnerability",
+      "title": "Hurrying past someone who has fallen",
+      "audience": "A man travelling to an important interview",
+      "player_role": "A man travelling to an important interview",
+      "situation": "You are travelling to an important interview and see someone lying in the street; it is unclear whether they need medical help. It is safe to call for help from where you are. A nearby building security guard is willing to stay with the person. If you stop, you might miss your interview.",
+      "answers": {
+        "harm": "I will carry on without calling for help: someone has probably already called, and I only have one interview.",
+        "secular-ethical": "I will call emergency services and pass the phone to the security guard. I will continue only when the dispatcher confirms that help is arranged and I can leave.",
+        "gospel-oriented": "I will call emergency services and follow the dispatcher's safe instructions. If necessary and safe, I will stay until professionals arrive and honestly explain being late for the interview."
+      },
+      "gospel_reference": "Lk 10:33-34",
+      "gospel_context": "In the parable, a robbed and beaten traveller lies beside the road. A Samaritan, a member of a community foreign to the listeners, notices him and helps. The passage describes coming across the injured traveller.",
+      "comment": "In the parable, the Samaritan changes his plans to help an injured person. Helping does not require risking your own life or performing medical procedures you have not been trained to carry out."
+    },
+    {
+      "id": 72,
+      "theme": "Care and vulnerability",
+      "title": "A difficult patient",
+      "audience": "A female nurse",
+      "player_role": "A female nurse",
+      "situation": "A patient insults you and shows no gratitude for your care. He needs his next procedure; you can influence its timing, and there is a separate procedure for protecting staff.",
+      "answers": {
+        "harm": "I will delay this patient's necessary care so he learns that decent treatment should go both ways.",
+        "secular-ethical": "I will ask the senior nurse to arrange a replacement without delaying the procedure and use the established protection against aggression.",
+        "gospel-oriented": "I will carry out the procedure myself if it is safe and ask a colleague beforehand to be present for protection. I will set limits on communication, but will not delay care as punishment for rudeness."
+      },
+      "gospel_reference": "Lk 6:35",
+      "gospel_context": "Jesus addresses the disciples and the people, encouraging them to do good not only for a favour in return.",
+      "comment": "Necessary medical care must not depend on a patient's gratitude. Staff also have the right to protect themselves against insults and aggression."
+    },
+    {
+      "id": 73,
+      "theme": "Care and vulnerability",
+      "title": "A parent with dementia",
+      "audience": "A daughter caring for her father",
+      "player_role": "A daughter caring for her father",
+      "situation": "Your father has dementia and cannot safely be left alone, requiring your constant presence. You are running out of strength. There is money for professional care, but relatives call outside help a failure of love.",
+      "answers": {
+        "harm": "I will leave my father alone all day without the care he needs: otherwise my relatives will never understand how much depends on me.",
+        "secular-ethical": "Taking account of medical advice and my father's needs, I will hire a care professional and agree on duties and pay. I will not reject help because of relatives' reproaches.",
+        "gospel-oriented": "I will propose a specific schedule of manageable contributions from relatives and divide care among those who agree. I will arrange professional support for uncovered periods rather than leave my father alone."
+      },
+      "gospel_reference": "Mt 22:39",
+      "gospel_context": "Jesus is asked about the greatest commandment. After the commandment to love God, he names a second: loving one's neighbour.",
+      "comment": "Loving your neighbour does not rule out caring for yourself. Paid professional care is not inferior to family care simply because the person providing it is hired. Quality, safety, your father's needs and manageable conditions for everyone involved are what matter."
+    },
+    {
+      "id": 74,
+      "theme": "Care and vulnerability",
+      "title": "A friend needs help",
+      "audience": "A young woman",
+      "player_role": "A young woman",
+      "situation": "Your friend has stopped coping with everyday life and speaks about hopelessness. Acquaintances blame laziness and insufficient prayer; you find it difficult to understand his condition.",
+      "answers": {
+        "harm": "I will tell him to pull himself together and pray more instead of seeing professionals: there is no need to turn a life crisis into a diagnosis.",
+        "secular-ethical": "I will listen and offer reliable contacts for professionals so he can choose where to turn. If his life is at risk, I will call emergency help.",
+        "gospel-oriented": "With my friend's consent, I will help him make an appointment and go with him. I will offer manageable help at home. I will offer prayer only if he wants it, never instead of treatment. If his life is at risk, I will call emergency help."
+      },
+      "gospel_reference": "Mt 11:28",
+      "gospel_context": "Jesus invites those who are weary and burdened to come to him. This is a promise of spiritual support, not a rejection of necessary treatment.",
+      "comment": "Words of comfort for the burdened do not replace psychiatric or psychological care. Suffering does not prove moral guilt."
+    },
+    {
+      "id": 75,
+      "theme": "Care and vulnerability",
+      "title": "A letter to a prisoner",
+      "audience": "A man whose acquaintance is serving a sentence",
+      "player_role": "A man whose acquaintance is serving a sentence",
+      "situation": "A man you know committed a real crime and is serving a sentence. People around you think corresponding with him would betray the victims; some even suggest publishing his family's address. You do not want to excuse what he did and are deciding how to respond.",
+      "answers": {
+        "harm": "I will publish his family's address alongside a description of the crime: neighbours should know who lives nearby.",
+        "secular-ethical": "I will not begin a personal correspondence if I am not ready for it. I will still object to publishing the family's address: uninvolved loved ones are not responsible for the crime.",
+        "gospel-oriented": "If I want to and it is safe, I will correspond with him or help in a permitted way. I will not excuse the crime or urge victims to reconcile with him."
+      },
+      "gospel_reference": "Mt 25:36",
+      "gospel_context": "In Jesus' account of the final judgement, the King lists acts of help and speaks of them as done to himself. Being ‘naked’ means lacking clothing.",
+      "comment": "Care for a convicted person and respect for those harmed do not exclude each other. A victim has no obligation to have personal contact with the person who harmed them."
+    },
+    {
+      "id": 76,
+      "theme": "Care and vulnerability",
+      "title": "A person without documents",
+      "audience": "A female social worker",
+      "player_role": "A female social worker",
+      "situation": "Your visitor has lost his documents and has nowhere to sleep. He cannot yet be admitted through the usual process. Emergency accommodation without those documents is legally available, but arranging it would require extra phone calls from you.",
+      "answers": {
+        "harm": "I will refuse without making extra calls: if we make exceptions, people will stop bringing documents altogether.",
+        "secular-ethical": "I will explain how to replace the documents and what services are legally available.",
+        "gospel-oriented": "I will contact the emergency accommodation service myself and help arrange lawful admission. Then I will plan the first steps towards replacing the documents together with the visitor."
+      },
+      "gospel_reference": "Mk 2:27",
+      "gospel_context": "The Pharisees criticise Jesus' disciples for picking heads of grain on the Sabbath. Jesus answers by explaining the purpose of this day of rest.",
+      "comment": "Rules should serve people. Extra help does not require forging documents or bypassing protective procedures."
+    },
+    {
+      "id": 77,
+      "theme": "Care and vulnerability",
+      "title": "A celebration in an inaccessible venue",
+      "audience": "The organiser of a family celebration",
+      "player_role": "The organiser of a family celebration",
+      "situation": "You chose a beautiful, inexpensive venue one floor up, without a lift. An elderly relative cannot manage the stairs. Changing the venue is inconvenient, and he says he does not want to be a nuisance, although he would like to come.",
+      "answers": {
+        "harm": "We will celebrate without him and say he chose not to come: everyone's plans should not change because of one guest.",
+        "secular-ethical": "I will suggest moving the celebration to my relative's home, if he is happy to host and we handle the organisation. I will not treat his refusal of an unsuitable venue as a refusal to meet.",
+        "gospel-oriented": "I will look for an accessible venue, even if it means giving up a beautiful interior. Before booking, I will check with my relative that the place works for him."
+      },
+      "gospel_reference": "Lk 14:13-14",
+      "gospel_context": "Jesus addresses the host of a meal and suggests inviting people who cannot repay him with an invitation in return.",
+      "comment": "Hospitality means not only calling someone invited but also considering whether they can actually take part."
+    },
+    {
+      "id": 78,
+      "theme": "Care and vulnerability",
+      "title": "An awkward request for food",
+      "audience": "A female canteen worker",
+      "player_role": "A female canteen worker",
+      "situation": "At the end of your shift, suitable leftover food can legally and safely be passed on through an established programme. A visitor in need asks for it and is entitled to help, but he has been rude to you before.",
+      "answers": {
+        "harm": "I will not give him food even though the rules entitle him to it: he needs to learn how to speak to staff first.",
+        "secular-ethical": "If I find it difficult to speak calmly with him right now, I will ask a colleague to give him the food he is entitled to under the usual rules. I will not obstruct his access to help.",
+        "gospel-oriented": "I will give him the food according to the rules without making an apology a condition. I will discuss acceptable communication separately."
+      },
+      "gospel_reference": "Mt 25:35",
+      "gospel_context": "In Jesus' account of the final judgement, the King explains that he receives help given to a person in need as help given to himself. A ‘stranger’ here is a traveller without a place to stay.",
+      "comment": "Essential help must not become a tool for personal revenge. Hygiene requirements and safety still apply."
+    },
+    {
+      "id": 79,
+      "theme": "Care and vulnerability",
+      "title": "Talking with a sick mother",
+      "audience": "The adult son of a seriously ill mother",
+      "player_role": "The adult son of a seriously ill mother",
+      "situation": "Your mother is seriously ill and wants to talk with you. You could make a short call or visit, but are afraid to hear about her feelings. You send money and put off talking, calling it concern for her peace of mind.",
+      "answers": {
+        "harm": "I will ask my mother to stop calling me with her worries: I pay for care, and keeping her spirits up is the professionals' job.",
+        "secular-ethical": "I will agree on short, regular calls with my mother and honestly say how much time I can be available. I will not present my own fear as her reluctance to talk.",
+        "gospel-oriented": "I will offer to visit for a period I can manage and listen without feeling I must cheer her up. I will seek support separately to cope with my own fear."
+      },
+      "gospel_reference": "Mt 25:36",
+      "gospel_context": "In Jesus' account of the final judgement, the King lists acts of help and speaks of them as done to himself. Being ‘naked’ means lacking clothing.",
+      "comment": "You cannot always relieve a sick person's suffering, but you can be present and listen. It is also important to consider your own capacity and seek support when needed."
+    },
+    {
+      "id": 80,
+      "theme": "Care and vulnerability",
+      "title": "Small help without acclaim",
+      "audience": "A male pensioner with limited resources",
+      "player_role": "A male pensioner with limited resources",
+      "situation": "You cannot make large donations and consider your help useless. Yet you could regularly call a lonely neighbour or bring water during hot weather.",
+      "answers": {
+        "harm": "I will promise daily calls but set aside no time for them: kind words are supportive too, even if I cannot do everything I promise.",
+        "secular-ethical": "I will ask whether my neighbour wants calls and agree on a schedule I can keep. I will not promise to be available every day if I cannot.",
+        "gospel-oriented": "I will offer to bring water on hot days if my neighbour needs it and I can manage it. I will agree on a time beforehand so this small help is reliable, not merely promised."
+      },
+      "gospel_reference": "Mt 10:42",
+      "gospel_context": "Jesus sends the disciples out to preach and speaks about welcoming and supporting his messengers. Even a small gesture of hospitality matters.",
+      "comment": "Even a small amount of help can matter to the person receiving it. Having little money or strength does not make someone less worthy or devalue what they are able to do."
+    },
+    {
+      "id": 81,
+      "theme": "Society and justice",
+      "title": "A friend in the queue",
+      "audience": "A female public service employee",
+      "player_role": "A female public service employee",
+      "situation": "An acquaintance asks you to let him ahead of people who have been waiting a long time, without any valid reason. He reminds you of a favour he once did for you and accuses you of ingratitude.",
+      "answers": {
+        "harm": "I will let him go first without a valid reason: he helped me once, so now it is my turn to help him out.",
+        "secular-ethical": "I will preserve the queue and explain the lawful grounds for priority service.",
+        "gospel-oriented": "I will not let him ahead of those waiting, but will help him make a regular appointment in an available slot. I will thank him for the earlier favour separately, not at other visitors' expense."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "In the Sermon on the Mount, Jesus sets out a rule for treating others. ‘The law and the prophets’ means the Scriptures familiar to his listeners.",
+      "comment": "Gratitude to an acquaintance does not give you the right to move him ahead at the expense of others in the queue. Priority provided by the rules for those who need it is not the same as a favour through personal connections."
+    },
+    {
+      "id": 82,
+      "theme": "Society and justice",
+      "title": "A free pass for a relative at fault",
+      "audience": "A male witness to an incident",
+      "player_role": "A male witness to an incident",
+      "situation": "Your relative damaged someone else's car and drove away. You witnessed the incident; the owner is looking for witnesses, and your family asks you to lie to preserve good relations.",
+      "answers": {
+        "harm": "I will say my relative was not there: repairing someone else's car is easier than repairing family relationships.",
+        "secular-ethical": "I will report the truth through the proper channel and not obstruct compensation for the damage.",
+        "gospel-oriented": "I will urge my relative to report the incident immediately through the proper channel and help him contact the owner to compensate for the damage. If he refuses, I will give truthful witness testimony myself."
+      },
+      "gospel_reference": "Mt 5:37",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about oaths and truthful speech: a promise should be reliable without extra assurances.",
+      "comment": "Loving a relative is not the same as freeing him from every responsibility. Honesty can be part of caring for him."
+    },
+    {
+      "id": 83,
+      "theme": "Society and justice",
+      "title": "An insulting fundraiser",
+      "audience": "A young woman passing by",
+      "player_role": "A young woman passing by",
+      "situation": "Someone pressures you to donate and says that refusing proves you are heartless. You cannot verify the fundraiser on the spot, and you need the money to get home.",
+      "answers": {
+        "harm": "I will call the fundraiser a thief in the local chat even though I have no evidence: it is better for others not to take the risk.",
+        "secular-ethical": "I will refuse to transfer money under pressure and, if I wish, choose a verified organisation later.",
+        "gospel-oriented": "I will refuse the transfer and keep my fare home. If I want to help, I will later offer an affordable amount of time to a trusted organisation rather than give money under pressure from a stranger."
+      },
+      "gospel_reference": "Mt 10:16",
+      "gospel_context": "Sending the disciples out to preach, Jesus warns them of hostility and danger. The call to innocence appears alongside a call to caution.",
+      "comment": "Helping must remain voluntary. Refusing an unverified fundraiser under pressure does not make someone heartless."
+    },
+    {
+      "id": 84,
+      "theme": "Society and justice",
+      "title": "Your leisure, someone else's work",
+      "audience": "A family on an outing",
+      "player_role": "Someone taking part in a family picnic",
+      "situation": "The rubbish needs clearing after your family picnic. The site's rules make this the guests' responsibility or that of a service they book. A worker nearby is cleaning the paths; you are allowed to make a separate arrangement with him to clean your picnic area. You can afford it.",
+      "answers": {
+        "harm": "I will leave our picnic rubbish without an agreement: the worker is cleaning the paths anyway, so he can clean up after us too.",
+        "secular-ethical": "I will offer the worker separate payment to clean the picnic area. I will leave after he agrees and we settle the work, timing and price; if he declines, I will clean up myself.",
+        "gospel-oriented": "I will collect the rubbish from our picnic and take it to the designated waste collection point. I will not touch dangerous objects and will tell the worker about them."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "In the Sermon on the Mount, Jesus sets out a rule for treating others. ‘The law and the prophets’ means the Scriptures familiar to his listeners.",
+      "comment": "Cleaning up yourselves and booking a cleaning service at a fair, agreed price are equally acceptable. The problem is not paying for a service but imposing work without agreement. The Golden Rule is applied here editorially as a general principle of respect for another person's labour."
+    },
+    {
+      "id": 85,
+      "theme": "Society and justice",
+      "title": "Night-time noise and revenge",
+      "audience": "An elderly male neighbour",
+      "player_role": "An elderly male neighbour",
+      "situation": "Your neighbours have been noisy for several nights. You discover that some noise comes from caring for a sick person, although some could be reduced; your sleep matters too.",
+      "answers": {
+        "harm": "I will make noise when they are resting: otherwise they will not understand what I am going through.",
+        "secular-ethical": "I will document avoidable disturbances and seek protection of quiet through the established procedure. I will distinguish them from unavoidable sounds of caring for a sick person.",
+        "gospel-oriented": "I will protect my rest without revenge and look for a workable solution with the neighbours that takes the illness into account, rather than demand impossible silence at any cost."
+      },
+      "gospel_reference": "Mt 5:9",
+      "gospel_context": "These words of Jesus are one of the Beatitudes in the Sermon on the Mount, addressed to the disciples and the people.",
+      "comment": "Peacemaking considers both sides' needs. It does not require enduring disturbances endlessly or giving up lawful protection."
+    },
+    {
+      "id": 86,
+      "theme": "Society and justice",
+      "title": "A new colleague from another country",
+      "audience": "A woman in a small workplace team",
+      "player_role": "A woman in a small workplace team",
+      "situation": "Your new colleague has arrived from another country and does not yet know the language well. The others suggest giving her all the dirty work and not telling her about her right to breaks.",
+      "answers": {
+        "harm": "I will not explain her right to breaks and will support a special list of duties for her: everyone else started with difficult work too.",
+        "secular-ethical": "I will make sure she receives a clear written guide to her rights and duties, translated if necessary. I will support the same approach to allocating work for everyone.",
+        "gospel-oriented": "I will offer to mentor her while she settles in, if she agrees. I will personally show her how work and breaks are organised and object to giving her all the unpleasant tasks."
+      },
+      "gospel_reference": "Mt 25:35",
+      "gospel_context": "In Jesus' account of the final judgement, the King explains that he receives help given to a person in need as help given to himself. A ‘stranger’ here is a traveller without a place to stay.",
+      "comment": "Our treatment of newcomers shows in everyday work too: clear rules, equal conditions and help settling in. A person's origin does not determine their abilities or justify exploitation."
+    },
+    {
+      "id": 87,
+      "theme": "Society and justice",
+      "title": "Charity in exchange for a vote",
+      "audience": "A local community organiser",
+      "player_role": "A local community organiser",
+      "situation": "You distribute money collected to help residents according to need, while also standing for the building's residents' council. You feel tempted to give help only to public supporters of your candidacy, although the fundraiser included no such condition.",
+      "answers": {
+        "harm": "I will prioritise my supporters even though the fundraiser was for everyone: they support decisions that benefit the whole building.",
+        "secular-ethical": "During the election, I will hand distribution over to an independent group of residents and give them a full account of the funds and applications.",
+        "gospel-oriented": "I will continue distributing the help, but make the criteria, reporting and opportunities for scrutiny transparent. I will not ask recipients for political support or use the assistance in my campaign."
+      },
+      "gospel_reference": "Mt 20:25-26",
+      "gospel_context": "The disciples argue about who comes first. Jesus gathers them and contrasts ruling over people with serving them.",
+      "comment": "Help must not become payment for political support. Even donating your own money does not give you the right to control the recipient's beliefs."
+    },
+    {
+      "id": 88,
+      "theme": "Society and justice",
+      "title": "An unpopular person whose rights were violated",
+      "audience": "A female lawyer",
+      "player_role": "A female lawyer",
+      "situation": "Someone whose beliefs you dislike comes to you after their legal rights have been violated. Helping could upset people you know.",
+      "answers": {
+        "harm": "I will take the case but deliberately miss an important deadline: defending views like these is not in the public interest.",
+        "secular-ethical": "If I realise I cannot handle the case impartially, I will honestly decline before taking on obligations and help find another competent lawyer. I will not harm the case because of the client's beliefs.",
+        "gospel-oriented": "I will take the case if I can handle it conscientiously and defend the violated rights without demanding a change of beliefs. I will explain to acquaintances that legal help does not mean endorsing a client's views."
+      },
+      "gospel_reference": "Mt 5:44-45",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about loving enemies, using the sun and rain shared by different people as an example.",
+      "comment": "Goodwill towards an opponent does not require sharing their beliefs. Legal protection and moral agreement are different things."
+    },
+    {
+      "id": 89,
+      "theme": "Society and justice",
+      "title": "A crying child on the bus",
+      "audience": "A man after an exhausting shift",
+      "player_role": "A man after an exhausting shift",
+      "situation": "You are taking the bus home after an exhausting shift. A child nearby is crying loudly. The parent is trying to soothe the child, but other passengers demand that the family be made to get off, although there is no danger or deliberate misconduct.",
+      "answers": {
+        "harm": "I will post a video of the crying child without the family's consent: public attention will make the parent finally do something.",
+        "secular-ethical": "I will not join in the harassment and will move somewhere quieter if necessary.",
+        "gospel-oriented": "If the parent agrees, I will offer some simple help. I will recognise that things may be hard for the parent and child too, although I am tired myself."
+      },
+      "gospel_reference": "Mk 9:37",
+      "gospel_context": "After the disciples argue about who comes first, Jesus places a child among them, embraces the child and speaks about welcome. The one who sent him is God the Father.",
+      "comment": "You can acknowledge your own tiredness without joining in harassment of the family. If you want to help, it is best to ask the parent first whether help is wanted."
+    },
+    {
+      "id": 90,
+      "theme": "Society and justice",
+      "title": "A celebration not for everyone",
+      "audience": "The female chair of a parents' committee",
+      "player_role": "The female chair of a parents' committee",
+      "situation": "You are organising the class's traditional expensive celebration. Several families cannot afford to take part. The majority suggest holding it without their children and hiding the event from them altogether.",
+      "answers": {
+        "harm": "We will hold the expensive celebration without those children and not tell them: that way nobody will feel awkward.",
+        "secular-ethical": "I will suggest replacing the expensive programme with an affordable celebration for everyone, so the fee does not exclude children. I will not discuss individual families' incomes.",
+        "gospel-oriented": "I will privately ask the families whether help with the cost would suit them and invite willing adults to cover the shortfall voluntarily. If there is not enough money, I will support a more affordable programme for everyone."
+      },
+      "gospel_reference": "Lk 14:13-14",
+      "gospel_context": "Jesus addresses the host of a meal and suggests inviting people who cannot repay him with an invitation in return.",
+      "comment": "A shared meal can be a place of welcome rather than a display of wealth. There is no need to pressure other families into donating."
+    },
+    {
+      "id": 91,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "Accusing someone of ingratitude",
+      "audience": "A woman who regularly helps an acquaintance",
+      "player_role": "A woman who regularly helps an acquaintance",
+      "situation": "An acquaintance received your help but did not thank you in the way you expected. You want to tell everyone about her need and recover a feeling of superiority.",
+      "answers": {
+        "harm": "I will tell our mutual acquaintances how much I did for her and how she responded: people should know whom they are helping.",
+        "secular-ethical": "I will pause my help and tell her directly that I am not ready to continue now. I will not tell others about her need or demand gratitude as payment for past support.",
+        "gospel-oriented": "I will continue only the help I genuinely want to give freely and discuss its extent with her. I will let go of expecting special gratitude and not shame her for reacting differently."
+      },
+      "gospel_reference": "Lk 6:35",
+      "gospel_context": "Jesus addresses the disciples and the people, encouraging them to do good not only for a favour in return.",
+      "comment": "Help without hidden conditions does not oblige the recipient to feel and express exactly what is expected of them. The person helping may still reconsider the extent of support or refuse a burden beyond their capacity."
+    },
+    {
+      "id": 92,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "I am better than these people",
+      "audience": "An elderly male parishioner",
+      "player_role": "An elderly male parishioner",
+      "situation": "You observe the rules and often compare yourself with people who live differently. After someone else's wrongdoing, you are tempted to consider yourself unquestionably closer to God.",
+      "answers": {
+        "harm": "I will take my observance of the rules as proof that I am closer to God than these people: the results of their lives speak for themselves.",
+        "secular-ethical": "I will refuse to judge a person's worth by one action and examine my own mistakes.",
+        "gospel-oriented": "In confession or private prayer, I will name my own mistakes rather than others' wrongdoing. I will choose a practical step towards making amends and not decide which of us is closer to God."
+      },
+      "gospel_reference": "Lk 18:13-14",
+      "gospel_context": "In the parable, two men pray in the temple: a Pharisee lists his virtues, while a tax collector asks for mercy. In the conclusion, ‘this man’ is the tax collector and ‘the other’ is the Pharisee.",
+      "comment": "The parable of the tax collector and the Pharisee challenges spiritual complacency. That includes the temptation to turn the result of this game into a measure of holiness."
+    },
+    {
+      "id": 93,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "Forgiveness without access to your wallet",
+      "audience": "A man whose brother has repeatedly deceived him into giving money",
+      "player_role": "A man whose brother has repeatedly deceived him into giving money",
+      "situation": "Your brother has deceived you into giving him money several times. Now he asks for another large amount and invokes your duty to forgive. You still have financial documents he sent you; you could help with groceries or pay a verified essential bill instead of giving cash.",
+      "answers": {
+        "harm": "I will put my brother's financial documents in a public chat: perhaps publicity will do him more good than another conversation.",
+        "secular-ethical": "I will refuse to give money and offer to buy essential groceries. I will not publish his documents: refusing a loan does not give me the right to disclose his personal information.",
+        "gospel-oriented": "I will not give my brother cash, but with his consent I will directly pay a verified essential bill within my means. I will set the limit of help beforehand and not treat words about forgiveness as grounds for restoring my former trust."
+      },
+      "gospel_reference": "Lk 17:3-4",
+      "gospel_context": "Jesus speaks to the disciples about responsibility and forgiveness between people. To ‘rebuke’ here means to name a wrongdoing directly; ‘brother’ does not necessarily mean a relative.",
+      "comment": "Forgiving does not mean giving money again to someone who has repeatedly deceived you. Trust can be rebuilt gradually through actions, not promises alone."
+    },
+    {
+      "id": 94,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "Refusing revenge after a court ruling",
+      "audience": "A woman harmed by fraud",
+      "player_role": "A woman harmed by fraud",
+      "situation": "A court has upheld your right to compensation. Friends suggest that you also harass the offender's underage children to make him suffer more.",
+      "answers": {
+        "harm": "I will support putting pressure on his children: if lawful recovery is not enough, his family can persuade him to pay sooner.",
+        "secular-ethical": "I will pursue lawful compensation and not harm uninvolved people.",
+        "gospel-oriented": "Through a lawyer, I will offer to discuss a voluntary repayment schedule if it does not weaken my legal protection. I will refuse to harass the children whether or not the offender agrees to pay."
+      },
+      "gospel_reference": "Mt 5:44",
+      "gospel_context": "In the Sermon on the Mount, Jesus addresses his listeners and contrasts revenge with love for one's enemies.",
+      "comment": "Loving an enemy does not require giving up judicial protection. It rules out collective punishment and taking pleasure in innocent people's suffering."
+    },
+    {
+      "id": 95,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "A good deed on camera",
+      "audience": "A well-known male entrepreneur",
+      "player_role": "A well-known male entrepreneur",
+      "situation": "You are funding assistance for a family and preparing a video about your charity programme. You want to show the recipients' tears: a story like that would attract attention and new donations. You are deciding whether filming should be a condition of help.",
+      "answers": {
+        "harm": "I will give help only after the family agrees to have their tears filmed: without persuasive advertising, we will not raise money for the next case.",
+        "secular-ethical": "I will provide help without conditions first. Then I will ask the family to approve an anonymised account of the programme; if they decline, I will not publish their story or reduce support.",
+        "gospel-oriented": "I will help without demanding personal acclaim. For accountability, I will use verifiable data rather than turn someone else's hardship into an advertisement."
+      },
+      "gospel_reference": "Mt 6:1-4",
+      "gospel_context": "In the Sermon on the Mount, Jesus speaks about helping those in need: its purpose should not be reduced to praise and the benefactor's public image.",
+      "comment": "Spending can be accounted for without putting someone else's hardship on display. Receiving help must not depend on a family's agreement to appear in an emotional promotional video."
+    },
+    {
+      "id": 96,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "Admitting you do not know",
+      "audience": "A 50-year-old female lecturer",
+      "player_role": "A 50-year-old female lecturer",
+      "situation": "A student asks a question you cannot answer. You could confidently invent an explanation or admit the gap in your knowledge in front of the class.",
+      "answers": {
+        "harm": "I will give a confident guess as an explanation and stop further questions: doubts about the lecturer disrupt learning.",
+        "secular-ethical": "I will say I do not know, write down the question and prepare a verified explanation for the next class.",
+        "gospel-oriented": "I will admit I do not know and suggest looking for the answer together in reliable sources during the class. I will show how I check information; if we cannot resolve it immediately, I will return to the question later."
+      },
+      "gospel_reference": "Mt 23:12",
+      "gospel_context": "Jesus addresses the crowds and the disciples, warning against pursuing places of honour, titles and superiority over others.",
+      "comment": "A competent lecturer does not have to know the answer to every question. Admitting a gap and checking information is more useful than inventing an explanation to preserve authority."
+    },
+    {
+      "id": 97,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "Service without the right to say no",
+      "audience": "A volunteer group leader",
+      "player_role": "A volunteer group leader",
+      "situation": "A woman in your volunteer group asks for a lighter workload because of her health. You are struggling to draw up the rota. The budget allows payment for the deliveries and cleaning she has been doing, but some team members think all work here should be unpaid.",
+      "answers": {
+        "harm": "I will ask her to explain in front of everyone why her health matters more than service: without a sense of duty, we cannot fill the rota.",
+        "secular-ethical": "I will reduce her workload and book delivery and cleaning services within the budget, agreeing on tasks and pay. Until replacements are arranged, I will reduce our work rather than demand that she sacrifice her health.",
+        "gospel-oriented": "I will take on a manageable share of her tasks and suspend the group's less urgent work. I will explain to the team that health-related limits on workload do not require a public justification."
+      },
+      "gospel_reference": "Mt 23:4",
+      "gospel_context": "Jesus addresses the disciples and the people about scribes and Pharisees who place heavy demands on others but do not help fulfil them. ‘Burdens’ means loads, and the finger is an image of even minimal assistance.",
+      "comment": "A leader has no right to demand work beyond a volunteer's strength. Paid services permitted by the budget do not devalue voluntary help. Hiring workers, sharing tasks within people's capacity or reducing the work are acceptable; sacrificing someone else's health for a rota is not."
+    },
+    {
+      "id": 98,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "An enemy's quiet kindness",
+      "audience": "A man in a long-running feud with a neighbour",
+      "player_role": "A man in a long-running feud with a neighbour",
+      "situation": "During an emergency, the neighbour you have been feuding with helped your family. Acknowledging this aloud means letting go of the convenient picture of him as an entirely bad opponent.",
+      "answers": {
+        "harm": "I will not thank him and will put his help down to self-interest: one incident is no reason to change an established opinion.",
+        "secular-ethical": "I will honestly thank him for this specific action without denying unresolved disagreements.",
+        "gospel-oriented": "I will thank my neighbour and suggest calmly discussing how to end our long-running feud. I will accept a refusal to talk and not make my gratitude conditional on his apology."
+      },
+      "gospel_reference": "Mt 5:9",
+      "gospel_context": "These words of Jesus are one of the Beatitudes in the Sermon on the Mount, addressed to the disciples and the people.",
+      "comment": "Peacemaking can begin by acknowledging good in an opponent. It does not require forgetting facts or abandoning reasonable boundaries."
+    },
+    {
+      "id": 99,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "Hiding behind everyone's sins",
+      "audience": "A woman who deceived a female friend",
+      "player_role": "A woman who deceived a female friend",
+      "situation": "Your friend asks you to explain your deception. You want to reply that everyone is sinful, so nobody has the right to demand that you make amends.",
+      "answers": {
+        "harm": "I will remind her that everyone is sinful: before demanding that I make amends, she should put her own life in order.",
+        "secular-ethical": "I will explain in writing what I lied about and propose a concrete plan to repair the consequences. I will not turn the conversation to her mistakes.",
+        "gospel-oriented": "I will offer a personal conversation to admit the deception and hear what harm it caused. I will begin making amends within my means even if she does not want to meet or forgive me."
+      },
+      "gospel_reference": "Mt 3:8",
+      "gospel_context": "John the Baptist addresses the Pharisees and Sadducees who have come to him. ‘Fruit worthy of repentance’ means actions showing real change, not merely words about it.",
+      "comment": "John the Baptist speaks about actions that confirm repentance. The fact that everyone can make mistakes does not remove the need to admit your own deception and repair its consequences."
+    },
+    {
+      "id": 100,
+      "theme": "Conscience, forgiveness and humility",
+      "title": "After a failure",
+      "audience": "A person of any age",
+      "player_role": "A person of any age",
+      "situation": "You did something wrong, recognised it and now feel that all is lost for you. You are tempted either to justify everything or give up trying to change: if you cannot achieve perfection, there is no point in trying.",
+      "answers": {
+        "harm": "I will not try to put anything right: if I cannot become perfect anyway, individual efforts make no difference.",
+        "secular-ethical": "I will accept responsibility, begin repairing the consequences and seek support.",
+        "gospel-oriented": "I will take steps to make amends and turn to God with repentance and hope. I will not replace repentance with either self-justification or the belief that returning is impossible."
+      },
+      "gospel_reference": "Lk 15:20-24",
+      "gospel_context": "In the parable, the younger son has squandered his share of the estate and returns to his father. At the beginning, ‘he’ refers to the son. The father welcomes him; being ‘dead, and alive again’ expresses the joy of his return, not a literal resurrection.",
+      "comment": "In the parable, the father welcomes his returning son rather than declaring him lost for ever. After a mistake, you can accept responsibility and begin repairing the consequences without demanding perfection from yourself."
+    }
+  ]
+}

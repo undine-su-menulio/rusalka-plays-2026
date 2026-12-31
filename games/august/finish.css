@@ -1,0 +1,13 @@
+/* A whole, uncropped artwork miniature and compact completion details. */
+#finish-dialog .panel{padding:18px 24px}
+#finish-dialog .panel h2{margin:8px 0}
+#finish-preview{display:block;width:min(100%,calc(min(24dvh,190px) * var(--art-ratio)));height:auto;aspect-ratio:var(--art-ratio);object-fit:contain;margin:12px auto 10px;border-radius:4px;box-shadow:0 3px 10px #544c2326}
+#finish-dialog .results{gap:8px 20px;margin:8px 0;flex-wrap:wrap}
+#finish-dialog .results>div{display:flex;flex:0 1 auto;align-items:baseline;justify-content:center;gap:6px}
+#finish-dialog .results strong{font-size:18px;line-height:1.3}
+#finish-dialog .results span{font-size:12px;line-height:1.4;margin:0}
+#finish-dialog .wish{margin:10px 0;line-height:1.5}
+#finish-dialog .finish-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+#finish-dialog .finish-actions button{min-width:0;width:100%;min-height:38px;padding:8px;margin:0;font-size:12px;line-height:1.5}
+@media(max-width:370px){#finish-dialog .panel{padding:12px 6px}#finish-dialog .finish-actions{gap:6px}#finish-dialog .results{gap:6px 12px}#finish-dialog .results strong{font-size:16px}#finish-dialog .results span{font-size:11px}}
+@media(max-height:520px) and (min-width:701px){#finish-dialog .panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:6px 18px}#finish-dialog .panel>.eyebrow,#finish-dialog .panel>h2,#finish-dialog .panel>.lead{grid-column:2;margin:0}#finish-preview{grid-column:1;grid-row:1/6;width:min(100%,calc(56dvh * var(--art-ratio)));margin:auto;max-height:56dvh}#finish-dialog .results,#finish-dialog .wish,#finish-dialog .finish-actions{grid-column:2;margin:0}#finish-dialog .wish{display:none}}

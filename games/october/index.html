@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#071727">
+  <meta name="description" content="Октябрь. Общий ритм — космический танцевальный дуэт девушки и ИИ.">
+  <title>Октябрь · Общий ритм</title>
+  <link rel="stylesheet" href="style.css?v=82-3">
+  <link rel="stylesheet" href="typography.css?v=1">
+  <link rel="stylesheet" href="../../assets/i18n/games.css?v=month-palettes-2">
+  <link rel="stylesheet" href="i18n.css?v=1">
+  <script src="../../assets/i18n/runtime.js?v=month-palettes-2" defer></script>
+  <script src="../../assets/i18n/bindings.js?v=1" defer></script>
+  <script src="translations.js?v=october-reviewed-2" defer></script>
+  <script src="i18n.js?v=1" defer></script>
+  <script src="track.js?v=82-2" defer></script>
+  <script src="game.js?v=82-i18n-5" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html"><span aria-hidden="true">✧</span>2026 год Русалки с Луны</a>
+      <div class="header-right"><span class="chapter">10 / 12 · ОКТЯБРЬ</span><button id="sound" class="icon-button sound-button" aria-label="Выключить звук" aria-pressed="false" title="Выключить звук">♪</button></div>
+    </header>
+    <section class="game is-welcome" tabindex="-1" aria-label="Танцевальная игра «Общий ритм»">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <div class="vignette" aria-hidden="true"></div>
+      <div class="scene-fade" aria-hidden="true"></div>
+      <div class="hud" id="hud" hidden>
+        <div class="stat"><span>ОЧКИ</span><strong id="score">0</strong></div>
+        <div class="sync"><span>СИНХРОННОСТЬ <b id="sync-value">0%</b></span><div class="sync-track"><i id="sync-fill"></i></div><small id="combo">Найдите общий ритм</small></div>
+        <div class="hud-right"><div class="stat"><span>ОСТАЛОСЬ</span><strong id="time">1:22</strong></div><button id="pause" class="icon-button" aria-label="Пауза" title="Пауза — Escape или P">Ⅱ</button></div>
+      </div>
+      <div class="play-ui" id="play-ui" hidden>
+        <div class="cues">
+          <div class="cue response" id="response"><span>ТЫ · ПОВТОРИ</span><strong id="target-symbol">·</strong><small id="target-hint">Дождись сигнала</small><div class="cue-track"><i id="cue-fill"></i></div></div>
+          <div class="cue demonstration"><span>ИИ · СМОТРИ</span><strong id="robot-symbol">·</strong><small>Повтори на следующем ударе</small></div>
+        </div>
+        <div class="feedback" id="feedback" aria-live="off"></div>
+        <div class="dance-labels" aria-hidden="true"><span>ТЫ</span><span>ИИ</span></div>
+        <div class="controls-panel">
+          <div class="controls-heading"><span id="pace">НАХОДИМ РИТМ</span><span class="desktop-copy">Стрелки + пробел</span><span class="touch-copy">Повторяй подсвеченную кнопку</span></div>
+          <div class="dance-controls" role="group" aria-label="Танцевальные движения">
+            <button data-move="4" aria-label="Влево"><span>←</span><small>ВЛЕВО</small></button>
+            <button data-move="3" aria-label="Вниз"><span>↓</span><small>ВНИЗ</small></button>
+            <button data-move="2" aria-label="Вверх"><span>↑</span><small>ВВЕРХ</small></button>
+            <button data-move="1" aria-label="Вправо"><span>→</span><small>ВПРАВО</small></button>
+            <button data-move="5" class="space-button" aria-label="Звёздный прыжок, пробел"><span>✧</span><small>ПРОБЕЛ</small></button>
+          </div>
+        </div>
+      </div>
+      <div class="countdown" id="countdown" hidden aria-live="assertive">3</div>
+      <div class="overlay" id="overlay">
+        <section class="card start-card" id="start-screen" aria-labelledby="start-title">
+          <div class="eyebrow">ОКТЯБРЬ · ЧЕЛОВЕК И НЕЙРОСЕТЬ</div>
+          <div class="orbit-mark" aria-hidden="true">✧</div>
+          <h1 id="start-title">Общий<br><em>ритм</em></h1>
+          <p class="intro">Два разных мира.<br>Один танец среди созвездий.</p>
+          <div class="instructions"><strong>Робот показывает — ты повторяешь.</strong><p>Повторяй движения в космическом танце.</p><div class="key-legend" aria-label="Стрелки и пробел"><div class="arrow-keys"><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd></div><span>ПРОБЕЛ <b aria-hidden="true">✧</b></span></div></div>
+          <button id="start" class="primary-button" disabled>Загружаем созвездия…</button>
+          <p class="details">1:22, движения всё чаще.<br>Промахи не останавливают танец.</p>
+          <p id="load-error" class="load-error" role="alert" hidden></p>
+        </section>
+        <section class="card" id="pause-screen" hidden aria-labelledby="pause-title">
+          <div class="eyebrow">ПАУЗА В НЕВЕСОМОСТИ</div>
+          <div class="orbit-mark" aria-hidden="true">Ⅱ</div>
+          <h2 id="pause-title">Космос подождёт</h2>
+          <p class="intro">Продолжим с того же движения.<br>Перед возвращением будет отсчёт.</p>
+          <p id="audio-error" class="load-error" role="alert" hidden></p>
+          <button id="resume" class="primary-button">Продолжить →</button>
+        </section>
+        <section class="card end-card" id="end-screen" hidden aria-labelledby="end-title">
+          <div class="eyebrow">НА ОДНОЙ ВОЛНЕ</div>
+          <h2 id="end-title">Созвездие дуэта</h2>
+          <p class="intro" id="result-message"></p>
+          <div class="result"><strong id="result-score">0</strong><span>очков за общий танец</span></div>
+          <div class="result-stats"><div><strong id="result-accuracy">0%</strong><span>точность</span></div><div><strong id="result-combo">0</strong><span>лучшая серия</span></div><div><strong id="result-hits">0 / 0</strong><span>движений</span></div></div>
+          <p class="best" id="best"></p>
+          <div class="round-actions"><button id="continue-track" class="primary-button">Продолжить песню →</button><button id="restart" class="primary-button secondary-button">Песня с начала ↻</button></div>
+          <p class="details" id="segment-note"></p>
+          <p class="details" id="result-details"></p>
+        </section>
+      </div>
+      <div id="announcement" class="visually-hidden" role="status" aria-live="polite"></div>
+    </section>
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span>•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span>•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </main>
+</body>
+</html>

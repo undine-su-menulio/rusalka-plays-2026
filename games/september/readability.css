@@ -1,0 +1,52 @@
+/* Large type belongs to dossiers. Start/pause/end retain the shared monthly
+   type scale from typography.css, including its responsive sizes. */
+:root{font-size:17px}
+.primary,.secondary,.text-button,.quiet-button{font-size:17px;min-height:48px}
+.eyebrow,.desk-header .eyebrow,.local-rule .eyebrow,.applicant .eyebrow{font-size:14px;letter-spacing:.035em}
+.notice,.status-note,.dossier-note,.desk-disclaimer,.verdict .verdict-footnote,.dialog-inner>.rules-fine{font-size:15px;line-height:1.75}
+.day-score>span,.paper-topline,.choice-heading>span,.choice-state,.review-item .review-label{font-size:13px;letter-spacing:.02em}
+.day-score>strong{font-size:30px}.day-score small{font-size:17px}
+.paper-topline{flex-wrap:wrap}
+.document-list,.local-rule>p:last-child,.commission ul,.choice,.verdict>p,.review-item p{font-size:18px;line-height:1.75}
+.portfolio-block h3,.commission h3,.choice-heading h3{font-size:18px;line-height:1.5}
+.applicant h2{font-size:27px;overflow-wrap:anywhere}
+.exam,.exam>span{font-size:15px}.exam strong{font-size:24px}
+.choice-letter{font-size:15px;width:30px;height:30px;flex-basis:30px}
+.verdict h3{font-size:21px}
+.review>p,.review-item .review-delta{font-size:17px}.review-item h3{font-size:23px}
+.dialog-inner>p,.rule-steps,.outcome-legend p{font-size:17px;line-height:1.75}
+.dialog-inner>.eyebrow{font-size:14px}.dialog-close{font-size:26px}
+.scene{height:auto;min-height:max(600px,calc(100svh - 164px));max-height:none;padding:24px 20px;grid-template-columns:minmax(0,1fr)}
+.scene .card{max-height:none;overflow:visible}
+.desk-header{flex-wrap:wrap}
+.desk-tools{flex-wrap:wrap}
+.day-progress{font-size:22px}
+.folders li{font-size:15px}
+.portfolio-art{width:88px;height:88px}
+@media(max-width:1000px){.case-layout{grid-template-columns:minmax(0,1fr)}.desk-header>.folders{order:3;flex-basis:100%;justify-content:center}.desk-tools{margin-left:auto}.dossier,.local-rule,.commission,.verdict{padding:22px}.applicant{gap:20px}.portrait-frame{flex-basis:108px;min-height:144px}.portrait-frame img{width:108px;height:144px}}
+@media(max-width:600px){
+  .scene{min-height:580px;padding:18px 12px}.card{padding:24px 18px}
+  .welcome-art{height:90px}
+  .document-list,.local-rule>p:last-child,.commission ul,.choice,.verdict>p,.review-item p{font-size:17px;line-height:1.75}
+  .primary,.secondary,.text-button,.quiet-button{font-size:16px;min-height:48px}
+  .desk-header{align-items:flex-start;gap:18px}.desk-tools{width:100%;margin:0;justify-content:flex-end;gap:10px}.day-score{margin-right:auto;text-align:left}
+  .desk-header .eyebrow,.applicant .eyebrow,.local-rule .eyebrow{font-size:13px}
+  .day-score>span,.paper-topline,.choice-heading>span,.choice-state{font-size:13px}
+  .day-score>strong{font-size:28px}.day-score small{font-size:16px}.day-progress{font-size:22px}
+  .dossier,.local-rule,.commission,.verdict{padding:20px 16px}
+  .applicant{align-items:flex-start;gap:14px}.applicant h2{font-size:24px}.portrait-frame{flex-basis:82px;min-height:125px}.portrait-frame img{width:82px;height:125px}
+  .exam,.exam>span{font-size:15px}.exam strong{font-size:23px}
+  .portfolio-block h3,.commission h3,.choice-heading h3{font-size:18px}.choice-heading{flex-wrap:wrap}
+  .choice{padding:16px 12px;gap:10px}.choice.selected{padding:15px 11px}
+  .status-note,.dossier-note,.desk-disclaimer,.verdict .verdict-footnote,.dialog-inner>.rules-fine{font-size:15px}
+  .dialog-inner{padding:30px 20px}.dialog-inner>p,.rule-steps,.outcome-legend p{font-size:17px}
+  .page-header{flex-wrap:wrap}.brand{max-width:230px}.chapter{max-width:none;white-space:normal;text-align:right}
+  .portfolio-art{width:68px;height:68px}
+}
+@media(max-width:360px){.applicant{display:block}.portrait-frame{float:right;width:82px;height:125px;margin:0 0 12px 12px}.applicant-copy{min-height:138px}.applicant h2{font-size:23px}.paper-topline{font-size:12px}.card{padding:22px 15px}.scene{padding:14px 10px}.choice-letter{flex-basis:27px;width:27px;height:27px}}
+/* Explicitly protect overlay controls and supporting text from dossier rules. */
+#start-screen .hero-description{font-size:var(--type-body)}
+#start-screen .menu-meta{font-size:var(--type-detail)!important}
+#start-screen .text-button,#start-screen .secondary,#pause-screen .text-button,#end-screen .text-button{font-size:var(--type-button)}
+#start-screen .notice{font-size:var(--type-detail)}
+#start-screen .eyebrow,#pause-screen .eyebrow,#end-screen .eyebrow{font-size:var(--type-label)}

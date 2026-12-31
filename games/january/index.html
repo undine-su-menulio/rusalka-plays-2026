@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#edf0ea">
+  <meta name="description" content="Январь. Литературная поездка по зимней Москве: десять остановок, пять книг и новая глава впереди. Без ограничения времени.">
+  <title>Январь · Навстречу новым историям</title>
+  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="typography.css?v=2">
+  <script src="quotes-data.js?v=6" defer></script>
+  <script src="game.js?v=12" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header"><a class="brand" href="../../index.html"><span aria-hidden="true">✧</span> 2026 год Русалки с Луны</a><span class="chapter">01 / 12 · ЯНВАРЬ</span></header>
+    <section class="game" aria-label="Литературная поездка по Москве">
+      <div class="stage" id="stage" aria-label="Зимняя Москва">
+        <div class="panorama" id="panorama" aria-hidden="true"></div>
+        <div class="sky-wash" aria-hidden="true"></div>
+        <div class="hud" id="hud" hidden>
+          <div class="route-stat"><span class="eyebrow">ПУТЬ К НОВОЙ ГЛАВЕ</span><div class="route" id="route" aria-label="Пройдено 0 из 10 остановок"><span id="route-count">0 / 10</span><div class="route-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+          <div class="hud-right"><button class="pause-button" id="pause" aria-label="Пауза" title="Пауза — Escape или P">Ⅱ</button></div>
+        </div>
+        <section class="quotation" id="quotation" aria-labelledby="quote-heading" hidden>
+          <span class="eyebrow" id="quote-heading">УЗНАЕШЬ ЭТУ ИСТОРИЮ?</span>
+          <blockquote id="quote-text"></blockquote>
+          <p class="quote-hint" id="quote-hint">Выбери произведение внизу</p>
+        </section>
+        <p class="travel-caption" id="travel-caption" hidden>У каждой улицы — своя история</p>
+        <div class="signal" id="signal" hidden><img id="signal-red" src="assets/signal-red.png" alt="Красный сигнал светофора"><img id="signal-green" src="assets/signal-green.png" alt="Зелёный сигнал светофора" hidden></div>
+        <img class="car" id="car" src="assets/car.png" alt="Зелёная машина едет направо">
+      </div>
+      <div class="book-deck" id="book-deck" aria-label="Выбери произведение">
+        <div class="deck-heading"><span id="feedback" role="status" aria-live="polite">Пять книг. Десять остановок. Одна новая дорога.</span><span class="keyboard-hint">Клавиши 1–5 · пауза P</span></div>
+        <div class="books" id="books">
+          <button class="book" data-work="onegin" disabled><img src="assets/book-onegin.webp" alt=""><span><strong class="book-title">Евгений Онегин</strong><small class="book-author">А. Пушкин</small></span><kbd aria-hidden="true">1</kbd></button>
+          <button class="book" data-work="monday" disabled><img src="assets/book-monday.webp" alt=""><span><strong class="book-title">Чистый понедельник</strong><small class="book-author">И. Бунин</small></span><kbd aria-hidden="true">2</kbd></button>
+          <button class="book" data-work="master" disabled><img src="assets/book-master.webp" alt=""><span><strong class="book-title">Мастер и Маргарита</strong><small class="book-author">М. Булгаков</small></span><kbd aria-hidden="true">3</kbd></button>
+          <button class="book" data-work="moscow" disabled><img src="assets/book-moscow.webp" alt=""><span><strong class="book-title">Москва и москвичи</strong><small class="book-author">В. Гиляровский</small></span><kbd aria-hidden="true">4</kbd></button>
+          <button class="book" data-work="sisters" disabled><img src="assets/book-sisters.webp" alt=""><span><strong class="book-title">Три сестры</strong><small class="book-author">А. Чехов</small></span><kbd aria-hidden="true">5</kbd></button>
+        </div>
+      </div>
+      <div class="overlay" id="overlay">
+        <section class="welcome panel" id="start-screen" aria-labelledby="start-title">
+          <span class="eyebrow">ЯНВАРЬ · ЛИТЕРАТУРНАЯ ДОРОГА</span><div class="ornament" aria-hidden="true">✧ — ✧</div>
+          <h1 id="start-title">Навстречу<br><em>новым историям</em></h1>
+          <div class="instructions"><p>Прочитай цитату и выбери<br><b>картинку нужной книги</b>.</p><p>Верно — едем дальше.<br>Ошибка — покажем ответ<br>и дадим новую цитату.</p></div>
+          <button class="primary" id="start" disabled>Готовим дорогу…</button>
+          <p class="details">10 остановок · любой верный ответ открывает путь<br>Без ограничения времени</p>
+          <p id="load-error" class="load-error" role="alert" hidden></p>
+          <button class="secondary" id="retry" hidden>Повторить загрузку</button>
+          <noscript><p>Для игры нужно включить JavaScript.</p></noscript>
+        </section>
+        <section class="panel" id="pause-screen" aria-labelledby="pause-title" hidden>
+          <span class="eyebrow">НЕБОЛЬШАЯ ОСТАНОВКА</span><div class="ornament" aria-hidden="true">❄</div><h2 id="pause-title">Дорога подождёт</h2><p class="intro">Поездка на паузе.</p><button class="primary" id="resume">Продолжить →</button><button class="secondary" id="pause-restart">Начать сначала</button>
+        </section>
+        <section class="letter-screen" id="letter-screen" aria-label="Письмо Владимира Гиляровского" hidden>
+          <header class="finish-message" tabindex="-1">
+            <span class="eyebrow">ВСЕ ДЕСЯТЬ ОСТАНОВОК ПОЗАДИ</span>
+            <h2>Вы въезжаете на новые<br>страницы вашей жизни!</h2>
+            <p class="finish-wish">Удачи в пути! <svg class="wish-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21C10 19.5 2 14.5 2 8.5C2 2 10 1 12 6C14 1 22 2 22 8.5C22 14.5 14 19.5 12 21Z"/></svg></p>
+            <p>Знакомые истории остались позади, а впереди — ваши собственные. Пусть напутствием станут слова Владимира Гиляровского: о прошлом, из которого вырастает будущее.</p>
+          </header>
+          <article class="letter" tabindex="0">
+            <div class="letter-ornament" aria-hidden="true">❦</div>
+            <blockquote><p>Грядущее проходит предо мною...<br>И минувшее проходит предо мной.</p><p>На пёстром фоне хорошо знакомого мне прошлого я вижу растущую не по дням, а по часам новую Москву. Она ширится, стремится вверх и вниз, в неведомую доселе стратосферу</p></blockquote>
+            <p class="signature">Владимир Гиляровский</p>
+          </article>
+          <p class="letter-result" id="letter-result"></p><button class="primary" id="restart">Ещё одна поездка ↻</button>
+        </section>
+      </div>
+      <div class="visually-hidden" id="announcement" role="status" aria-live="polite"></div>
+    </section>
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span>•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span>•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </main>
+</body>
+</html>

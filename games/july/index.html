@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#e8f2f8">
+  <meta name="description" content="Июль. Минута волейбола без сетки в пейзажах Турции и стиле медной гравировки. Русский и турецкий языки.">
+  <title>Июль · На одной волне</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="typography.css?v=9">
+  <script src="data.js?v=3" defer></script>
+  <script src="i18n.js?v=author-terms-13" defer></script>
+  <link rel="stylesheet" href="../../assets/i18n/games.css?v=month-palettes-2">
+  <script src="../../assets/i18n/runtime.js?v=month-palettes-2" defer></script>
+  <script src="translations.js?v=author-terms-2" defer></script>
+  <script src="music.js?v=1" defer></script>
+  <script src="engine.js?v=1" defer></script>
+  <script src="game.js?v=11" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html"><span aria-hidden="true">✧</span><span data-i18n="brand">2026 год Русалки с Луны</span></a>
+      <div class="header-right"><div class="languages" role="group" data-label="language"><button type="button" id="lang-ru" lang="ru" aria-pressed="true">RU</button><button type="button" id="lang-tr" lang="tr" aria-pressed="false">TR</button></div><div class="music-controls" role="group" data-label="musicGroup"><button id="music-toggle" type="button" aria-pressed="false" aria-label="Выключить музыку">Музыка: вкл.</button><label for="music-volume" class="sr-only" data-i18n="musicVolume">Громкость музыки</label><input id="music-volume" type="range" min="0" max="100" step="1" value="20" aria-valuetext="20%"></div><span class="chapter" data-i18n="chapter">07 / 12 · ИЮЛЬ</span></div>
+    </header>
+    <audio id="background-music" src="assets/Июль Турецкий.mp3" preload="none" loop></audio>
+
+    <section class="game-shell" id="game-shell" data-label="game">
+      <section id="welcome-screen" class="welcome-screen" aria-labelledby="welcome-title">
+        <div class="panel welcome-panel">
+          <span class="eyebrow" data-i18n="summer">ИЮЛЬ · МИНУТА ВМЕСТЕ</span>
+          <div class="ornament" aria-hidden="true">✧</div>
+          <h1 id="welcome-title" data-i18n="welcomeTitle">На одной<br><em>волне</em></h1>
+          <p class="lead" data-i18n="craftIntro">Бакырджилык (bakırcılık) — традиционное искусство обработки и гравировки меди в Эрзинджане.</p>
+          <div class="instructions"><p data-i18n="welcomeRules">Играем в волейбол. Выбери, за кого, с кем и где хочешь играть. Передвигай персонажа влево и вправо под мяч. Цель&nbsp;— удержать мяч в воздухе.</p></div>
+          <div class="welcome-controls" data-i18n="welcomeControls"><strong class="controls-title">Как управлять</strong><span><strong>На компьютере — клавиатурой:</strong><br>нажимай <kbd>←</kbd> <kbd>→</kbd> или <kbd>A</kbd> <kbd>D</kbd>, чтобы двигаться.</span><span><strong>На телефоне:</strong> веди пальцем по полю или нажимай кнопки <kbd>←</kbd> <kbd>→</kbd> под ним.</span></div>
+          <button class="primary" type="button" id="welcome-start" data-i18n="welcomeStart">К игре →</button>
+          <p class="details" data-i18n="artNote">17 персонажей · 9 мест · 60 секунд</p>
+        </div>
+      </section>
+
+      <section id="people-screen" class="setup-screen" aria-labelledby="people-title" hidden>
+        <div class="intro"><span class="eyebrow" data-i18n="stepPeople">01 / 03 · ВЫБЕРИ ПАРУ</span><h2 id="people-title" data-i18n="pairTitle">С кем сыграем?</h2></div>
+        <div class="step-line"><button type="button" class="text-button" id="back-welcome" data-i18n="backWelcome">← На главный экран</button><button type="button" class="text-button" id="random-people" data-i18n="randomPair">Случайная пара ↝</button></div>
+        <div class="roles" role="group" data-label="roles">
+          <button class="role" id="role-player" type="button" aria-pressed="true"><img id="player-preview" alt=""><span><small data-i18n="you">Ты играешь</small><strong id="player-name"></strong><span class="role-note" data-i18n="yourControls">Стрелки / A, D / касание</span></span></button>
+          <span class="pair-mark" aria-hidden="true">&</span>
+          <button class="role" id="role-partner" type="button" aria-pressed="false"><img id="partner-preview" alt=""><span><small data-i18n="partner">Твой партнёр</small><strong id="partner-name"></strong><span class="role-note" data-i18n="computer">Управляет компьютер</span></span></button>
+        </div>
+        <p class="selection-caption" id="selection-caption" aria-live="polite"></p>
+        <div class="roster" id="roster" role="group" data-label="roster"></div>
+        <div class="setup-bottom"><p class="details" data-i18n="artNote">17 персонажей · 9 мест · 60 секунд</p><button class="primary" type="button" id="to-places" data-i18n="choosePlace">Выбрать место →</button></div>
+      </section>
+
+      <section id="places-screen" class="setup-screen" aria-labelledby="places-title" hidden>
+        <div class="intro"><span class="eyebrow" data-i18n="stepPlaces">02 / 03 · ВЫБЕРИ МЕСТО</span><h2 id="places-title" data-i18n="where">Где сыграем?</h2><p class="lead" data-i18n="placeIntro">Знакомые места, новая маленькая история.</p></div>
+        <div class="step-line"><button type="button" class="text-button" id="back-people" data-i18n="backPair">← К выбору пары</button><button type="button" class="text-button" id="random-place" data-i18n="randomPlace">Случайное место ↝</button></div>
+        <div class="places" id="places" role="group" data-label="places"></div>
+        <div class="setup-bottom place-launch"><p class="details" data-i18n="shortRules">Двигайся под мяч — персонаж отобьёт его сам.<br>Постепенно темп ускорится. Падение — не конец игры.</p><button class="primary" type="button" id="start" data-i18n="start">Играть</button></div>
+        <p class="load-error" id="load-error" role="alert" hidden></p>
+      </section>
+
+      <section class="match-screen" id="match-screen" data-label="match" hidden>
+        <header class="hud" id="hud">
+          <div class="match-location"><span class="eyebrow" data-i18n="stepGame">03 / 03 · ВОЛЕЙБОЛ БЕЗ СЕТКИ</span><strong id="match-place"></strong></div>
+          <div class="stats"><div class="stat"><span data-i18n="time">ОСТАЛОСЬ</span><strong id="time">1:00</strong></div><div class="stat"><span data-i18n="hits">ОТБИВАНИЙ</span><strong id="hits">0</strong></div><div class="stat"><span data-i18n="rally">СЕРИЯ</span><strong id="rally">0</strong></div></div>
+          <div class="match-tools"><button class="icon-button" id="fullscreen" type="button" data-label="fullscreen" title="Полный экран">⛶</button><button class="icon-button" id="pause" type="button" data-label="pause">Ⅱ</button></div>
+        </header>
+        <div class="court" id="court" tabindex="0" role="application" data-label="court">
+          <div class="court-viewport" id="court-viewport"><div class="court-artwork" id="court-artwork">
+            <canvas id="canvas" width="1200" height="675" aria-hidden="true"></canvas>
+            <div class="court-message" id="court-message" role="status"></div>
+          </div></div>
+          <div class="player-tag" id="you-tag"></div><div class="player-tag partner-tag" id="ai-tag"></div>
+        </div>
+        <div class="match-bottom" id="match-bottom"><div class="move-buttons" role="group" data-label="movement"><button type="button" id="move-left" data-label="left">←</button><button type="button" id="move-right" data-label="right">→</button></div><p id="control-hint" data-i18n="controlHint">← → или A / D · на телефоне веди пальцем по полю</p><span class="tempo" id="tempo"></span></div>
+        <p class="sr-only" id="match-announcement" aria-live="polite"></p>
+      </section>
+
+      <div class="overlay" id="overlay" hidden>
+        <section class="panel" id="pause-panel" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden>
+          <span class="eyebrow" data-i18n="breather">НЕБОЛЬШАЯ ОСТАНОВКА</span><div class="ornament" aria-hidden="true">✧</div><h2 id="pause-title" data-i18n="pauseTitle">Мяч подождёт</h2><p class="lead" data-i18n="pauseText">Минута на паузе.<br>Вернёмся к вашей общей игре?</p><p class="details" data-i18n="pauseHelp">Двигайся влево-вправо под падающий мяч. Отбивание автоматическое. Стрелки или A/D; на телефоне — касание, движение пальца или кнопки внизу. P / Escape — пауза.</p><button class="primary" id="resume" type="button" data-i18n="resume">Продолжить →</button><button class="secondary" id="pause-choose" type="button" data-i18n="chooseAgain">Выбрать другую пару</button>
+        </section>
+        <section class="panel" id="finish-panel" role="dialog" aria-modal="true" aria-labelledby="finish-title" hidden>
+          <span class="eyebrow" data-i18n="minuteDone">МИНУТА СЛОЖИЛАСЬ</span><div class="ornament" aria-hidden="true">♡</div><h2 id="finish-title" data-i18n="finishTitle">На одной волне</h2><p class="lead" id="finish-pair"></p><div class="results"><div><strong id="result-hits">0</strong><span data-i18n="resultHits">отбиваний вместе</span></div><div><strong id="result-best">0</strong><span data-i18n="resultBest">лучшая серия</span></div><div><strong id="result-drops">0</strong><span data-i18n="resultDrops">новых подач</span></div></div><p class="wish" data-i18n="wish">Пусть рядом всегда будет тот,<br>кто поддержит твою подачу.</p><button class="primary" id="again" type="button" data-i18n="again">Ещё одну минуту ↗</button><button class="secondary" id="finish-choose" type="button" data-i18n="chooseAgain">Выбрать другую пару</button>
+        </section>
+      </div>
+    </section>
+    <footer class="page-footer"><p data-i18n="footer">Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span data-i18n="author">Мария Казакова</span><span aria-hidden="true">•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span aria-hidden="true">•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </main>
+</body>
+</html>

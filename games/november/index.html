@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#17132f">
+  <meta name="description" content="Ноябрь. Город говорит — минутный пиксельный забег за словами на четырёх языках.">
+  <title>Ноябрь · Город говорит</title>
+  <link rel="icon" href="assets/front.png" type="image/png">
+  <link rel="preload" href="assets/fonts/unifont.otf" as="font" type="font/otf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="typography.css?v=1">
+  <link rel="stylesheet" href="../../assets/i18n/games.css?v=month-palettes-2">
+  <script src="../../assets/i18n/runtime.js?v=month-palettes-2" defer></script>
+  <script src="../../assets/i18n/bindings.js?v=preserve-vocabulary-2" defer></script>
+  <script src="translations.js?v=1" defer></script>
+  <script src="i18n.js?v=1" defer></script>
+  <script src="words.js" defer></script>
+  <script src="vocabulary-display.js?v=1" defer></script>
+  <script src="game.js?v=word-display-4" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html" aria-label="2026 год Русалки с Луны — на главный экран"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M8 14h1M15 14h1M8 17h1M15 17h1"/></svg><span>2026 год Русалки с Луны</span></a>
+      <span class="chapter">11 / 12 <span>·</span> НОЯБРЬ</span>
+    </header>
+
+    <section class="game is-welcome" aria-label="Игра «Город говорит»" tabindex="-1">
+      <canvas id="canvas" aria-label="Героиня бежит по мосту. Нажимайте пробел или касайтесь поля, чтобы подпрыгнуть и поймать слово."></canvas>
+      <div class="scene-shade" aria-hidden="true"></div>
+      <div class="hud">
+        <div class="stat"><span class="stat-label">ПОЙМАНО СЛОВ</span><strong id="score">0</strong></div>
+        <div class="route-badge" id="country" title="Страна на фоне у передней ноги героини">ГРЕЦИЯ</div>
+        <div class="hud-right"><div class="stat timer"><span class="stat-label">ОСТАЛОСЬ</span><strong id="time">1:00</strong></div><button class="icon-button" id="pause" aria-label="Пауза" title="Пауза (Escape / P)" disabled>Ⅱ</button></div>
+      </div>
+      <div class="time-track" aria-hidden="true"><div id="progress"></div></div>
+
+      <div class="play-ui" id="play-ui" hidden>
+        <div class="play-tip" id="play-tip"><span class="desktop-copy">Пробел — прыжок</span><span class="touch-copy">Тап по полю — прыжок</span></div>
+        <section class="collection" aria-label="Коллекция пойманных слов">
+          <div class="collection-heading"><span>СОБРАНО СЛОВ: <strong id="collection-count">0</strong></span><button id="jump" class="jump-button" aria-label="Подпрыгнуть">ПРЫЖОК <span aria-hidden="true">↑</span></button></div>
+          <div class="collection-body">
+            <div class="translation" id="translation" aria-label="Последнее пойманное слово" hidden><span id="translation-language"></span><strong id="translation-word"></strong><span id="translation-reading" hidden></span><span id="translation-meaning"></span></div>
+            <div class="collection-scroll" id="collection-scroll" tabindex="0" role="region" aria-label="Собранные карточки. Прокручивайте влево и вправо."><p id="collection-empty">Здесь появятся пойманные слова</p><ol id="collection-cards"></ol></div>
+          </div>
+        </section>
+      </div>
+
+      <div class="overlay" id="overlay">
+        <section class="card start-card" id="start-screen" aria-labelledby="start-title">
+          <span class="eyebrow">НОЯБРЬ · ГОРОДА БЕЗ ГРАНИЦ</span>
+          <div class="language-stamps" aria-label="Четыре языка"><span lang="el" translate="no">πόλη</span><span lang="tr" translate="no">şehir</span><span lang="zh-Hans" translate="no">城市</span><span lang="ru" translate="no">город</span></div>
+          <h1 id="start-title">Город <br><em>говорит</em></h1>
+          <p class="intro">У каждого города свой язык.<br>Поймай его на бегу.</p>
+          <div class="instructions"><strong>Подпрыгивай и лови слова</strong><span class="desktop-copy"><kbd>ПРОБЕЛ</kbd> — прыжок</span><span class="touch-copy">Коснись игрового поля — прыжок</span></div>
+          <button id="start" class="primary-button" disabled>Загружаем путешествие…</button>
+          <p class="details">Каждое слово — <strong>+1 очко</strong>. На игру — <strong>60 секунд</strong>.<br>Ловим все слова. Пропускать не страшно.</p>
+          <p id="load-error" class="load-error" role="alert" hidden></p>
+        </section>
+
+        <section class="card" id="pause-screen" aria-labelledby="pause-title" hidden>
+          <span class="eyebrow">ОСТАНОВКА В ПУТИ</span>
+          <div class="pause-emblem" aria-hidden="true"><img class="pause-hero" src="assets/front-standing.png" width="79" height="144" alt=""><div class="pixel-symbol">Ⅱ</div></div>
+          <h2 id="pause-title">Город подождёт</h2>
+          <p class="intro">Переведи дух.<br>Продолжим с того же места.</p>
+          <p id="audio-error" class="load-error" role="alert" hidden></p>
+          <button id="resume" class="primary-button">Продолжить →</button>
+        </section>
+
+        <section class="card end-card" id="end-screen" aria-labelledby="end-title" hidden>
+          <span class="eyebrow">ОДНА МИНУТА · ЧЕТЫРЕ ЯЗЫКА</span>
+          <h2 id="end-title">Ближе к миру</h2>
+          <p class="intro">Теперь города звучат чуть понятнее.</p>
+          <div class="result"><strong id="result-score">0</strong><span id="result-label">пойманных слов</span></div>
+          <div class="language-totals" id="language-totals" aria-label="Результат по языкам"></div>
+          <p class="best" id="best"></p>
+          <button id="restart" class="primary-button">Пробежать ещё раз ↻</button>
+          <details id="word-review"><summary>Слова этого забега <span id="review-count"></span></summary><ul id="caught-words"></ul></details>
+        </section>
+      </div>
+      <div class="visually-hidden" id="announcement" role="status" aria-live="polite"></div>
+    </section>
+
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span aria-hidden="true">•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span aria-hidden="true">•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </main>
+</body>
+</html>

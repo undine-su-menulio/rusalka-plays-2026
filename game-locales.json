@@ -1,0 +1,10 @@
+{
+  "march": ["ru", "tr", "en", "el", "zh"],
+  "april": ["ru", "zh", "en", "el", "tr"],
+  "may": ["ru", "el", "en", "tr", "zh"],
+  "june": ["ru", "tr", "en", "el", "zh"],
+  "july": ["ru", "tr", "en", "el", "zh"],
+  "october": ["ru", "en", "el", "tr", "zh"],
+  "november": ["ru", "en", "el", "tr", "zh"],
+  "december": ["ru", "en", "el", "tr", "zh"]
+}

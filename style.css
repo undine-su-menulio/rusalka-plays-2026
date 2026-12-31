@@ -1,0 +1,60 @@
+@font-face{font-family:Comfortaa;src:url('assets/fonts/comfortaa-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:Comfortaa;src:url('assets/fonts/comfortaa-semibold.ttf') format('truetype');font-weight:600;font-display:swap}
+@font-face{font-family:Comfortaa;src:url('assets/fonts/comfortaa-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:HomepageCJK;src:url('games/november/assets/fonts/unifont.otf') format('opentype');font-display:swap}
+.language-switch{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:4px;padding:18px 0 0;font-family:Comfortaa,system-ui,HomepageCJK,sans-serif}
+.language-switch a{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:6px 10px;border:1px solid transparent;border-radius:8px;font-size:11px;line-height:1.4;color:var(--muted);white-space:nowrap}
+.language-switch a:hover{background:#eefaf6;border-color:var(--line)}
+.language-switch a[aria-current="page"]{border-color:#b7e5d8;background:#e9faf4;color:var(--ink);font-weight:700}
+html[lang="zh"] body{font-family:Comfortaa,system-ui,"Microsoft YaHei","PingFang SC",HomepageCJK,sans-serif}
+@media(max-width:640px){.language-switch{justify-content:center;padding-top:12px;gap:2px}.language-switch a{font-size:10px;padding:6px 8px}html:not([lang="ru"]) h1{flex-direction:column;gap:10px}html:not([lang="ru"]) .title-copy{text-align:center;max-width:100%;font-size:27px;letter-spacing:-.7px}html[lang="el"] .eyebrow{letter-spacing:.02em}}
+:root{color-scheme:light;--mint:#01c89d;--ink:#17483f;--muted:#416b61;--line:#cde9e1;--white:#fff;font-family:Comfortaa,system-ui,sans-serif;color:var(--ink);background:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0,#01c89d15,transparent 540px),#fff;min-width:280px}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p{margin:0}
+a:focus-visible{outline:3px solid #147b65;outline-offset:5px}
+.skip-link{position:fixed;top:10px;left:16px;z-index:10;padding:12px 18px;background:white;border:2px solid var(--ink);border-radius:8px;transform:translateY(-160%)}
+.skip-link:focus{transform:none}
+.site-shell{max-width:1264px;margin:auto;padding:0 32px}
+.hero{text-align:center;padding:34px 0 46px}
+.hero-ornament{display:flex;justify-content:center;align-items:center;gap:16px;color:#138970;margin-bottom:18px}
+.hero-ornament svg{width:30px;height:30px}
+.hero-ornament>span{height:1px;width:54px;background:var(--mint)}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:10px;font-weight:600;line-height:1.7;color:var(--muted)}
+h1{display:flex;align-items:center;justify-content:center;gap:24px;line-height:1.2;letter-spacing:-2px;margin:22px 0 21px;font-weight:700}
+.year{font-size:clamp(80px,9vw,116px);color:var(--mint);letter-spacing:-7px;line-height:1.1;text-shadow:0 3px 0 #01a98520}
+.title-copy{font-size:clamp(32px,4.3vw,54px);text-align:left;letter-spacing:-2px}
+.subtitle{font-size:22px;line-height:1.6;font-weight:600}
+.motto{font-size:14px;line-height:1.7;color:var(--muted);margin-top:9px;letter-spacing:.07em}
+.calendar-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 2px 20px;padding-top:20px;border-top:1px solid var(--line)}
+.calendar-heading h2{font-size:20px;font-weight:600;line-height:1.5;letter-spacing:-.5px}
+.calendar-heading p{font-size:12px;color:var(--muted);line-height:1.6}
+.calendar-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 22px;padding:0;margin:0;list-style:none}
+.calendar-grid>li{min-width:0;display:flex}
+.month-card{display:flex;flex-direction:column;position:relative;width:100%;padding:6px;background:#fff;border:1px solid #d7e9e3;border-radius:20px;box-shadow:0 5px 0 #deeee8,0 10px 22px #17483f0d,inset 0 2px 1px #fff;transition:transform .22s ease,box-shadow .22s ease;transform-origin:center;isolation:isolate}
+.card-scene{position:relative;overflow:hidden;aspect-ratio:1.55;border-radius:14px 14px 8px 8px;background:#edf7f3;box-shadow:inset 0 0 0 1px #17483f12}
+.card-scene:after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 1px 3px #fff7,inset 0 -1px 3px #17483f16}
+.card-scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+/* Language query parameters must not reset December's lower, promenade crop. */
+.month-card[href^="games/december/index.html"] .card-scene img{object-position:center 85%}
+.month{position:absolute;top:12px;left:12px;padding:7px 11px;background:#ffffffed;border:1px solid #fff;border-radius:7px;box-shadow:0 2px 6px #123e3112;font-size:12px;font-weight:700;line-height:1.4}
+.month-number{position:absolute;top:12px;right:12px;display:grid;place-items:center;width:30px;height:30px;background:#ffffffed;border-radius:50%;font-size:10px;color:var(--muted);font-weight:600}
+.card-caption{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:1;min-height:84px;padding:17px 12px 13px}
+.card-caption h3{font-size:16px;line-height:1.55;font-weight:700;letter-spacing:-.35px;overflow-wrap:break-word}
+.card-arrow{display:grid;place-items:center;flex:0 0 28px;height:28px;border-radius:50%;background:#e6faf4;border:1px solid #bdeee1;color:#176551;font-size:18px}
+.card-caption:has(.game-description){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;align-content:start;gap:8px;min-height:154px}
+.card-caption:has(.game-description) h3{grid-column:1;grid-row:1}
+.card-caption:has(.game-description) .card-arrow{grid-column:2;grid-row:1;width:28px}
+.game-description{grid-column:1/-1;font-size:12px;line-height:1.65;font-weight:400;color:var(--muted);overflow-wrap:anywhere}
+@media(max-width:640px){.game-description{font-size:11px;line-height:1.6}.card-caption:has(.game-description){min-height:150px;gap:6px}.card-caption:has(.game-description) .card-arrow{width:22px}}
+@media(hover:hover) and (pointer:fine){.month-card:hover{z-index:1;transform:translateY(-4px) scale(1.025);box-shadow:0 7px 0 #c6e9de,0 17px 30px #17483f1a,inset 0 2px 1px #fff}.month-card:hover .card-arrow{background:var(--mint);color:var(--ink)}}
+.month-card:active{transform:translateY(2px);box-shadow:0 2px 0 #deeee8,0 4px 10px #17483f0d}
+.page-footer{text-align:center;margin-top:46px;padding:24px 0 26px;border-top:1px solid var(--line);color:var(--muted);font-size:12px;line-height:1.8}
+.credits{display:flex;justify-content:center;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:6px}
+.credits a{text-decoration:underline;text-underline-offset:3px}
+.credits a:hover{color:var(--ink)}
+@media(max-width:1020px){.calendar-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding-bottom:36px}.site-shell{padding:0 24px}.card-caption{min-height:84px}}
+@media(max-width:640px){.site-shell{padding:0 16px}.hero{padding:26px 0 30px}.hero-ornament{margin-bottom:12px}.eyebrow{font-size:9px;letter-spacing:.09em}h1{gap:14px;margin:20px 0}.year{font-size:70px;letter-spacing:-5px}.title-copy{font-size:29px;letter-spacing:-1.5px}.subtitle{font-size:17px}.motto{font-size:12px;margin-top:8px}.calendar-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.calendar-heading{flex-wrap:wrap;gap:3px;margin-bottom:16px}.calendar-heading h2{font-size:17px}.calendar-heading p{font-size:11px}.month-card{border-radius:15px;padding:4px}.card-scene{aspect-ratio:1.15;border-radius:11px 11px 6px 6px}.month{font-size:10px;padding:5px 7px;top:8px;left:8px}.month-number{top:8px;right:8px;width:23px;height:23px;font-size:9px}.card-caption{gap:5px;min-height:80px;padding:12px 7px 9px}.card-caption h3{font-size:13px;line-height:1.5;letter-spacing:-.3px}.card-arrow{flex-basis:22px;height:22px;font-size:15px}.page-footer{margin-top:32px;padding:20px 0;font-size:11px}.credits{gap:3px 6px}}
+@media(max-width:360px){.site-shell{padding:0 12px}h1{gap:11px}.year{font-size:58px;letter-spacing:-4px}.title-copy{font-size:25px}.subtitle{font-size:15px}.calendar-heading{display:block}.calendar-heading p{margin-top:4px}.card-caption{padding:10px 5px;min-height:88px}.card-caption h3{font-size:12px}.card-arrow{display:none}.month-number{display:none}.credits{column-gap:6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.month-card:hover,.month-card:active{transform:none}}

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eee5d2">
+  <meta name="description" content="Сентябрь · Право на баллы. Пять абитуриентов, пять дел и один рабочий день. Найдите аргументы в защиту пропущенных достижений.">
+  <title>Сентябрь · Право на баллы</title>
+  <link rel="icon" href="assets/achievement-02.png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="readability.css">
+  <link rel="stylesheet" href="dossier.css?v=33">
+  <script src="cases.js?v=35" defer></script>
+  <script src="engine.js?v=34" defer></script>
+  <script src="catalog.js?v=25" defer></script>
+  <script src="game.js?v=32" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">☾</span> <span>2026 год Русалки с Луны</span></a>
+      <span class="chapter">09 / 12 · СЕНТЯБРЬ</span>
+    </header>
+    <main id="main">
+      <section class="scene menu-scene" id="menu" aria-labelledby="menu-title">
+        <div class="hero-copy card" id="start-screen">
+          <div class="start-heading">
+          <p class="eyebrow">СЕНТЯБРЬ · ПРИЁМНАЯ КОМИССИЯ</p>
+          <h1 id="menu-title" tabindex="-1">Право<br>на <em>баллы</em></h1>
+          <img class="welcome-art" src="assets/achievement-02.png" width="384" height="384" alt="Папка с дипломом и наградной лентой">
+          </div>
+          <div class="start-story">
+          <p class="hero-description">Ты помогаешь абитуриентам обжаловать оценку за портфолио. Вступительные экзамены они сдали хорошо, но после распределения квот конкурс на оставшиеся места вырос. Теперь для поступления важны баллы за каждое подтверждённое достижение.</p>
+          <p class="hero-description">За день к тебе придут пять человек. Разберись в их документах и найди то, что комиссия отклонила без основания. Твоя цель — помочь им поступить, добившись справедливой оценки за портфолио.</p>
+          <div class="instructions"><strong>Открой дело. Найди основание. Помоги поступить.</strong><p>Сравни документы, правила и замечания комиссии. Затем выбери один аргумент для пересмотра баллов.</p></div>
+          </div>
+          <div class="hero-actions">
+            <button class="primary primary-button" id="start" disabled>Готовим документы…</button>
+            <button class="secondary" id="continue" hidden>Продолжить день <span aria-hidden="true">→</span></button>
+            <button class="secondary" id="catalog-open">Все специальности</button>
+            <button class="text-button" id="rules-open">Как устроена игра <span aria-hidden="true">↗</span></button>
+          </div>
+          <p class="notice" id="storage-notice" hidden>Сохранение недоступно. Можно играть, пока открыта эта вкладка.</p>
+          <p class="notice" id="load-error" role="alert" hidden></p>
+        </div>
+      </section>
+
+      <section class="catalog-scene paper" id="catalog" aria-labelledby="catalog-title" hidden>
+        <div class="catalog-heading"><div><p class="eyebrow">ОТДЕЛЬНОЕ РАССМОТРЕНИЕ</p><h2 id="catalog-title" tabindex="-1">Выбрать дело по специальности</h2></div><button class="text-button" id="catalog-menu">На главный экран</button></div>
+        <p>Выбери направление, затем специальность. Можно изучить документы и проверить свой аргумент в одном деле — без рабочего дня и общего счёта. Твоя игра и рекорд не изменятся.</p>
+        <label for="catalog-search">Найти специальность, направление или имя</label>
+        <input type="search" id="catalog-search" placeholder="Например: бухгалтерский учёт, журналистика, Мария" autocomplete="off">
+        <p id="catalog-count" role="status" aria-live="polite"></p>
+        <div class="catalog-progress-tools"><p id="catalog-progress" role="status" aria-live="polite"></p><button class="text-button" id="catalog-reset">Сбросить прогресс рассмотрений</button></div>
+        <p>Галочка «Решено» отмечает дела, в которых ты уже выбрал аргумент в этом режиме, независимо от результата. Отметки сохраняются на этом устройстве.</p>
+        <p class="notice" id="catalog-storage-notice" hidden>Сохранение отметок недоступно. Прогресс останется только до закрытия этой страницы.</p>
+        <div id="catalog-groups"></div>
+        <p id="catalog-empty" hidden>Ничего не найдено. Попробуй другое слово или имя либо открой список без поиска.</p>
+      </section>
+
+      <section class="desk-scene" id="play" aria-labelledby="case-title" hidden>
+        <header class="desk-header">
+          <div><p class="eyebrow">НА ПРИЁМЕ</p><p class="day-progress" id="progress-label">Дело 1 из 5</p></div>
+          <ol class="folders" id="folders" aria-label="Ход рабочего дня"></ol>
+          <div class="desk-tools"><button class="text-button" id="case-catalog" hidden>К списку специальностей</button><button class="quiet-button" id="case-next" hidden>Следующее дело →</button><div class="day-score" id="day-score"><span>БАЛЛЫ ЗА ДЕНЬ</span><strong id="score">0 <small>/ 10</small></strong></div><button class="quiet-button" id="play-rules" aria-label="Правила игры">?</button><button class="quiet-button" id="pause">Ⅱ Пауза</button></div>
+        </header>
+        <div class="case-layout">
+          <article class="paper dossier" aria-label="Портфолио абитуриента">
+            <div class="paper-topline"><span>ПОРТФОЛИО АБИТУРИЕНТА</span><span id="case-number"></span></div>
+            <div class="applicant">
+              <div class="portrait-frame"><img id="portrait" src="assets/portrait-01.png" alt="" width="320" height="400"></div>
+              <div class="applicant-copy"><p class="eyebrow" id="program"></p><h2 id="case-title" tabindex="-1"></h2><p class="exam">Вступительный экзамен <strong id="exam"></strong><span> / 100</span></p></div>
+            </div>
+            <h3 class="documents-title" id="documents-title">Список документов</h3>
+            <div class="book-tabs" role="group" aria-label="Разделы списка документов"><button id="credited-tab" aria-pressed="true" aria-controls="portfolio-pages">Зачтено</button><button id="uncredited-tab" aria-pressed="false" aria-controls="portfolio-pages">Отклонено</button></div>
+            <div class="book-window" id="portfolio-pages" role="group" aria-labelledby="documents-title" tabindex="0"><div id="credited"></div><div id="uncredited"></div></div>
+          </article>
+          <section class="notes-folder" aria-label="Правила и заметки комиссии">
+            <div class="file-tabs" role="tablist" aria-label="Материалы дела"><button id="commission-tab" role="tab" aria-selected="true" aria-controls="commission-panel">Комиссия</button><button id="rules-tab" role="tab" aria-selected="false" aria-controls="rules-panel" tabindex="-1">Правила приёма</button></div>
+            <div class="note-window" id="note-window" tabindex="0" role="group" aria-label="Материалы выбранной вкладки">
+              <section class="paper commission note-panel" id="commission-panel" role="tabpanel" aria-labelledby="commission-tab"><h3 id="commission-title">Что говорит комиссия</h3><ul id="criticisms" class="note-list"></ul></section>
+              <section class="paper local-rule note-panel" id="rules-panel" role="tabpanel" aria-labelledby="rules-tab" hidden><h3 id="rule-title">Выдержка из правил приёма</h3><ul id="rule" class="note-list"></ul></section>
+            </div>
+          </section>
+          <div class="argument-column">
+            <section class="arguments" id="arguments" aria-labelledby="arguments-title"><div class="choice-heading"><h3 id="arguments-title">На чём настаиваем?</h3><span>Один аргумент</span></div><div id="choices" class="choices"></div></section>
+            <div class="decision-summary paper" id="decision-summary" hidden><h3>Решение принято</h3><p>Можно ещё раз сверить документы и прочитать результат.</p><button class="primary" id="result-open">Открыть результат</button></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene end-scene" id="end" aria-labelledby="end-title" hidden>
+        <div class="end-copy card" id="end-screen"><p class="eyebrow">ПОСЛЕДНЯЯ ПАПКА ЗАКРЫТА</p><h2 id="end-title" tabindex="-1">Рабочий день<br><em>позади</em></h2><img class="end-art" src="assets/achievement-01.png" width="384" height="384" alt=""><p class="intro" id="end-message"></p><div class="result result-score"><strong id="end-score"></strong><span>баллов за день · из 10 возможных</span></div><p id="end-summary" class="details end-summary"></p><p class="best" id="best"></p><div class="end-actions"><button class="primary primary-button" id="restart">Новый рабочий день <span aria-hidden="true">↗</span></button><button class="text-button" id="review-toggle" aria-expanded="false" aria-controls="review">Разобрать пять дел <span aria-hidden="true">↓</span></button><button class="text-button" id="end-menu">На главный экран</button></div></div>
+      </section>
+      <section class="review" id="review" aria-labelledby="review-title" hidden><h2 id="review-title" tabindex="-1">Пять дел этого дня</h2><p>Выбранный довод и основание для прибавки — рядом, чтобы сравнить.</p><div id="review-items"></div></section>
+    </main>
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span aria-hidden="true">·</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span aria-hidden="true">·</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </div>
+
+  <dialog id="pause-dialog" aria-labelledby="pause-title"><div class="card" id="pause-screen"><p class="eyebrow">МИНУТКА ДЛЯ СЕБЯ</p><span class="ornament" aria-hidden="true">❧</span><h2 id="pause-title">Документы подождут</h2><p class="intro">Можно выдохнуть. Все дела и принятые решения останутся на своих местах.</p><button class="primary primary-button" id="resume">Продолжить день →</button><button class="text-button" id="leave">На главный экран</button></div></dialog>
+
+  <dialog id="result-dialog" aria-labelledby="verdict-title"><section class="verdict paper" id="verdict" hidden tabindex="-1"><div class="verdict-heading"><span class="verdict-delta" id="verdict-delta"></span><h3 id="verdict-title"></h3></div><details class="selected-argument"><summary>Выбранный аргумент</summary><p id="verdict-selected"></p></details><p id="verdict-text"></p><p class="verdict-footnote" id="verdict-footnote" hidden></p><button class="primary" id="result-next-case" hidden>Следующее дело →</button><button class="primary" id="next">Следующее дело →</button><button class="text-button" id="result-close">Вернуться к документам</button></section></dialog>
+
+  <dialog id="rules" aria-labelledby="rules-title">
+    <div class="dialog-inner">
+      <button class="dialog-close quiet-button" id="rules-close" aria-label="Закрыть правила">×</button>
+      <p class="eyebrow">ПАМЯТКА СОТРУДНИКА</p>
+      <h2 id="rules-title">Сначала факты.<br><em>Потом аргумент.</em></h2>
+      <p>Помоги пяти абитуриентам добиться справедливой оценки за портфолио и поступить в университет. В каждом деле найди достижение, которое комиссия отклонила без основания.</p>
+      <p>Хочешь разобраться, как убедительно подтвердить свою компетентность в интересующей тебя профессиональной сфере? Нажми «Все специальности» на главном экране, выбери подходящую специальность и рассмотри конкретное дело. В каталоге направления, подгруппы и специальности расположены по алфавиту. Отдельное рассмотрение не меняет сохранённый день, список пройденных дел и рекорд. Выбранный аргумент окончателен до перезагрузки страницы.</p>
+      <ol class="rule-steps">
+        <li><strong>Открой обе вкладки портфолио.</strong> «Зачтено» содержит весь список документов, за которые комиссия уже начислила баллы. «Отклонено» — весь список документов без начисления. Это прежние решения комиссии, а не отметки правильного ответа. Начало каждого пункта выделено полужирным. Порядок пунктов случайный и не подсказывает, какое достижение стоит обжаловать.</li>
+        <li><strong>Сравни замечания с правилами.</strong> Сначала открыта вкладка «Комиссия» со всеми тремя замечаниями. Перейди во вкладку «Правила приёма», чтобы проверить условия зачёта. Пункты правил расположены в случайном порядке — их место в списке не подсказывает ответ. Дополнительно листать отдельные пункты не нужно. Если длинный список не помещается, прокрути содержимое карточки вниз.</li>
+        <li><strong>Выбери один аргумент для прибавки.</strong> Решение окончательное. Результат и объяснение откроются в окне по центру. Можно вернуться к документам, но изменить ответ уже нельзя. Кнопка «Открыть результат» снова покажет объяснение; «Следующее дело» продолжит день.</li>
+        <li><strong>Подведи итоги.</strong> После пяти решений появятся итог и разбор дел. Число поступивших в истории равно числу абитуриентов, которым ты помог получить +2 балла.</li>
+      </ol>
+      <div class="outcome-legend"><p><b>+2</b><span>Подтверждённое достижение было пропущено.</span></p><p><b>0</b><span>Довод не даёт основания для прибавки.</span></p><p><b>−2</b><span>Проверка выявила ошибку прежнего начисления.</span></p></div>
+      <p class="rules-fine">−2 — отмена ошибочно начисленных баллов портфолио, а не наказание за апелляцию. Баллы вступительного экзамена неизменны. Игровой счёт начинается с нуля, не опускается ниже нуля и не является суммой баллов абитуриентов.</p>
+      <button class="primary" id="rules-done">Всё понятно <span aria-hidden="true">✓</span></button>
+    </div>
+  </dialog>
+  <dialog id="new-day" aria-labelledby="new-day-title"><div class="dialog-inner"><p class="eyebrow">ЕСТЬ НЕЗАКОНЧЕННЫЕ ДЕЛА</p><h2 id="new-day-title">Начать заново?</h2><p>Текущий день будет заменён пятью новыми делами. Сохранённый рекорд останется.</p><div class="confirm-actions"><button class="secondary" id="new-day-cancel">Вернуться</button><button class="primary" id="new-day-confirm">Начать новый день</button></div></div></dialog>
+  <div class="sr-only" id="announcement" role="status" aria-live="polite"></div>
+  <dialog id="catalog-reset-dialog" aria-labelledby="catalog-reset-title"><div class="dialog-inner"><h2 id="catalog-reset-title">Сбросить прогресс рассмотрений?</h2><p>Все галочки «Решено» и выбранные аргументы отдельных рассмотрений будут очищены. Дела можно будет решить заново. Игровой день и рекорд останутся без изменений.</p><div class="confirm-actions"><button class="secondary" id="catalog-reset-cancel">Отмена</button><button class="primary" id="catalog-reset-confirm">Сбросить прогресс</button></div></div></dialog>
+  <noscript><p class="noscript">Для игры нужен JavaScript. Авторский банк доступен в файле «100-ситуаций.md» рядом с игрой.</p></noscript>
+</body>
+</html>

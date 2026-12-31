@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1eb">
+  <meta name="description" content="Февраль. Пять историй, чужие обстоятельства и ваши решения. Бумажная игра о выборе и встрече с другим человеком.">
+  <title>Февраль · Тепло внутри</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css?v=1">
+  <link rel="stylesheet" href="typography.css?v=3">
+  <link rel="stylesheet" href="layout.css?v=3">
+  <link rel="stylesheet" href="atmosphere.css?v=6">
+  <link rel="stylesheet" href="results.css?v=6">
+  <script src="data.js?v=9" defer></script>
+  <script src="patterns-data.js?v=4" defer></script>
+  <script src="engine.js?v=2" defer></script>
+  <script src="interiors.js?v=2" defer></script>
+  <script src="effects.js?v=7" defer></script>
+  <script src="text.js?v=2" defer></script>
+  <script src="results.js?v=7" defer></script>
+  <script src="game.js?v=9" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html"><span aria-hidden="true">✧</span><span>2026 год Русалки с Луны</span></a>
+      <span class="chapter">02 / 12 · ФЕВРАЛЬ</span>
+    </header>
+
+    <section class="game-shell" id="game-shell" aria-label="Тепло внутри — игра о выборе">
+      <section class="welcome-screen" id="welcome-screen" aria-labelledby="welcome-title">
+        <div class="panel welcome-panel">
+          <span class="eyebrow">ФЕВРАЛЬ · НА МЕСТЕ ДРУГОГО</span>
+          <div class="ornament" aria-hidden="true">✧</div>
+          <h1 id="welcome-title">Тепло<br><em>внутри</em></h1>
+          <p class="lead">Один белый мир.<br>Пять историй. Ваши решения.</p>
+          <div class="instructions"><p>Окажитесь на месте разных людей и выберите, как поступить. С каждой пройденной историей вокруг будет проявляться комната — место сегодняшней встречи.</p><p>После каждого выбора — слова из Евангелия и небольшое размышление. Отвечать можно независимо от своих убеждений.</p></div>
+          <button class="primary" id="start" type="button" disabled>Готовим истории…</button>
+          <p class="content-note">Некоторые истории — о болезни, утрате и насилии.<br>Любую можно заменить без штрафа.</p>
+          <p class="load-error" id="load-error" role="alert" hidden></p>
+          <button class="secondary" id="retry" type="button" hidden>Повторить загрузку</button>
+          <noscript><p>Для игры нужно включить JavaScript.</p></noscript>
+        </div>
+      </section>
+
+      <section id="play-screen" class="play-screen" aria-label="Пять историй" hidden>
+        <header class="hud">
+          <div><span class="eyebrow" id="progress-label">ИСТОРИЯ 1 ИЗ 5</span><div class="progress-dots" id="progress-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <p class="climate-status" id="climate-status"></p>
+          <div class="hud-tools"><button class="text-button" type="button" id="motion-toggle" aria-pressed="false">Анимация: вкл.</button><button class="icon-button" id="pause" type="button" aria-label="Пауза" title="Пауза — Escape или P">Ⅱ</button></div>
+        </header>
+
+        <div class="reading-pane" id="reading-pane">
+        <section class="story paper" id="story" aria-labelledby="story-title">
+          <p class="role-label">Вы в этой истории:</p>
+          <p class="role" id="role" tabindex="-1"></p>
+          <h2 id="story-title" tabindex="-1"></h2>
+          <p id="situation"></p>
+          <button class="text-button" id="read-answers" type="button" hidden>К вариантам ответа →</button>
+        </section>
+
+        <section class="decision-deck" id="decision-deck" aria-labelledby="choice-heading">
+          <div class="deck-heading"><span id="choice-heading">Как вы поступите?</span><button class="text-button" id="reread-story" type="button" hidden>← Перечитать ситуацию</button><button class="text-button" id="skip" type="button">Другая ситуация ↝</button></div>
+          <div class="answers" id="answers"></div>
+          <p class="keyboard-hint">Выберите ответ · клавиши 1–3 · пауза P / Escape</p>
+        </section>
+
+        <section class="reflection" id="reflection" aria-labelledby="reflection-title" hidden>
+          <span class="eyebrow" id="reflection-title" tabindex="-1">СЛОВА ДЛЯ РАЗМЫШЛЕНИЯ</span>
+          <div class="reflection-body" id="reflection-body">
+          <p class="chosen-answer" id="chosen-answer"></p>
+           <p class="gospel-context" id="gospel-context"></p>
+           <blockquote id="gospel-block"><p id="gospel-text"></p><cite id="gospel-reference"></cite></blockquote>
+          <p class="comment" id="comment"></p>
+          </div>
+          <div class="reflection-nav"><span class="details" id="reflection-page"></span><button class="secondary" id="reflection-back" type="button">← Назад</button><button class="primary" id="next" type="button">Следующая история →</button></div>
+        </section>
+
+        <section class="finish-panel" id="finish-panel" aria-labelledby="finish-title" hidden>
+          <figure class="arrival" id="arrival">
+            <img id="arrival-image" alt="" width="1672" height="941">
+            <figcaption>
+              <span class="eyebrow">ПЯТЬ ИСТОРИЙ — ОДНА ВСТРЕЧА</span>
+              <h2 id="arrival-title" tabindex="-1"></h2>
+              <p id="arrival-welcome"></p>
+              <p class="details">Этот дом — место сегодняшней встречи, а не награда или оценка ваших решений.</p>
+            </figcaption>
+          </figure>
+          <div class="paper result-paper"><span class="eyebrow">ПЯТЬ ИСТОРИЙ ПОЗАДИ</span><h2 id="finish-title" tabindex="-1"></h2><p id="finish-text"></p></div>
+           <p class="details finish-note">Это рисунок ваших выборов в пяти историях, не тест личности и не оценка веры. Ноль не означает, что ценность вам в принципе не важна.</p>
+           <section class="result-view" id="result-view"></section>
+           <div class="finish-actions"><button class="primary" id="download-result" type="button">Скачать PNG</button><button class="secondary" id="again" type="button">Ещё пять историй ↻</button><button class="secondary" id="home" type="button">На главный экран</button></div>
+           <p class="details" id="download-status" role="status"></p>
+        </section>
+        </div>
+
+        <div class="scene" id="scene" aria-label="Персонаж стоит в белом пространстве">
+          <div class="scenery interior-scenery" id="interior-background" aria-hidden="true"></div>
+          <canvas id="effects" aria-hidden="true"></canvas>
+          <div class="candle-light" id="candle-light" aria-hidden="true"></div>
+          <img class="character" id="character" alt="" decoding="async">
+          <p class="scene-caption" id="scene-caption">Всё начинается с белого листа</p>
+        </div>
+      </section>
+
+      <div class="overlay" id="pause-overlay" hidden>
+        <section class="panel pause-panel" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+          <span class="eyebrow">НЕБОЛЬШАЯ ОСТАНОВКА</span><div class="ornament" aria-hidden="true">✧</div><h2 id="pause-title">История подождёт</h2>
+          <p class="lead">Здесь не нужно спешить.<br>Продолжим, когда будете готовы.</p>
+          <button class="primary" id="resume" type="button">Продолжить →</button>
+          <button class="secondary" id="pause-home" type="button">На главный экран</button>
+        </section>
+      </div>
+      <p class="sr-only" id="announcement" role="status" aria-live="polite"></p>
+    </section>
+
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span aria-hidden="true">•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span aria-hidden="true">•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </main>
+</body>
+</html>

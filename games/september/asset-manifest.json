@@ -1,0 +1,320 @@
+{
+  "sources_untouched": true,
+  "assets": [
+    {
+      "file": "menu.webp",
+      "source": "Сентябрь_Фон.png",
+      "crop": null
+    },
+    {
+      "file": "desk.webp",
+      "source": "Сентябрь_Фон_Рабочий стол.png",
+      "crop": null
+    },
+    {
+      "file": "evening.webp",
+      "source": "Сентябрь_Фон_Вечер.png",
+      "crop": null
+    },
+    {
+      "file": "achievement-01.png",
+      "cell": [
+        0,
+        0,
+        444,
+        444
+      ],
+      "subject_bbox": [
+        25,
+        85,
+        418,
+        393
+      ]
+    },
+    {
+      "file": "achievement-02.png",
+      "cell": [
+        444,
+        0,
+        887,
+        444
+      ],
+      "subject_bbox": [
+        29,
+        82,
+        409,
+        377
+      ]
+    },
+    {
+      "file": "achievement-03.png",
+      "cell": [
+        887,
+        0,
+        1330,
+        444
+      ],
+      "subject_bbox": [
+        13,
+        60,
+        417,
+        417
+      ]
+    },
+    {
+      "file": "achievement-04.png",
+      "cell": [
+        1330,
+        0,
+        1774,
+        444
+      ],
+      "subject_bbox": [
+        19,
+        66,
+        424,
+        415
+      ]
+    },
+    {
+      "file": "achievement-05.png",
+      "cell": [
+        0,
+        444,
+        444,
+        887
+      ],
+      "subject_bbox": [
+        24,
+        102,
+        400,
+        381
+      ]
+    },
+    {
+      "file": "achievement-06.png",
+      "cell": [
+        444,
+        444,
+        887,
+        887
+      ],
+      "subject_bbox": [
+        15,
+        52,
+        410,
+        388
+      ]
+    },
+    {
+      "file": "achievement-07.png",
+      "cell": [
+        887,
+        444,
+        1330,
+        887
+      ],
+      "subject_bbox": [
+        20,
+        50,
+        420,
+        401
+      ]
+    },
+    {
+      "file": "achievement-08.png",
+      "cell": [
+        1330,
+        444,
+        1774,
+        887
+      ],
+      "subject_bbox": [
+        11,
+        67,
+        410,
+        402
+      ]
+    },
+    {
+      "file": "portrait-01.png",
+      "cell": [
+        18,
+        28,
+        316,
+        426
+      ],
+      "subject_bbox": [
+        19,
+        32,
+        298,
+        394
+      ]
+    },
+    {
+      "file": "portrait-02.png",
+      "cell": [
+        316,
+        28,
+        620,
+        426
+      ],
+      "subject_bbox": [
+        2,
+        29,
+        289,
+        393
+      ]
+    },
+    {
+      "file": "portrait-03.png",
+      "cell": [
+        620,
+        28,
+        928,
+        426
+      ],
+      "subject_bbox": [
+        11,
+        37,
+        279,
+        391
+      ]
+    },
+    {
+      "file": "portrait-04.png",
+      "cell": [
+        928,
+        28,
+        1236,
+        426
+      ],
+      "subject_bbox": [
+        18,
+        24,
+        304,
+        392
+      ]
+    },
+    {
+      "file": "portrait-05.png",
+      "cell": [
+        18,
+        426,
+        316,
+        826
+      ],
+      "subject_bbox": [
+        9,
+        21,
+        274,
+        389
+      ]
+    },
+    {
+      "file": "portrait-06.png",
+      "cell": [
+        316,
+        426,
+        620,
+        826
+      ],
+      "subject_bbox": [
+        0,
+        4,
+        288,
+        387
+      ]
+    },
+    {
+      "file": "portrait-07.png",
+      "cell": [
+        620,
+        426,
+        928,
+        826
+      ],
+      "subject_bbox": [
+        7,
+        23,
+        279,
+        386
+      ]
+    },
+    {
+      "file": "portrait-08.png",
+      "cell": [
+        928,
+        426,
+        1236,
+        826
+      ],
+      "subject_bbox": [
+        0,
+        15,
+        288,
+        392
+      ]
+    },
+    {
+      "file": "portrait-09.png",
+      "cell": [
+        18,
+        826,
+        316,
+        1232
+      ],
+      "subject_bbox": [
+        0,
+        12,
+        298,
+        393
+      ]
+    },
+    {
+      "file": "portrait-10.png",
+      "cell": [
+        316,
+        826,
+        620,
+        1232
+      ],
+      "subject_bbox": [
+        0,
+        6,
+        302,
+        395
+      ]
+    },
+    {
+      "file": "portrait-11.png",
+      "cell": [
+        620,
+        826,
+        928,
+        1232
+      ],
+      "subject_bbox": [
+        0,
+        11,
+        282,
+        394
+      ]
+    },
+    {
+      "file": "portrait-12.png",
+      "cell": [
+        928,
+        826,
+        1236,
+        1232
+      ],
+      "subject_bbox": [
+        0,
+        8,
+        304,
+        398
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "number": 1,
+    "month": "Январь",
+    "slug": "january",
+    "title": "Навстречу новым историям",
+    "href": "games/january/index.html",
+    "cover": "assets/months/january.webp",
+    "source_background": "assets/moscow.webp"
+  },
+  {
+    "number": 2,
+    "month": "Февраль",
+    "slug": "february",
+    "title": "Тепло внутри",
+    "href": "games/february/index.html",
+    "cover": "assets/months/february.webp",
+    "source_background": "assets/Фон_Новый_2.png"
+  },
+  {
+    "number": 3,
+    "month": "Март",
+    "slug": "march",
+    "title": "Дикие лошади",
+    "href": "games/march/index.html",
+    "cover": "assets/months/march.webp",
+    "source_background": "assets/background-1.webp"
+  },
+  {
+    "number": 4,
+    "month": "Апрель",
+    "slug": "april",
+    "title": "Найди равновесие",
+    "href": "games/april/index.html",
+    "cover": "assets/months/april.webp",
+    "source_background": "assets/background.png"
+  },
+  {
+    "number": 5,
+    "month": "Май",
+    "slug": "may",
+    "title": "Кошачьими тропами",
+    "href": "games/may/index.html",
+    "cover": "assets/months/may.webp",
+    "source_background": "assets/background-1.webp"
+  },
+  {
+    "number": 6,
+    "month": "Июнь",
+    "slug": "june",
+    "title": "Секреты Босфора",
+    "href": "games/june/index.html",
+    "cover": "assets/months/june.webp",
+    "source_background": "assets/background-1.webp"
+  },
+  {
+    "number": 7,
+    "month": "Июль",
+    "slug": "july",
+    "title": "На одной волне",
+    "href": "games/july/index.html",
+    "cover": "assets/months/july.webp",
+    "source_background": "assets/entrance.webp"
+  },
+  {
+    "number": 8,
+    "month": "Август",
+    "slug": "august",
+    "title": "Расписной август",
+    "href": "games/august/index.html",
+    "cover": "assets/months/august.webp",
+    "source_background": "assets/prepared/1/full.webp"
+  },
+  {
+    "number": 9,
+    "month": "Сентябрь",
+    "slug": "september",
+    "title": "Право на баллы",
+    "href": "games/september/index.html",
+    "cover": "assets/months/september.webp",
+    "source_background": "assets/menu.webp"
+  },
+  {
+    "number": 10,
+    "month": "Октябрь",
+    "slug": "october",
+    "title": "Общий ритм",
+    "href": "games/october/index.html",
+    "cover": "assets/months/october.webp",
+    "source_background": "assets/background.png"
+  },
+  {
+    "number": 11,
+    "month": "Ноябрь",
+    "slug": "november",
+    "title": "Город говорит",
+    "href": "games/november/index.html",
+    "cover": "assets/months/november.webp",
+    "source_background": "assets/intro-background.png"
+  },
+  {
+    "number": 12,
+    "month": "Декабрь",
+    "slug": "december",
+    "title": "Согрей декабрь",
+    "href": "games/december/index.html",
+    "cover": "assets/months/december.webp",
+    "source_background": "assets/background.png"
+  }
+]

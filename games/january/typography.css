@@ -1,0 +1,51 @@
+/* Shared monthly typography scale; local file keeps January independent. */
+@font-face{font-family:Comfortaa;src:url('assets/fonts/comfortaa-semibold.ttf') format('truetype');font-weight:600;font-display:swap}
+:root{--ink:#263b32;--muted:#42564a;font-synthesis:none}
+body{color:var(--ink)}
+.panel h1,.panel h2,.panel h1 em{font-family:Comfortaa,'Segoe UI',sans-serif;font-weight:600;line-height:1.2;letter-spacing:-1.5px;color:var(--ink);font-style:normal}
+.quotation blockquote,.quotation.verse blockquote{font-family:Comfortaa,'Segoe UI',sans-serif;font-weight:600;color:#20362d}
+.panel .instructions,.panel .intro,.panel .details,.panel .eyebrow,.panel .load-error,.quote-hint,.deck-heading,.keyboard-hint,.letter-result,.page-footer{color:#364d40}
+.panel .instructions,.panel .details,.secondary,.deck-heading,.keyboard-hint{font-weight:600}
+.brand,.chapter{font-weight:700;color:#2d4437}
+.book:disabled{opacity:1}.book>span{color:#263b32}
+.primary{background:#49643f;border-color:#3b5433;color:#fffdf4}
+.letter{color:#473621}
+#start-screen{padding:16px 20px}
+#start-screen .ornament{display:none}
+#start-screen h1{margin:6px 0 12px}
+#start-screen .instructions{margin:10px 0}
+#start-screen .instructions p{margin:6px 0}
+#start-screen .details{margin-top:10px}
+:root{--type-title:44px;--type-heading:34px;--type-body:15px;--type-instruction:14px;--type-lead:15px;--type-detail:13px;--type-label:12px;--type-button:14px;--type-footer:12px;--type-brand:14px;--type-chapter:11px}
+.panel{font-size:var(--type-body);width:520px}
+#start-screen h1,#start-screen h1 em{font-size:var(--type-title)}
+#pause-screen h2,#timeout-screen h2{font-size:var(--type-heading)}
+.panel .intro,.panel>p:not(.details):not(.load-error){font-size:var(--type-body);line-height:1.6;font-weight:600}
+.panel .instructions,.panel .instructions p{font-size:var(--type-instruction);line-height:1.6}
+.panel .details,.panel .load-error{font-size:var(--type-detail);line-height:1.6}
+.panel .eyebrow{font-size:var(--type-label);line-height:1.5}
+.primary,.secondary{font-size:var(--type-button);line-height:1.5}
+.page-header .brand{font-size:var(--type-brand);line-height:1.5}
+.page-header .chapter{font-size:var(--type-chapter)}
+.page-footer p,.page-footer .credits{font-size:var(--type-footer);font-weight:600;line-height:1.6}
+.hud .eyebrow,.quotation .eyebrow{font-size:var(--type-label);letter-spacing:1px}
+.clock strong{font-size:30px}
+.quote-hint{font-size:var(--type-detail)}
+.deck-heading{font-size:var(--type-body);align-items:flex-start}
+.keyboard-hint{font-size:var(--type-label)}
+.book>span{font-size:14px;min-height:56px;line-height:1.5;padding:8px 4px}
+.book kbd{font-size:12px;width:23px;height:23px}
+.letter-result{font-size:var(--type-detail)}
+@media(max-width:700px){.book>span{font-size:13px;min-height:62px}.clock strong{font-size:27px}}
+@media(max-width:600px){:root{--type-title:38px;--type-heading:30px;--type-label:11px;--type-brand:11px;--type-chapter:8px;--type-footer:10.5px}.page-footer p,.page-footer .credits{line-height:1.45}}
+@media(max-width:600px) and (max-height:640px){:root{--type-title:32px;--type-heading:28px;--type-body:14px;--type-instruction:13px;--type-lead:14px;--type-detail:12px;--type-label:10px;--type-button:13px}}
+@media(max-height:500px) and (min-width:600px){:root{--type-title:34px;--type-heading:28px;--type-body:13px;--type-instruction:12px;--type-lead:13px;--type-detail:12px;--type-label:10px;--type-button:12px;--type-footer:11px;--type-brand:12px;--type-chapter:10px}.page-footer p,.page-footer .credits{line-height:1.5}}
+@media(max-height:500px) and (min-width:701px){
+  #start-screen{width:740px;display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;align-items:center}
+  #start-screen>.eyebrow{grid-column:1;grid-row:1}
+  #start-screen h1{grid-column:1;grid-row:2;margin:0}
+  #start-screen .instructions{grid-column:2;grid-row:1/3;margin:0}
+  #start-screen .primary{grid-column:2;grid-row:3;margin:0;width:100%}
+  #start-screen .details{grid-column:1;grid-row:3;margin:0}
+  #start-screen .load-error,#start-screen .secondary{grid-column:1/-1}
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "source": "Июнь_Персонажи_Баклан.png",
+    "sha256": "73e0aeab2ab223b3fb70fa1b5b7155008f39ae9654a053dcf348c5bff8d3882d",
+    "alphaBounds": [
+      258,
+      17,
+      1278,
+      1013
+    ],
+    "output": "cormorant.webp",
+    "size": [
+      850,
+      830
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Чайка.png",
+    "sha256": "bcb74fcc0c6fb5d0e9de88ff3736cf114f044aa38b1817f761cda7708b0e50b4",
+    "alphaBounds": [
+      340,
+      49,
+      1136,
+      983
+    ],
+    "output": "gull.webp",
+    "size": [
+      724,
+      850
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Летящая чайка.png",
+    "sha256": "245af23802bd87fc8a5891ec43582bb9e7e00a54de135a46a0ad20b015705dd4",
+    "alphaBounds": [
+      41,
+      40,
+      1733,
+      828
+    ],
+    "output": "flying-gull.webp",
+    "size": [
+      850,
+      396
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Рыболов.png",
+    "sha256": "d9bf3c19f5011fd437211616ab0e76ae49230d7551cf15275cb2dc7b745cb7bc",
+    "alphaBounds": [
+      39,
+      30,
+      995,
+      1504
+    ],
+    "output": "angler.webp",
+    "size": [
+      551,
+      850
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Магнолия.png",
+    "sha256": "752ccce9df213f6e6686cfe62b0bd25deae1fd8dbadb7e2209d9cb8b72fbb9b4",
+    "alphaBounds": [
+      226,
+      16,
+      1048,
+      1187
+    ],
+    "output": "magnolia.webp",
+    "size": [
+      597,
+      850
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Билет.png",
+    "sha256": "06aa0b8d01df9e762d476027cb3fd35845f28403ef04771112798ee1c200b6af",
+    "alphaBounds": [
+      73,
+      92,
+      1688,
+      807
+    ],
+    "output": "ticket.webp",
+    "size": [
+      850,
+      376
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Пассажирский кораблик.png",
+    "sha256": "d6ab0a1f49b0444e982f2a85b72773d47ead6fb69d4bf2b2f184d1556c397abb",
+    "alphaBounds": [
+      61,
+      17,
+      1695,
+      836
+    ],
+    "output": "ferry.webp",
+    "size": [
+      850,
+      426
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Пловец.png",
+    "sha256": "98bdc3f5db759931ab2ebb019514478643335e86edcc6fb61f0577eeb49c6e8c",
+    "alphaBounds": [
+      43,
+      163,
+      1737,
+      759
+    ],
+    "output": "swimmer.webp",
+    "size": [
+      850,
+      299
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Сланцы.png",
+    "sha256": "d9821c46bc2c715d4b34aa25222adc4a838e5236ee4fce5471d70f19722a77c6",
+    "alphaBounds": [
+      139,
+      71,
+      1366,
+      953
+    ],
+    "output": "sandals.webp",
+    "size": [
+      850,
+      611
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Турецкий флаг.png",
+    "sha256": "e440f20d469da41c41d64b5527b7bea4440db9cebb17f2831224467fcea7777a",
+    "alphaBounds": [
+      229,
+      69,
+      1310,
+      960
+    ],
+    "output": "flag.webp",
+    "size": [
+      850,
+      701
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Назар.png",
+    "sha256": "20e54759449b3ff66986ecaf778ab5ac41228e79eba233dccd57d7c53cd2aa8c",
+    "alphaBounds": [
+      176,
+      39,
+      1082,
+      1159
+    ],
+    "output": "nazar.webp",
+    "size": [
+      688,
+      850
+    ]
+  },
+  {
+    "source": "Июнь_Персонажи_Торговый корабль.png",
+    "sha256": "d92901eaa46501abb84a5fa67b9e20e90c379e5578fb85b8de446d9d2fca2897",
+    "alphaBounds": [
+      33,
+      6,
+      2140,
+      709
+    ],
+    "output": "cargo.webp",
+    "size": [
+      850,
+      284
+    ]
+  },
+  {
+    "source": "Июнь_Лупа.png",
+    "sha256": "9ed4c0387257c5dbdab8b0c85749cb45459c0e38d307a82ca48dab1c037f9e64",
+    "alphaBounds": [
+      122,
+      26,
+      1180,
+      1179
+    ],
+    "output": "loupe.webp",
+    "size": [
+      780,
+      850
+    ]
+  },
+  {
+    "source": "Июнь_Фон.png",
+    "sha256": "471df495d4ea5968d2e3158a0b3980d2b2e17a248fea435388ce4f25f3599c2f",
+    "output": "background-1.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "Июнь_Фон_2.png",
+    "sha256": "e5725cbcbfeffbf89227185e9038a74b6cd7d335e80d94310cd13f0b80b213b1",
+    "output": "background-2.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "Июнь_Фон_3.png",
+    "sha256": "890e25dab995e148ce5da68b3f4797f644a9cb90da47969e8d25746c1c5f3916",
+    "output": "background-3.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "Июнь_Фон_4.png",
+    "sha256": "c984452ec17b292518ae1dc509b3f62e6995d1c63311fc050722641044a780ac",
+    "output": "background-4.webp",
+    "size": [
+      1672,
+      941
+    ]
+  },
+  {
+    "source": "Июнь_Фон_5.png",
+    "sha256": "509be76232b66bd3071fed76bf6856bf90820f3e1af4ba4b987accc87765ce79",
+    "output": "background-5.webp",
+    "size": [
+      1672,
+      941
+    ]
+  }
+]

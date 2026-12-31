@@ -1,0 +1,58 @@
+/* Responsive three-layer mahjong: four portrait or five landscape columns. */
+.game .board{--tile-width:min(148px,calc((100cqw - 28px)/4.12),calc((100cqh - 30px)/4.2 * .8));display:block;position:relative;width:calc(var(--tile-width) * 4.12 + 24px);height:calc(var(--tile-width) / .8 * 4.2 + 24px);padding:0;gap:0;flex-shrink:0}
+.board .tile{position:absolute;left:calc(12px + var(--x) * var(--tile-width));top:calc(12px + var(--y) * var(--tile-width) / .8);width:var(--tile-width);height:calc(var(--tile-width) / .8);aspect-ratio:auto;padding:0;border:1px solid #a2987c;border-bottom:5px solid #8c9878;border-right:3px solid #aab091;border-radius:7px;background:linear-gradient(125deg,#fffbed,#e9e4cd);box-shadow:2px 4px 0 #57664e88,0 5px 9px #393c2b40;overflow:hidden}
+.board .tile img{opacity:1;filter:none;width:100%;height:100%;object-fit:contain}
+.board .tile:before{content:none;display:none}
+.game .board .tile:before{font-size:clamp(11px,calc(var(--tile-width) * .15),16px)}
+.board .tile:after{display:none}
+.board .tile.is-blocked,.board .tile.is-free{border-color:#a2987c #aab091 #8c9878 #a2987c;background:linear-gradient(125deg,#fffbed,#e9e4cd);box-shadow:2px 4px 0 #57664e88,0 5px 9px #393c2b40}
+.board .tile.is-free:hover{transform:none;box-shadow:2px 4px 0 #57664e88,0 5px 9px #393c2b40}
+.board .tile.is-selected{border:2px solid #984b3d;border-bottom-width:5px;transform:none;background:#fff0cb;box-shadow:0 0 0 3px #b76f4c7a,2px 5px 0 #8b624970}
+.board .tile.is-hinted{outline:3px solid #a95840;outline-offset:1px}
+.board .tile.is-removed{visibility:hidden;pointer-events:none;animation:none}
+/* Only playable tiles stay bright; shading follows availability, not just z. */
+.board .tile.is-blocked{filter:brightness(.70) saturate(.65);cursor:default}
+.board .tile.is-free{filter:none}
+.board .tile{transition:filter .2s,box-shadow .16s,border-color .16s}
+.tool-button:disabled{opacity:.45;cursor:default}.tools p{max-width:390px}
+/* Sakura accents: pale petals with dark rose text and clearly defined edges. */
+:root{--accent:#efd1d8;--sakura:#f8e4e9;--sakura-edge:#a36b7c;--rose-ink:#774756}
+button:focus-visible,a:focus-visible,.game:focus-visible{outline-color:var(--rose-ink)}
+.brand-mark,.story>span,.rule-sample,.end-mark{color:var(--rose-ink)}
+h1 em{color:var(--rose-ink)}
+.rule-sample i{background:var(--sakura);color:var(--rose-ink);border-color:#c595a3}
+.load-error{color:#774756;background:#f8e4e9;border:1px solid #b98091;border-radius:7px;padding:8px}
+.board .tile.is-selected{border:2px solid var(--sakura-edge);border-bottom-width:5px;background:var(--sakura);box-shadow:0 0 0 3px #efd1d8e6,2px 5px 0 #a36b7c88}
+.board .tile.is-hinted{outline-color:var(--rose-ink);box-shadow:0 0 0 5px #f5dae3c9}
+@media(max-width:600px){.game .board{--tile-width:min(100px,calc((100cqw - 28px)/4.12),calc((100cqh - 30px)/4.2 * .8))}.tool-buttons{gap:5px}.tool-button{font-size:10px;padding:6px 4px;white-space:nowrap}.tool-button span{margin-left:2px;font-size:14px}.board .tile{border-radius:5px}.board .tile:before{font-size:7px}.tools p{font-size:10px;min-height:3em}}
+@media(max-height:500px) and (min-width:600px){.game .board{--tile-width:min(100px,calc((100cqw - 28px)/4.12),calc((100cqh - 30px)/4.2 * .8))}.tools{width:116px}.tool-button{font-size:10px;min-height:31px;padding:4px}.tools p{font-size:9px}.tool-buttons{gap:4px}.board .tile:before{font-size:7px}}
+/* A real 5 × 3 footprint on wide screens: 15 + 12 + 5 = 32 tiles. */
+.game .board[data-layout="wide"]{--tile-width:min(180px,calc((100cqw - 28px)/5.16),calc((100cqh - 30px)/3.24 * .8));width:calc(var(--tile-width) * 5.16 + 24px);height:calc(var(--tile-width) / .8 * 3.24 + 24px)}
+@media(prefers-reduced-motion:reduce){.board .tile{transition:none}}
+/* Readable instructions over the illustrated courtyard. */
+.no-moves{position:absolute;z-index:50;left:50%;top:50%;transform:translate(-50%,-50%);width:min(390px,calc(100% - 28px));padding:22px;background:#fff9eefc;border:2px solid var(--sakura-edge);border-radius:16px;box-shadow:0 12px 45px #293c3266,0 0 0 6px #f8e4e9b3;text-align:center;color:#293c32}
+.no-moves h2{font-size:24px;font-weight:700;letter-spacing:-.5px;margin:0 0 12px;line-height:1.3}
+.no-moves p{font-size:15px;font-weight:600;line-height:1.6}
+.no-moves-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.no-moves-actions button{flex:1;min-width:110px;min-height:44px;white-space:normal}
+@media(max-width:600px){.no-moves{padding:18px 14px}.no-moves h2{font-size:21px}.no-moves p{font-size:14px}}
+.round-caption{background:#fff9eef7;border:1px solid #b5b49b;min-width:0}
+.round-caption>span{display:block;font-size:14px;font-weight:700;line-height:1.4;letter-spacing:.5px;color:#293c32}
+.round-caption p{font-size:15px;font-weight:700;line-height:1.45;color:#293c32}
+.tools{background:#fff9eef7;border-color:#b5b49b}
+.tools p{font-size:15px;font-weight:700;line-height:1.5;color:#293c32;max-width:430px}
+.tool-button{font-size:14px;color:#293c32;background:#fffbed}
+@media(max-width:600px){
+  .round-caption{padding:6px 4px}
+  .round-caption>span{font-size:10px;letter-spacing:0}
+  .round-caption p{font-size:12px}
+  .tools p{font-size:13px;min-height:3em}
+  .tool-button{font-size:12px;padding:7px 3px}
+  .tool-button span{display:none}
+}
+@media(max-height:500px) and (min-width:600px){
+  .tools{position:absolute;left:12px;bottom:8px}
+  .tools p{font-size:12px;max-height:6em;overflow-y:auto}
+  .tool-button{font-size:12px;white-space:normal}
+  .tool-button span{display:none}
+}

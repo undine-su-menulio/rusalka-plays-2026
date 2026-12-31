@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#e6dfc9">
+  <meta name="description" content="Апрель · Найди равновесие. Минутный маджонг с позами тайцзицюаня.">
+  <title>Апрель · Найди равновесие</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="typography.css?v=1">
+  <link rel="stylesheet" href="pyramid.css?v=8">
+  <link rel="stylesheet" href="../../assets/i18n/games.css?v=month-palettes-2">
+  <script src="../../assets/i18n/runtime.js?v=month-palettes-2" defer></script>
+  <script src="translations.js?v=author-terms-2" defer></script>
+  <script src="i18n.js?v=author-terms-3" defer></script>
+  <script src="game.js?v=14" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html"><span class="brand-mark" aria-hidden="true">❀</span><span class="brand-name">2026 год Русалки с Луны</span></a>
+      <div class="header-right"><div class="languages" role="group" aria-label="Язык игры"><button id="lang-ru" type="button" lang="ru" aria-pressed="true">RU</button><button id="lang-zh" type="button" lang="zh-CN" aria-pressed="false">中文</button></div><span class="chapter">04 / 12 · АПРЕЛЬ</span></div>
+    </header>
+    <section class="game" aria-label="Маджонг «Найди равновесие»" tabindex="-1">
+      <div class="scene-shade" aria-hidden="true"></div>
+      <div class="play-ui" id="play-ui" hidden>
+        <div class="hud">
+          <div class="stat"><span>НАЙДЕНО ПАР</span><strong id="pairs">0 / 16</strong></div>
+          <div class="round-caption"><span>ТАЙЦЗИ · МАДЖОНГ</span><p id="stage-message">Первое касание — начало</p></div>
+          <div class="hud-right"><div class="stat"><span id="time-label">ОСТАЛОСЬ</span><strong id="time">1:00</strong></div><button class="icon-button" id="pause" aria-label="Пауза" title="Пауза — Escape или P">Ⅱ</button></div>
+        </div>
+        <div class="board-wrap"><div class="board" id="board" role="group" aria-label="32 плитки в трёх слоях. Найдите шестнадцать пар."></div></div>
+        <div class="tools">
+          <p id="board-tip">Открыта сверху и сбоку? Можно взять.</p>
+          <div class="tool-buttons"><button id="hint" class="tool-button">Подсказка <span aria-hidden="true">✧</span></button><button id="undo" class="tool-button">Шаг назад <span aria-hidden="true">↶</span></button><button id="shuffle" class="tool-button">Перемешать <span aria-hidden="true">↻</span></button></div>
+        </div>
+      </div>
+      <section class="no-moves" id="no-moves" aria-labelledby="no-moves-title" hidden>
+        <div role="status" aria-live="polite"><h2 id="no-moves-title">Ходов больше нет</h2><p id="no-moves-message">Перемешай карточки или вернись на&nbsp;шаг назад.</p></div>
+        <div class="no-moves-actions"><button class="primary-button" id="no-moves-shuffle">Перемешать</button><button class="tool-button" id="no-moves-undo">Шаг назад</button></div>
+      </section>
+      <div class="overlay" id="overlay">
+        <section class="card" id="start-screen" aria-labelledby="start-title">
+          <span class="eyebrow">АПРЕЛЬ · ИСКУССТВО РАВНОВЕСИЯ</span>
+          <div class="story" aria-hidden="true"><img src="assets/pose-02.png" alt=""><span>◌</span><img src="assets/pose-02.png" alt=""></div>
+          <h1 id="start-title">Найди<br><em>равновесие</em></h1>
+          <p class="intro">Тихий двор. Плавные движения.<br>Всё встаёт на свои места.</p>
+          <div class="instructions"><strong>Разбери пирамиду движений</strong><p>Снимай по <b>две одинаковые плитки</b>.<br>Они должны быть открыты сверху<br>и свободны слева или справа.</p><span class="rule-sample" aria-hidden="true">← <i>❀</i> <i>❀</i> →</span></div>
+          <button class="primary-button" id="start" disabled>Готовим тихий двор…</button>
+          <p class="details">Можно играть без спешки</p>
+          <p class="load-error" id="load-error" role="alert" hidden></p>
+        </section>
+        <section class="card" id="pause-screen" aria-labelledby="pause-title" hidden>
+          <span class="eyebrow">ПАУЗА ДЛЯ ВДОХА</span><div class="pause-mark" aria-hidden="true">◌</div>
+          <h2 id="pause-title">Побудь в моменте</h2><p class="intro">Плитки и время подождут.</p>
+          <button class="primary-button" id="resume">Продолжить →</button>
+        </section>
+        <section class="card" id="end-screen" aria-labelledby="end-title" hidden>
+          <span class="eyebrow">ВСЁ НА СВОИХ МЕСТАХ</span><div class="end-mark" aria-hidden="true">❀</div>
+          <h2 id="end-title">В равновесии</h2><p class="intro" id="result-message"></p>
+          <div class="result"><strong id="result-time">0:00</strong><span>на шестнадцать совпадений</span></div>
+          <p class="details" id="result-details"></p><p class="best" id="best"></p>
+          <button class="primary-button" id="restart">Новая раскладка ↻</button>
+        </section>
+      </div>
+      <div id="announcement" class="visually-hidden" role="status" aria-live="polite"></div>
+    </section>
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span>•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span>•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </main>
+</body>
+</html>

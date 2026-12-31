@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#acc8ca">
+  <meta name="description" content="Декабрь — согрей ледяные сердца под «Книгу снов». Раунды по 1:09 с продолжением песни.">
+  <title>Декабрь · Игра года</title>
+  <link rel="icon" href="assets/heart-warm.png" type="image/png">
+  <link rel="preload" href="assets/fonts/comfortaa-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="typography.css?v=1">
+  <link rel="stylesheet" href="music.css?v=1">
+  <link rel="stylesheet" href="../../assets/i18n/games.css?v=month-palettes-2">
+  <script src="../../assets/i18n/runtime.js?v=month-palettes-2" defer></script>
+  <script src="../../assets/i18n/bindings.js?v=1" defer></script>
+  <script src="translations.js?v=author-terms-2" defer></script>
+  <script src="i18n.js?v=1" defer></script>
+  <script src="game.js?v=music-i18n-2" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header">
+      <a class="brand" href="../../index.html" aria-label="2026 год Русалки с Луны — на главный экран"><svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 14h1M15 14h1M8 17h1M15 17h1"/></svg><span>2026 год Русалки с Луны</span></a>
+      <span class="chapter">12 / 12 <span>·</span> ДЕКАБРЬ</span>
+    </header>
+
+    <section class="game" aria-label="Игра «Согрей декабрь»">
+      <canvas id="canvas" aria-label="Игровое поле. Ловите сердца стрелками или клавишами A и D. На телефоне ведите пальцем по полю."></canvas>
+      <div class="hud">
+        <div class="stat score-stat"><img src="assets/heart-warm.png" alt=""><div><span class="stat-label">СОГРЕТО СЕРДЕЦ</span><strong id="score">0</strong></div></div>
+        <div class="hud-right"><div class="stat timer-stat"><span class="clock" aria-hidden="true"></span><div><span class="stat-label">ОСТАЛОСЬ</span><strong id="time">1:09</strong></div></div><button id="pause" class="icon-button" aria-label="Пауза" title="Пауза (Пробел / Escape)" disabled><span aria-hidden="true">Ⅱ</span></button></div>
+      </div>
+      <div class="time-track"><div id="time-progress"></div></div>
+
+      <div class="overlay" id="overlay">
+        <section class="card" id="start-screen" aria-labelledby="start-title">
+          <span class="eyebrow">МАЛЕНЬКОЕ ЗИМНЕЕ ЧУДО</span>
+          <div class="heart-story" aria-hidden="true"><img class="ice" src="assets/heart-ice.png" alt=""><span>→</span><img src="assets/heart-warm.png" alt=""></div>
+          <h1 id="start-title">Согрей <em>декабрь</em></h1>
+          <p class="start-intro">Даже самому ледяному сердцу<br>нужно немного тепла.</p>
+          <div class="start-instructions">
+          <p class="rules">Лови падающие ледяные сердца</p>
+          <div class="control-hint desktop-hint"><strong class="control-title">Двигайся влево и вправо</strong><span><kbd>←</kbd> <kbd>→</kbd></span><span>или</span><span><kbd>A</kbd> <kbd>D</kbd></span></div>
+          <div class="control-hint touch-hint"><strong class="control-title">Двигайся влево и вправо</strong><span>Коснись поля и веди пальцем ↔</span></div>
+          </div>
+          <button id="start" class="primary-button" disabled>Загружаем зиму…</button>
+          <p class="start-details">Каждое пойманное сердце — <strong>+1 очко</strong><br>Раунд — <strong>1:09.</strong> Затем можно продолжить песню.</p>
+        </section>
+
+        <section class="card" id="pause-screen" aria-labelledby="pause-title" hidden>
+          <span class="eyebrow">МОЖНО НЕМНОГО ВЫДОХНУТЬ</span>
+          <div class="pause-art" aria-hidden="true">❄</div>
+          <h2 id="pause-title">Тихая пауза</h2>
+          <p>Зима подождёт.<br>Твои сердечки никуда не денутся.</p>
+          <p id="audio-error" role="alert" hidden></p>
+          <button id="resume" class="primary-button">Продолжить <span aria-hidden="true">→</span></button>
+        </section>
+
+        <section class="card" id="end-screen" aria-labelledby="end-title" hidden>
+          <span class="eyebrow">ВРЕМЯ ДЕЛИТЬСЯ ТЕПЛОМ</span>
+          <img class="result-heart" src="assets/heart-warm.png" alt="">
+          <h2 id="end-title">Декабрь стал теплее</h2>
+          <p>Благодаря тебе.</p>
+          <div class="result"><strong id="result-score">0</strong><span id="result-label">согретых сердец</span></div>
+          <p class="best" id="best"></p>
+          <p id="song-progress"></p>
+          <div class="round-actions"><button id="continue-song" class="primary-button">Следующий раунд →</button><button id="restart" class="primary-button secondary-button">Песня с начала ↻</button></div>
+        </section>
+      </div>
+      <div id="play-hint" class="play-hint" hidden>Лови сердечки. Делись теплом.</div>
+      <div class="live-status" id="announcement" role="status" aria-live="polite"></div>
+    </section>
+    <footer class="page-footer"><p class="footer-story">Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span aria-hidden="true">•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span aria-hidden="true">•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+  </main>
+</body>
+</html>

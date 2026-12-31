@@ -1,0 +1,22 @@
+/* Identical typography scale in October, November and December.
+   Keep a local copy in each month so every game can be published on its own. */
+:root{--type-title:44px;--type-heading:34px;--type-body:15px;--type-instruction:14px;--type-lead:15px;--type-detail:13px;--type-label:12px;--type-button:14px;--type-footer:12px;--type-brand:14px;--type-chapter:11px;--type-score:64px}
+#start-screen{max-height:100%;overflow-y:auto;overscroll-behavior:contain}
+#start-screen .intro{display:block}
+#start-screen h1{font-size:var(--type-title)}
+#pause-screen h2,#end-screen h2{font-size:var(--type-heading)}
+#start-screen .intro,#start-screen .start-intro,#pause-screen>p:not(.load-error),#end-screen>.intro,#end-screen>p:not(.best):not(.details){font-size:var(--type-body);line-height:1.6;font-weight:600}
+#start-screen .instructions,#start-screen .instructions p,#start-screen .control-hint{font-size:var(--type-instruction);line-height:1.6}
+#start-screen .instructions>strong,#start-screen .rules,#start-screen .control-title{font-size:var(--type-lead);line-height:1.5}
+#start-screen .details,#start-screen .start-details,#end-screen .details,#end-screen .best,#end-screen summary{font-size:var(--type-detail);line-height:1.6}
+#start-screen .eyebrow,#pause-screen .eyebrow,#end-screen .eyebrow{font-size:var(--type-label);line-height:1.5}
+#start-screen .primary-button,#pause-screen .primary-button,#end-screen .primary-button{font-size:var(--type-button);line-height:1.5}
+#end-screen .result>strong{font-size:var(--type-score)}
+#end-screen .result>span{font-size:var(--type-body);line-height:1.5}
+.page-header .brand{font-size:var(--type-brand);line-height:1.5}
+.page-header .chapter{font-size:var(--type-chapter)}
+.page-footer p,.page-footer .credits{font-size:var(--type-footer);font-weight:600;line-height:1.6}
+/* Preserve each month's decorative font, colours, symbols and word cards. */
+@media(max-width:600px){:root{--type-title:38px;--type-heading:30px;--type-label:11px;--type-brand:11px;--type-chapter:8px;--type-footer:10.5px;--type-score:54px}.page-footer p,.page-footer .credits{line-height:1.45}}
+@media(max-width:600px) and (max-height:640px){:root{--type-title:32px;--type-heading:28px;--type-body:14px;--type-instruction:13px;--type-lead:14px;--type-detail:12px;--type-label:10px;--type-button:13px;--type-score:44px}}
+@media(max-height:500px) and (min-width:600px){:root{--type-title:34px;--type-heading:28px;--type-body:13px;--type-instruction:12px;--type-lead:13px;--type-detail:12px;--type-label:10px;--type-button:12px;--type-footer:11px;--type-brand:12px;--type-chapter:10px;--type-score:40px}.page-footer p,.page-footer .credits{line-height:1.5}}

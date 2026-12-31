@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#edf4f3">
+  <meta name="description" content="Май · Кошачьими тропами. Неторопливая прогулка по крышам Афин.">
+  <title>Май · Кошачьими тропами</title>
+  <link rel="stylesheet" href="style.css?v=15">
+  <script src="background-layout.js?v=4" defer></script>
+  <script src="engine.js?v=4" defer></script>
+  <script src="finds.js?v=3" defer></script>
+  <link rel="stylesheet" href="../../assets/i18n/games.css?v=month-palettes-2">
+  <script src="../../assets/i18n/runtime.js?v=month-palettes-2" defer></script>
+  <script src="translations.js?v=author-terms-2" defer></script>
+  <script src="i18n.js?v=3" defer></script>
+  <script src="music.js?v=2" defer></script>
+  <script src="game.js?v=12" defer></script>
+  <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
+  <script src="../../assets/game-chrome.js?v=1" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="page-header"><a class="brand" href="../../index.html"><span aria-hidden="true">✧</span><span>2026 год Русалки с Луны</span></a><div class="header-right"><div class="languages" role="group" aria-label="Язык игры"><button id="lang-ru" type="button" lang="ru" aria-pressed="true">RU</button><button id="lang-el" type="button" lang="el" aria-pressed="false">ΕΛ</button></div><div class="music-controls" role="group" aria-label="Фоновая музыка"><button id="music-toggle" type="button" aria-pressed="false" aria-label="Выключить музыку">Музыка: вкл.</button><label for="music-volume" class="sr-only">Громкость музыки</label><input id="music-volume" type="range" min="0" max="100" step="1" value="20" aria-valuetext="20%"></div><span class="chapter">05 / 12 · МАЙ</span></div></header>
+    <audio id="background-music" src="assets/Greek Melodies.mp3" preload="none" loop></audio>
+    <section class="game-shell" id="game-shell" aria-label="Кошачьими тропами">
+      <section id="welcome" class="welcome-screen" aria-labelledby="welcome-title">
+        <div class="welcome-panel">
+          <span class="eyebrow">МАЙ · ОТКРОЙТЕ ДЛЯ СЕБЯ АФИНЫ</span>
+          <div class="welcome-story"><div class="ornament" aria-hidden="true">✧</div>
+          <h1 id="welcome-title">Кошачьими<br><em>тропами</em></h1>
+          <p class="lead">Древний город у ваших лап.</p>
+          <img class="welcome-cat" src="assets/cat-sit.webp" width="380" height="330" alt="Бело-синяя кошечка с бирюзовыми глазами и жемчужным ободком">
+          </div>
+          <div class="welcome-guide">
+          <p class="intro">Исследуйте 15 уголков Афин, следуя кошачьими тропами от крыш Плаки до моря.</p>
+          <div class="instructions"><p class="desktop-instructions"><span class="key-pair"><kbd>←</kbd> <kbd>→</kbd></span> — движение. <kbd>Пробел</kbd> — прыжок.</p><p class="mobile-instructions">Удерживайте левый или правый край игрового поля, чтобы бежать.<br>Свайп по диагонали вверх — прыжок в ту же сторону.</p></div>
+          <button id="start" class="primary" type="button">На афинские крыши →</button>
+          <p id="load-status" class="details" role="status" hidden></p>
+          </div>
+        </div>
+      </section>
+      <section id="play" class="play-screen" aria-label="Прогулка по Афинам" hidden>
+        <header class="hud"><div><span class="eyebrow">КОШАЧЬЯ ПРОГУЛКА</span><h2 id="place">Крыши Плаки</h2></div><div class="hud-tools"><span id="progress-label">1 / 15</span><button id="pause" class="quiet" type="button" aria-label="Поставить игру на паузу">Ⅱ Пауза</button></div></header>
+        <div class="route" id="route" aria-label="Прогресс прогулки"></div>
+        <div class="stage" id="stage" tabindex="0" role="group" aria-label="Игровое поле. Стрелки влево и вправо — бег, пробел — прыжок. Повторное нажатие пробела в воздухе — второй прыжок." aria-describedby="control-hint">
+          <canvas id="canvas" width="1200" height="650" aria-hidden="true"></canvas>
+          <div class="finds-hud" role="group" aria-label="Пойманные находки">
+            <span class="find-count" title="Голуби"><img src="assets/find-pigeon-1.webp" alt="" width="30" height="30"><span class="sr-only">Голуби: </span><strong id="find-count-pigeon">0</strong></span>
+            <span class="find-count" title="Бабочки"><img src="assets/find-butterfly-1.webp" alt="" width="30" height="30"><span class="sr-only">Бабочки: </span><strong id="find-count-butterfly">0</strong></span>
+            <span class="find-count" title="Пёрышки"><img src="assets/find-feather-1.webp" alt="" width="30" height="30"><span class="sr-only">Пёрышки: </span><strong id="find-count-feather">0</strong></span>
+            <span class="find-count" title="Солнечные зайчики"><img src="assets/find-sunlight-1.webp" alt="" width="30" height="30"><span class="sr-only">Солнечные зайчики: </span><strong id="find-count-sunlight">0</strong></span>
+          </div>
+          <div class="scene-note" id="scene-note">Исследуйте Афины: управляйте кошечкой стрелочками ← и →.</div>
+          <div id="ending-fade" class="ending-fade" aria-hidden="true"></div>
+        </div>
+        <p id="control-hint" class="sr-only">Клавиатура: стрелки влево и вправо — бег, пробел — прыжок. Сенсорный экран: удерживайте левый или правый край игрового поля для бега; проведите по диагонали вверх для прыжка в выбранную сторону. Второй свайп в воздухе — повторный прыжок.</p>
+        <p class="rest-hint">Отпустите стрелку — кошечка остановится. Здесь не нужно никуда спешить.</p>
+        <p id="announcement" class="sr-only" aria-live="polite"></p>
+      </section>
+    </section>
+    <footer class="page-footer"><p>Год, полный чудес. В каждом месяце — своя маленькая история.</p><p class="credits"><span>Мария Казакова</span><span aria-hidden="true">•</span><a href="mailto:marikasakowa@gmail.com">marikasakowa@gmail.com</a><span aria-hidden="true">•</span><a href="https://t.me/oilunem" target="_blank" rel="noopener noreferrer">TG: @oilunem</a></p></footer>
+    <noscript>Для прогулки включите JavaScript в браузере.</noscript>
+  </main>
+  <dialog id="pause-dialog" aria-labelledby="pause-title"><div class="dialog-card"><span class="eyebrow">МИНУТКА ДЛЯ СЕБЯ</span><span class="ornament" aria-hidden="true">✧</span><h2 id="pause-title">Афины подождут</h2><p>Кошечка отдыхает. Продолжим, когда захочется.</p><button id="resume" class="primary" type="button">Продолжить прогулку →</button><button id="home" class="text-button" type="button">На главный экран</button></div></dialog>
+  <dialog id="finish" class="finish-dialog" aria-labelledby="finish-title"><div class="dialog-card"><span class="eyebrow">15 МЕСТ · ОДНА МАЛЕНЬКАЯ ИСТОРИЯ</span><h2 id="finish-title" tabindex="-1">Ура, вы дома!</h2><img src="assets/cat-sit.webp" width="380" height="330" alt="Кошечка отдыхает после прогулки"><p>Крыши, древние храмы, университет, море…<br>А дома вас ждали. Теперь можно отдохнуть.</p><p id="finish-finds" class="finish-finds"></p><p class="wish">Пусть всегда будет место, где вас любят и ждут.</p><button id="again" class="primary" type="button">Ещё одна прогулка →</button><button id="finish-home" class="text-button" type="button">На главный экран</button></div></dialog>
+</body>
+</html>

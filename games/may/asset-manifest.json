@@ -1,0 +1,1438 @@
+[
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-sit.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      0,
+      0,
+      325,
+      320
+    ],
+    "crop": [
+      79,
+      33,
+      236,
+      299
+    ],
+    "offset": [
+      111,
+      46
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      306
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-stand.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      325,
+      0,
+      635,
+      320
+    ],
+    "crop": [
+      14,
+      42,
+      284,
+      282
+    ],
+    "offset": [
+      55,
+      72
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-run-1.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      635,
+      0,
+      980,
+      320
+    ],
+    "crop": [
+      2,
+      82,
+      330,
+      229
+    ],
+    "offset": [
+      26,
+      165
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-run-2.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      980,
+      0,
+      1295,
+      320
+    ],
+    "crop": [
+      7,
+      84,
+      299,
+      274
+    ],
+    "offset": [
+      44,
+      122
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-run-3.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      1295,
+      0,
+      1619,
+      320
+    ],
+    "crop": [
+      21,
+      65,
+      291,
+      237
+    ],
+    "offset": [
+      55,
+      140
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-run-4.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      0,
+      320,
+      325,
+      630
+    ],
+    "crop": [
+      20,
+      53,
+      303,
+      266
+    ],
+    "offset": [
+      48,
+      99
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-prepare.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      325,
+      320,
+      635,
+      630
+    ],
+    "crop": [
+      37,
+      99,
+      282,
+      263
+    ],
+    "offset": [
+      67,
+      148
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-jump.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      635,
+      320,
+      980,
+      630
+    ],
+    "crop": [
+      29,
+      27,
+      299,
+      271
+    ],
+    "offset": [
+      55,
+      68
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-double.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      980,
+      320,
+      1295,
+      630
+    ],
+    "crop": [
+      8,
+      7,
+      291,
+      266
+    ],
+    "offset": [
+      48,
+      53
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-apex.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      1295,
+      320,
+      1619,
+      630
+    ],
+    "crop": [
+      14,
+      35,
+      292,
+      196
+    ],
+    "offset": [
+      51,
+      151
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-fall.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      0,
+      630,
+      325,
+      971
+    ],
+    "crop": [
+      37,
+      33,
+      301,
+      279
+    ],
+    "offset": [
+      58,
+      66
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-land.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      325,
+      630,
+      635,
+      971
+    ],
+    "crop": [
+      40,
+      67,
+      287,
+      274
+    ],
+    "offset": [
+      66,
+      105
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-compress.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      635,
+      630,
+      980,
+      971
+    ],
+    "crop": [
+      33,
+      119,
+      311,
+      269
+    ],
+    "offset": [
+      51,
+      162
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-brake.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      980,
+      630,
+      1295,
+      971
+    ],
+    "crop": [
+      15,
+      70,
+      278,
+      271
+    ],
+    "offset": [
+      58,
+      111
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Персонаж.png",
+    "output": "cat-mishap.webp",
+    "source_sha256": "cd52d8c2741d2ce40a93001a8ec2de67da80d13a9d29480d6af6ffbf6e07c29f",
+    "cell": [
+      1295,
+      630,
+      1619,
+      971
+    ],
+    "crop": [
+      20,
+      87,
+      277,
+      269
+    ],
+    "offset": [
+      61,
+      130
+    ],
+    "size": [
+      380,
+      330
+    ],
+    "foot_anchor": [
+      190,
+      312
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-1.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      330,
+      0,
+      695,
+      211
+    ],
+    "crop": [
+      22,
+      13,
+      326,
+      189
+    ],
+    "size": [
+      304,
+      176
+    ],
+    "surface_y": 47
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-2.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      820,
+      0,
+      1440,
+      212
+    ],
+    "crop": [
+      23,
+      18,
+      594,
+      190
+    ],
+    "size": [
+      571,
+      172
+    ],
+    "surface_y": 43
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-3.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      40,
+      214,
+      610,
+      417
+    ],
+    "crop": [
+      24,
+      14,
+      556,
+      178
+    ],
+    "size": [
+      532,
+      164
+    ],
+    "surface_y": 43
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-4.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      610,
+      236,
+      1175,
+      419
+    ],
+    "crop": [
+      10,
+      22,
+      550,
+      156
+    ],
+    "size": [
+      540,
+      134
+    ],
+    "surface_y": 13
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-5.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      1176,
+      214,
+      1733,
+      418
+    ],
+    "crop": [
+      8,
+      20,
+      531,
+      178
+    ],
+    "size": [
+      523,
+      158
+    ],
+    "surface_y": 38
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-6.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      433,
+      492,
+      708,
+      617
+    ],
+    "crop": [
+      22,
+      25,
+      248,
+      106
+    ],
+    "size": [
+      226,
+      81
+    ],
+    "surface_y": 13
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-7.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      925,
+      433,
+      1345,
+      617
+    ],
+    "crop": [
+      25,
+      21,
+      396,
+      165
+    ],
+    "size": [
+      371,
+      144
+    ],
+    "surface_y": 14
+  },
+  {
+    "source": "Май_Платформа.png",
+    "output": "platform-8.webp",
+    "source_sha256": "0d6820afc17601dac4c0fd0465f0f5fdd8a1003b67b2e4d33194553628db5ed1",
+    "cell": [
+      171,
+      623,
+      1604,
+      859
+    ],
+    "crop": [
+      25,
+      18,
+      1407,
+      211
+    ],
+    "size": [
+      1382,
+      193
+    ],
+    "surface_y": 43
+  },
+  {
+    "source": "Май_Фон_1.png",
+    "output": "background-1.webp",
+    "source_sha256": "b2cbfce72a37394b2e675af477aaff40b5d11b2a57a8dc1cc458b041047203f6",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_2.png",
+    "output": "background-2.webp",
+    "source_sha256": "b11086a5ec54d32504e7f0d4caa210a77ed9c80da8be107c855da6948235b0c7",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_3.png",
+    "output": "background-3.webp",
+    "source_sha256": "42506bb27356dc1f73fce216de9decbe835526add1f19b6ed0264f1f31b31053",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_4.png",
+    "output": "background-4.webp",
+    "source_sha256": "0553e554291caee0646c7aff4bac62148506324a688ef2f4babfb4617deee49b",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_5.png",
+    "output": "background-5.webp",
+    "source_sha256": "1db2d3f2dae1af2751f797557cbd813985743df3d895c7034882409911aaa3bc",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_6.png",
+    "output": "background-6.webp",
+    "source_sha256": "43bad55d87298787dc917a1e00cca171715abe38ba8cef287268b1e2b32645d4",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_7.png",
+    "output": "background-7.webp",
+    "source_sha256": "f67899468b4f6538b16253839cfe5cacdf7679e8182da48dc36a0f3cec57c426",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_8.png",
+    "output": "background-8.webp",
+    "source_sha256": "968afdcbd2adb9dfce11ed6595c1bbf07a00ffcb89fb4d259967615489e2b87e",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_9.png",
+    "output": "background-9.webp",
+    "source_sha256": "7f687f9e4c91e1793862969858bd62e06192aa809f039774979fbb5aa43bda0d",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_10.png",
+    "output": "background-10.webp",
+    "source_sha256": "cbc4062dd1fc5ba84b3836de7eb19b6a0e64b662091412c55002a5277f784bf4",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_11.png",
+    "output": "background-11.webp",
+    "source_sha256": "4ecf2df2121d0df1b1cf2ff44607d529112e8a49d524db714c182c82da13bf0d",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_12.png",
+    "output": "background-12.webp",
+    "source_sha256": "bc04f53012b96c1f9ebc04868813691fec626ed1a21f08e817be3e7618f7012a",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_13.png",
+    "output": "background-13.webp",
+    "source_sha256": "a08f9809a5b66e7dd5457b1beee875e4f4217817576756a7865919cbb4d6eb5e",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_14.png",
+    "output": "background-14.webp",
+    "source_sha256": "573a7b51392816ce775cdb7eecac28df690ad767a27ec573ece56009c15a5388",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Фон_15.png",
+    "output": "background-15.webp",
+    "source_sha256": "9ebfc5e76914ac573b0bc99d68dee563e3372a3e352f8e21fb940b9b376a92a2",
+    "processing": "aligned panorama tile; 15 route sources and home ending; see background-layout.json"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-pigeon-1.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      0,
+      0,
+      256,
+      300
+    ],
+    "crop": [
+      31,
+      99,
+      226,
+      270
+    ],
+    "offset": [
+      47,
+      111
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      280
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-pigeon-2.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      256,
+      0,
+      512,
+      300
+    ],
+    "crop": [
+      33,
+      91,
+      207,
+      270
+    ],
+    "offset": [
+      38,
+      103
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      280
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-pigeon-3.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      512,
+      0,
+      768,
+      300
+    ],
+    "crop": [
+      20,
+      162,
+      243,
+      269
+    ],
+    "offset": [
+      24,
+      174
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      280
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-pigeon-4.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      768,
+      0,
+      1024,
+      300
+    ],
+    "crop": [
+      21,
+      92,
+      222,
+      270
+    ],
+    "offset": [
+      26,
+      104
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      280
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-pigeon-5.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1024,
+      0,
+      1280,
+      300
+    ],
+    "crop": [
+      24,
+      20,
+      224,
+      241
+    ],
+    "offset": [
+      29,
+      32
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      280
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-pigeon-6.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1280,
+      0,
+      1536,
+      300
+    ],
+    "crop": [
+      17,
+      103,
+      233,
+      275
+    ],
+    "offset": [
+      18,
+      115
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      280
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-butterfly-1.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      0,
+      300,
+      256,
+      540
+    ],
+    "crop": [
+      49,
+      35,
+      224,
+      199
+    ],
+    "offset": [
+      62,
+      45
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-butterfly-2.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      256,
+      300,
+      512,
+      540
+    ],
+    "crop": [
+      60,
+      58,
+      222,
+      193
+    ],
+    "offset": [
+      52,
+      67
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-butterfly-3.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      512,
+      300,
+      768,
+      540
+    ],
+    "crop": [
+      64,
+      93,
+      208,
+      195
+    ],
+    "offset": [
+      50,
+      99
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-butterfly-4.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      768,
+      300,
+      1024,
+      540
+    ],
+    "crop": [
+      64,
+      76,
+      227,
+      197
+    ],
+    "offset": [
+      63,
+      83
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-butterfly-5.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1024,
+      300,
+      1280,
+      540
+    ],
+    "crop": [
+      57,
+      42,
+      192,
+      198
+    ],
+    "offset": [
+      66,
+      51
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-butterfly-6.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1280,
+      300,
+      1536,
+      540
+    ],
+    "crop": [
+      52,
+      27,
+      217,
+      197
+    ],
+    "offset": [
+      68,
+      38
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-feather-1.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      0,
+      540,
+      256,
+      780
+    ],
+    "crop": [
+      38,
+      95,
+      237,
+      183
+    ],
+    "offset": [
+      78,
+      118
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-feather-2.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      256,
+      540,
+      512,
+      780
+    ],
+    "crop": [
+      39,
+      69,
+      235,
+      183
+    ],
+    "offset": [
+      73,
+      92
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-feather-3.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      512,
+      540,
+      768,
+      780
+    ],
+    "crop": [
+      42,
+      38,
+      220,
+      176
+    ],
+    "offset": [
+      82,
+      63
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-feather-4.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      768,
+      540,
+      1024,
+      780
+    ],
+    "crop": [
+      47,
+      26,
+      212,
+      177
+    ],
+    "offset": [
+      88,
+      51
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-feather-5.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1024,
+      540,
+      1280,
+      780
+    ],
+    "crop": [
+      32,
+      68,
+      230,
+      163
+    ],
+    "offset": [
+      73,
+      94
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-feather-6.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1280,
+      540,
+      1536,
+      780
+    ],
+    "crop": [
+      27,
+      97,
+      227,
+      173
+    ],
+    "offset": [
+      69,
+      123
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-sunlight-1.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      0,
+      780,
+      256,
+      1024
+    ],
+    "crop": [
+      34,
+      59,
+      233,
+      178
+    ],
+    "offset": [
+      74,
+      102
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-sunlight-2.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      256,
+      780,
+      512,
+      1024
+    ],
+    "crop": [
+      29,
+      54,
+      237,
+      192
+    ],
+    "offset": [
+      69,
+      97
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-sunlight-3.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      512,
+      780,
+      768,
+      1024
+    ],
+    "crop": [
+      21,
+      37,
+      238,
+      201
+    ],
+    "offset": [
+      61,
+      80
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-sunlight-4.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      768,
+      780,
+      1024,
+      1024
+    ],
+    "crop": [
+      18,
+      53,
+      230,
+      183
+    ],
+    "offset": [
+      58,
+      96
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-sunlight-5.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1024,
+      780,
+      1280,
+      1024
+    ],
+    "crop": [
+      23,
+      57,
+      227,
+      181
+    ],
+    "offset": [
+      63,
+      100
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  },
+  {
+    "source": "Май_Дополнительные персонажи.png",
+    "output": "find-sunlight-6.webp",
+    "source_sha256": "3d64f08564b8979e7164b189397fd3bb3bc171eb26f61d429123bf55731ab85d",
+    "cell": [
+      1280,
+      780,
+      1536,
+      1024
+    ],
+    "crop": [
+      32,
+      69,
+      226,
+      177
+    ],
+    "offset": [
+      72,
+      112
+    ],
+    "size": [
+      352,
+      324
+    ],
+    "anchor": [
+      176,
+      162
+    ],
+    "processing": "alpha-only; native scale"
+  }
+]

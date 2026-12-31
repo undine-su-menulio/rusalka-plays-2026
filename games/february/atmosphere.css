@@ -1,0 +1,29 @@
+/* The apartment appears in 20% steps, independently of the answers. */
+#effects { z-index: 1; }
+.interior-scenery { z-index: -6; }
+.scenery {
+  animation: room-pan 240s ease-in-out infinite alternate;
+  background-position: 35% 64%;
+}
+@keyframes room-pan {
+  from { background-position: 15% 64%; }
+  to { background-position: 85% 64%; }
+}
+.motion-off .scenery { animation: none; background-position: 50% 64%; }
+.candle-light {
+  background:
+    radial-gradient(circle at 13% 13%, #ffe4d020, transparent 23%),
+    radial-gradient(circle at 87% 12%, #ffdfcb20, transparent 23%),
+    radial-gradient(circle at 19% 45%, #ffe4d020, transparent 22%),
+    radial-gradient(circle at 78% 48%, #ffdfcb20, transparent 22%),
+    radial-gradient(circle at 10% 79%, #ffe4d020, transparent 23%),
+    radial-gradient(circle at 91% 80%, #ffdfcb20, transparent 23%);
+  /* Canvas supplies the expanding haze. This static base also keeps a soft
+     glow when the player or the device disables animation. */
+  animation: none;
+}
+.motion-off .candle-light { animation: none; }
+@media (prefers-reduced-motion: reduce) {
+  .scenery { animation: none; background-position: 50% 64%; }
+  .candle-light { animation: none; }
+}

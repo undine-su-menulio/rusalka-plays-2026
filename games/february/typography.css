@@ -1,0 +1,120 @@
+/* Monthly typography, with large reading text and fixed-width torn edges.
+   Text grows the panel; it is never shrunk or clipped to fit an illustration. */
+:root {
+  --type-title: 44px;
+  --type-heading: 34px;
+  --type-body: 16px;
+  --type-instruction: 16px;
+  --type-detail: 13px;
+  --type-label: 12px;
+  --type-button: 14px;
+  --type-footer: 12px;
+  --type-brand: 14px;
+  --type-chapter: 11px;
+  font-size: var(--type-body);
+}
+
+.brand { font-size: var(--type-brand); }
+.chapter { font-size: var(--type-chapter); }
+.eyebrow, .hud .eyebrow, .reflection .eyebrow { font-size: var(--type-label); }
+.panel h1 { font-size: var(--type-title); }
+.panel h2 { font-size: var(--type-heading); }
+.lead, .panel .lead { font-size: var(--type-body); }
+.instructions, .welcome-panel .instructions { font-size: var(--type-instruction); line-height: 1.8; }
+.details, .content-note, .welcome-panel > .content-note { font-size: var(--type-detail); }
+.primary, .secondary, .text-button, .hud-tools .text-button, .deck-heading .text-button {
+  font-size: var(--type-button);
+  line-height: 1.6;
+}
+.page-footer { font-size: var(--type-footer); }
+.role { font-size: 13px; line-height: 1.7; }
+.story h2 { font-size: 24px; line-height: 1.4; }
+.story > #situation, .answer { font-size: var(--type-body); line-height: 1.8; }
+.chosen-answer, .comment { font-size: 15px; line-height: 1.8; }
+.reflection blockquote { font-size: 18px; line-height: 1.85; }
+.reflection cite { font-size: var(--type-detail); }
+.deck-heading { font-size: 15px; }
+.keyboard-hint, .scene-caption { font-size: 12px; }
+.answer kbd { font-size: 12px; min-width: 23px; height: 24px; line-height: 23px; }
+.result-paper p { font-size: var(--type-body); line-height: 1.8; }
+.result-paper h2 { font-size: var(--type-heading); }
+
+/* Nine-slice paper: preserve the thickness of ragged edges while letting
+   the writing area grow freely, including on narrow screens. */
+.paper::before {
+  background: none;
+  border: solid transparent;
+  border-width: 30px 34px 34px;
+  border-image-source: url('assets/ready/paper-story.webp');
+  border-image-slice: 100 120 100 120 fill;
+  border-image-repeat: stretch;
+}
+.story { padding: 38px 46px 42px; }
+.answer {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 156px;
+  padding: 34px 36px 36px;
+  gap: 12px;
+  overflow-wrap: break-word;
+  align-items: flex-start;
+}
+.answer::before {
+  background: none;
+  border: solid transparent;
+  border-width: 27px 26px 29px;
+  border-image-source: url('assets/ready/paper-answer-a.webp');
+  border-image-slice: 65 70 60 70 fill;
+  border-image-repeat: stretch;
+}
+.answer:nth-child(2)::before {
+  background: none;
+  border-image-source: url('assets/ready/paper-answer-b.webp');
+}
+.answer > span { min-width: 0; }
+.result-paper { padding: 42px 46px 46px; }
+.result-paper::before {
+  background: none;
+  border-image-source: url('assets/ready/paper-result.webp');
+  border-image-slice: 100 110 90 110 fill;
+}
+.reflection { padding-top: 26px; padding-bottom: 28px; }
+.scene { height: clamp(220px, calc(100svh - 560px), 400px); }
+
+@media (max-width: 1000px) {
+  .answers { grid-template-columns: 1fr; gap: 4px; }
+  .answer { min-height: 110px; }
+}
+@media (max-width: 600px) {
+  :root {
+    --type-title: 38px;
+    --type-heading: 29px;
+    --type-body: 15px;
+    --type-instruction: 15px;
+    --type-detail: 12px;
+    --type-label: 11px;
+    --type-brand: 10px;
+    --type-chapter: 8px;
+    --type-footer: 11px;
+  }
+  .story { padding: 34px 33px 38px; }
+  .story::before { border-width: 27px 25px 30px; }
+  .role { font-size: 12px; }
+  .story h2 { font-size: 21px; }
+  .answer { padding: 33px 30px 35px; gap: 10px; min-height: 112px; }
+  .answer::before { border-width: 26px 23px 28px; }
+  .chosen-answer, .comment { font-size: 14px; }
+  .reflection blockquote { font-size: 16px; }
+  .deck-heading { align-items: center; flex-wrap: wrap; gap: 0 10px; }
+  .keyboard-hint, .scene-caption { font-size: 11px; }
+  .result-paper { padding: 38px 34px 42px; }
+  .result-paper::before { border-width: 29px 26px 33px; }
+  .scene { height: 230px; }
+}
+@media (max-height: 500px) and (min-width: 601px) {
+  .welcome-panel { width: min(800px, 100%); grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 8px 24px; }
+  .welcome-panel .instructions { font-size: 14px; }
+  .welcome-panel > .lead { font-size: 14px; }
+  .welcome-panel > .content-note { font-size: 12px; }
+  .welcome-panel > .load-error, .welcome-panel > #retry { grid-column: 1 / -1; }
+}

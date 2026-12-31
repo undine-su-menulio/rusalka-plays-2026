@@ -1,0 +1,28 @@
+@font-face{font-family:GamesCJK;src:url('../../games/november/assets/fonts/unifont.otf') format('opentype');font-display:swap}
+html[lang^="zh"] body,html[lang^="zh"] button{font-family:Comfortaa,system-ui,"Microsoft YaHei","PingFang SC",GamesCJK,sans-serif}
+.header-right{max-width:100%;min-width:0;flex-wrap:wrap}
+.languages{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px;max-width:100%;height:auto!important}
+.languages button{font-size:10px!important;padding:5px 7px!important;min-height:28px;white-space:nowrap;line-height:1.4}
+/* Opaque, paired colours: never combine a game's white selected text with
+   a shared pastel background. Each month keeps its own visual accent. */
+:root{--language-paper:#fffaf0;--language-ink:#34463e;--language-line:#81735f;--language-selected:#49443c;--language-selected-ink:#fffaf0;--language-hover:#eee7d9}
+:root[data-game-month="january"]{--language-selected:#526e50;--language-ink:#263b32;--language-line:#60715c;--language-hover:#e8eddf}
+:root[data-game-month="february"]{--language-paper:#fffefa;--language-selected:#596a60;--language-ink:#373b39;--language-line:#74796c;--language-hover:#eeece4}
+:root[data-game-month="march"]{--language-paper:#fbfcf6;--language-selected:#456e53;--language-ink:#304b3b;--language-line:#6b8064;--language-hover:#e7eddf}
+:root[data-game-month="april"]{--language-paper:#faf5e8;--language-selected:#8c4036;--language-ink:#34463e;--language-line:#8c7257;--language-hover:#eee3ce}
+:root[data-game-month="may"]{--language-paper:#fbfcf6;--language-selected:#304c51;--language-ink:#304c51;--language-line:#627b7c;--language-hover:#e6eeea}
+:root[data-game-month="june"]{--language-selected:#87551c;--language-ink:#234c4c;--language-line:#8b784f;--language-hover:#f1e7d3}
+:root[data-game-month="july"]{--language-paper:#fafdff;--language-selected:#935736;--language-ink:#294552;--language-line:#7b7768;--language-hover:#e6eff5}
+:root[data-game-month="august"]{--language-selected:#244e8a;--language-ink:#173e43;--language-line:#777e75;--language-hover:#e8e5d6}
+:root[data-game-month="september"]{--language-paper:#fff9eb;--language-selected:#6a492f;--language-ink:#493e32;--language-line:#8b7658;--language-hover:#eee3ce}
+:root[data-game-month="october"]{--language-paper:#0e2636;--language-ink:#ecfff9;--language-line:#83bcb7;--language-selected:#f2cf8a;--language-selected-ink:#182e36;--language-hover:#234655}
+:root[data-game-month="november"]{--language-paper:#352449;--language-ink:#fff5df;--language-line:#c79b70;--language-selected:#f4c771;--language-selected-ink:#302341;--language-hover:#503453}
+:root[data-game-month="december"]{--language-paper:#fffaf0;--language-selected:#a15343;--language-ink:#2b4548;--language-line:#8d7767;--language-hover:#f2e6dc}
+.languages{border-color:var(--language-line)}
+.languages button{border:1px solid var(--language-line);border-radius:7px;background:var(--language-paper);color:var(--language-ink);cursor:pointer;font:inherit;box-shadow:none;text-shadow:none}
+.languages button:hover{background:var(--language-hover);color:var(--language-ink)}
+.languages button[aria-pressed="true"],.languages button[aria-pressed="true"]:hover{border-color:var(--language-selected);background:var(--language-selected);color:var(--language-selected-ink);font-weight:700}
+.languages button:focus-visible{outline:2px solid var(--language-ink);outline-offset:-4px}
+.languages button[aria-pressed="true"]:focus-visible{outline-color:var(--language-selected-ink)}
+.page-header{flex-wrap:wrap;gap:8px}
+@media(max-width:640px){.header-right{justify-content:center}.languages{width:auto}.page-header{justify-content:center}.brand{max-width:100%}}

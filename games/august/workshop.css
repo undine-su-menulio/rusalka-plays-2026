@@ -1,0 +1,175 @@
+/* Workshop layout: controls, compact upper tile tray, then aligned comparison. */
+html.workshop-mode #workshop #reference-large{display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:28px;height:28px;padding:4px 8px;border:1px solid var(--line);border-radius:7px;background:transparent;color:var(--ink);font-size:12px;line-height:1.3;text-decoration:none;flex-shrink:0}
+html.workshop-mode #workshop #reference-large:hover{background:#e4dece}
+html.workshop-mode #workshop #reference-large .reference-enlarge-label{display:inline}
+@media(max-width:700px){html.workshop-mode #workshop .reference-panel .panel-heading h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}html.workshop-mode #workshop #reference-large{width:100%;font-size:11px;min-height:26px;height:26px;margin:0}}
+.workshop-mode #workshop .result-actions{grid-column:1/-1;display:flex;justify-content:center;gap:8px;min-width:0}
+.workshop-mode #workshop .result-actions button{flex:0 1 220px;width:auto;min-width:0;min-height:36px;padding:6px 10px;font-size:12px;white-space:normal}
+.workshop-mode #workshop .workshop-controls:has(#export-open:not([hidden])) .tools{display:none}
+@media(max-height:720px) and (min-width:701px){.workshop-mode #workshop .result-actions{flex-direction:column}.workshop-mode #workshop .result-actions button{flex:0 1 auto;width:100%}}
+:root{--muted:#3d4b43;--ochre:#80521b}
+#workshop .panel-heading,#workshop .tool-buttons>span,#workshop .selection-controls p,#workshop .tray-hint,#workshop .tray-actions,#workshop .board-caption,#workshop .workshop-footer{color:#34483f}
+#workshop button:disabled{opacity:1;color:#515a51;background:#e4dece;border-color:#b4ad9d;box-shadow:none;cursor:not-allowed}
+#workshop .workshop-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 24px;align-items:center;margin:0 0 24px;padding:20px;background:#f1eadb;border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 16px #5943290a}
+#workshop .tools{position:static;display:flex;gap:18px;margin:0;padding:0;border:0;background:none;box-shadow:none;min-width:0}
+#workshop .preview{width:86px;flex-basis:86px}
+#workshop .tool-buttons>span{font-size:13px;margin-bottom:10px}
+#workshop .tool-buttons>div{display:flex;gap:10px;flex-wrap:wrap}
+#workshop .tool-button{flex:0 1 auto;min-height:52px;padding:12px 18px;font-size:25px;border-radius:10px}
+#workshop .tool-button span{font-size:15px!important}
+#workshop #return{min-height:52px;font-size:14px;padding:12px 16px}
+#workshop .download-button{min-height:56px;white-space:nowrap;font-size:16px;padding:16px 24px}
+#workshop .selection-controls{grid-column:1/-1;margin:0;gap:10px}
+#workshop .selection-controls .secondary{min-height:46px;padding:11px 16px;font-size:14px}
+#workshop .selection-controls p{font-size:13px;line-height:1.6}
+#workshop .workbench{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+#workshop .canvas-panel,#workshop .reference-panel{min-width:0;width:100%;max-width:none;margin:0;padding:18px;background:#e9e1ce;border:1px solid #cfc3a9;border-radius:9px;box-shadow:0 14px 35px #544c2310,inset 0 1px 0 #fff9}
+#workshop .workbench .panel-heading{display:flex;min-height:44px;margin:0 0 14px;gap:10px;align-items:center;flex-wrap:wrap;font-size:12px}
+#workshop .reference-panel h2{font-size:16px}
+#workshop .reference-panel .text-button{font-size:13px;min-height:44px;padding:8px 0}
+#workshop .reference-art{overflow:hidden;border:6px solid #b4aa92;border-radius:5px;background:#aea995}
+#workshop .reference-art img{display:block;width:100%;height:auto;max-height:none;margin:0;border-radius:0;object-fit:contain}
+#workshop .workbench:has(.reference-panel[hidden]){grid-template-columns:minmax(0,1fr)}
+#workshop .workbench:has(.reference-panel[hidden]) .canvas-panel{max-width:760px;justify-self:center}
+#workshop .tray-panel{width:100%;max-width:none;margin:0 0 24px;padding:20px;background:#f4eddf;border:1px solid var(--line);border-radius:12px}
+#workshop .tray-panel .panel-heading h2{font-size:22px}
+#workshop .tray-hint{font-size:14px}
+#workshop .tray{--tray-cols:10;max-height:280px;overflow:auto;grid-auto-rows:max-content;padding:16px;gap:18px}
+#workshop .tray-actions{margin-top:16px}
+#workshop{opacity:1;transition:opacity .7s ease}
+#workshop.is-finishing{opacity:0;pointer-events:none}
+#finish-dialog[open]{animation:august-finish-in .7s ease both}
+@keyframes august-finish-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.export-options{display:flex;flex-wrap:wrap;gap:12px 20px;margin:18px 0 10px;padding:14px;border:1px solid var(--line);border-radius:10px;font-size:14px}
+.export-options legend{padding:0 6px;font-weight:700}.export-options label{display:flex;align-items:center;gap:8px;min-height:40px;cursor:pointer}.export-options input{width:20px;height:20px;accent-color:var(--blue)}
+#export-description{font-size:13px;color:var(--muted)}
+@media(max-width:1000px){#workshop .workshop-controls{grid-template-columns:minmax(0,1fr)}#workshop .download-button{justify-self:start}#workshop .tray{--tray-cols:8}}
+/* Reserve equal heading space when the reference's enlarge button wraps. */
+@media(min-width:601px) and (max-width:1000px){#workshop .workbench .panel-heading{height:88px;min-height:88px;align-content:center;gap:4px 10px}}
+@media(max-width:700px){#workshop .workshop-controls{padding:16px;gap:14px}#workshop .tools{gap:12px;align-items:start}#workshop .preview{width:66px;flex-basis:66px}#workshop .tool-button{padding:12px;font-size:22px}#workshop .tool-button span{font-size:14px!important}#workshop .download-button{width:100%}#workshop .tray{--tray-cols:6;gap:14px}#workshop .workbench{gap:14px}#workshop .canvas-panel,#workshop .reference-panel{padding:10px}#workshop .reference-art{border-width:4px}#workshop .workbench .panel-heading{font-size:11px}}
+@media(max-width:600px){#workshop .workbench{grid-template-columns:minmax(0,1fr)}#workshop .tray-panel{padding:14px}#workshop .tray{--tray-cols:4;max-height:220px;overflow:auto;padding:10px}#workshop .selection-controls .secondary{flex:1 1 auto}#workshop .tools{flex-wrap:wrap}#workshop .tool-buttons{min-width:170px}#workshop .workbench .panel-heading{min-height:44px}#workshop .reference-panel h2{font-size:16px}}
+@media(prefers-reduced-motion:reduce){#workshop{transition:none}#finish-dialog[open]{animation:none}}
+
+/* The workshop uses the viewport, not a long page. Only the tile strip scrolls. */
+html.workshop-mode,html.workshop-mode body{height:100%;overflow:hidden}
+.workshop-mode .shell{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.workshop-mode .page-header{padding:8px 0;min-height:0}
+.workshop-mode .page-footer{padding:4px 0}
+.workshop-mode .page-footer p{margin:2px 0}
+.workshop-mode .game-shell{height:100%;min-height:0}
+.workshop-mode #workshop{height:100%;min-height:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr) auto auto;gap:8px;padding:8px 16px;overflow:hidden}
+.workshop-mode #workshop>.workshop-heading{grid-row:1;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px 16px;align-items:center;margin:0;min-width:0}
+.workshop-mode #workshop .workshop-title{min-width:0}
+.workshop-mode #workshop .workshop-heading>*{order:0}
+.workshop-mode #workshop #back{grid-row:1;grid-column:1;white-space:nowrap}
+.workshop-mode #workshop .workshop-title{grid-row:1;grid-column:2}
+.workshop-mode #workshop .workshop-title .eyebrow{display:none}
+.workshop-mode #workshop .workshop-title h1{font-size:24px;line-height:1.4;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.5px}
+.workshop-mode #workshop .top-actions{margin:0;gap:6px;flex-wrap:nowrap}
+.workshop-mode #workshop .top-actions .secondary{padding:8px 12px;min-height:40px;font-size:13px}
+.workshop-mode #workshop .workshop-controls{grid-row:2;gap:6px 14px;margin:0;padding:8px 12px;grid-template-columns:minmax(0,1fr) auto}
+.workshop-mode #workshop .workshop-controls:has(#export-open[hidden]){grid-template-columns:minmax(0,1fr)}
+.workshop-mode #workshop .workshop-controls:has(#export-open:not([hidden])) .selection-controls{display:none}
+.workshop-mode #workshop .tools{gap:10px;align-items:center;flex-wrap:nowrap}
+.workshop-mode #workshop .preview{width:46px;flex-basis:46px;padding:2px}
+.workshop-mode #workshop .tool-buttons>span{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.workshop-mode #workshop .tool-buttons>div{gap:8px;flex-wrap:nowrap}
+.workshop-mode #workshop .tool-button,.workshop-mode #workshop #return{min-height:44px;padding:8px 12px}
+.workshop-mode #workshop .tool-button span{font-size:14px!important}
+.workshop-mode #workshop .download-button{min-height:44px;padding:8px 16px;font-size:14px}
+.workshop-mode #workshop .selection-controls{gap:6px}
+.workshop-mode #workshop .selection-controls .secondary{min-height:40px;padding:7px 12px;font-size:13px}
+.workshop-mode #workshop #selection-hint{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.workshop-mode #workshop .workshop-controls:has(#selection-move[aria-pressed=true]) #selection-hint{position:static;clip-path:none;height:auto;width:auto;margin:0;line-height:1.35;font-size:12px}
+.workshop-mode #workshop>.tray-panel{grid-row:3;min-height:0;margin:0;padding:6px 10px}
+.workshop-mode #workshop .tray-panel>.panel-heading{margin:0 0 3px;min-height:0;font-size:12px}
+.workshop-mode #workshop .tray-panel .panel-heading h2{font-size:15px;line-height:1.4}
+.workshop-mode #workshop .tray-hint,.workshop-mode #workshop .tray-actions>span{display:none}
+.workshop-mode #workshop .tray-actions{position:absolute;right:12px;top:0;margin:0}
+.workshop-mode #workshop .tray-actions .text-button{font-size:12px;min-height:26px;padding:2px 0}
+.workshop-mode #workshop .tray-panel{position:relative}
+.workshop-mode #workshop #tray-count{margin-right:130px}
+.workshop-mode #workshop .tray{display:grid;grid-template-rows:64px;grid-auto-flow:column;grid-auto-columns:64px;grid-template-columns:none;gap:12px;max-height:90px;min-height:0;padding:6px 8px 10px;overflow-x:auto;overflow-y:hidden;overscroll-behavior:contain;touch-action:pan-x}
+.workshop-mode #workshop .tray.empty{display:block;min-height:28px;height:28px;padding:4px 8px}
+.workshop-mode #workshop .tray-tile{touch-action:pan-x}
+/* Compact controls leave the canvas and physical tiles more room. */
+.workshop-mode #workshop .workshop-controls{padding:6px 8px;gap:4px 8px}
+.workshop-mode #workshop .preview{width:36px;flex-basis:36px}
+.workshop-mode #workshop .tool-button,.workshop-mode #workshop #return{min-height:36px;padding:5px 9px;font-size:20px}
+.workshop-mode #workshop .tool-button span{font-size:12px!important}
+.workshop-mode #workshop #return{font-size:12px}
+.workshop-mode #workshop .selection-controls .secondary{min-height:32px;padding:4px 8px;font-size:12px}
+.workshop-mode #workshop .download-button{min-height:36px;padding:6px 12px;font-size:13px}
+.workshop-mode #workshop .tray{grid-template-rows:76px;grid-auto-columns:76px;max-height:102px}
+.workshop-mode #workshop>.workbench{grid-row:4;min-height:0;height:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch;container-type:size}
+.workshop-mode #workshop .canvas-panel,.workshop-mode #workshop .reference-panel{display:flex;flex-direction:column;align-items:center;min-height:0;height:100%;max-width:none;padding:6px 8px;overflow:hidden}
+.workshop-mode #workshop .workbench .panel-heading{width:100%;height:36px;min-height:36px;max-height:36px;margin:0 0 4px;flex-wrap:nowrap;gap:6px;align-items:center;font-size:11px;line-height:1.3}
+.workshop-mode #workshop #grid-label{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.workshop-mode #workshop #progress-label{white-space:nowrap}
+.workshop-mode #workshop .reference-panel h2{font-size:13px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.workshop-mode #workshop .reference-panel .text-button{min-height:32px;white-space:nowrap;font-size:18px;margin-left:auto}
+.workshop-mode #workshop .reference-enlarge-label{display:none}
+.workshop-mode #workshop .board,.workshop-mode #workshop .reference-art{width:min(100%,calc((100cqh - 64px) * var(--art-ratio)));flex:0 0 auto}
+.workshop-mode #workshop .reference-art{border-width:4px}
+.workshop-mode #workshop .board{border-width:4px;gap:2px}
+.workshop-mode #workshop .board.detailed{border-width:3px;gap:1px}
+.workshop-mode #workshop .progress-track{width:100%;height:4px;margin:6px 0 0;flex:0 0 4px}
+.workshop-mode #workshop .board-caption{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+.workshop-mode #workshop .workbench:has(.reference-panel[hidden]){grid-template-columns:minmax(0,1fr)}
+.workshop-mode #workshop>.workshop-footer{grid-row:5;margin:0;padding:0;gap:8px;min-height:24px;flex-wrap:nowrap;align-items:center;font-size:11px;line-height:1.3}
+.workshop-mode #workshop .workshop-footer>span{max-width:none;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.workshop-mode #workshop .workshop-footer .text-button{min-height:26px;padding:0;font-size:12px;white-space:nowrap}
+.workshop-mode #workshop>.completion{grid-row:6;margin:0;padding:0;gap:8px;min-height:30px;border:0;box-shadow:none;background:transparent;flex-wrap:nowrap;justify-content:center}
+.workshop-mode #workshop .completion .maiolica-icon{width:26px;height:26px;flex-basis:26px}
+.workshop-mode #workshop .completion .eyebrow,.workshop-mode #workshop .completion div>p,.workshop-mode #workshop .completion button{display:none}
+.workshop-mode #workshop .completion h2{font-size:17px;line-height:1.4}
+@media(max-width:1000px){.workshop-mode #workshop>.workshop-heading{grid-template-columns:auto minmax(0,1fr)}.workshop-mode #workshop .top-actions{grid-column:1/-1;justify-content:flex-end}.workshop-mode #workshop .workshop-controls{grid-template-columns:minmax(0,1fr)}.workshop-mode #workshop .download-button{width:100%}}
+@media(max-width:700px){.workshop-mode #workshop{padding:6px 8px;gap:6px}.workshop-mode #workshop .preview{display:none}.workshop-mode #workshop .tool-buttons{min-width:0}.workshop-mode #workshop .tool-buttons>div{gap:6px}.workshop-mode #workshop .tool-button{flex:1;min-width:0;padding:6px 8px;font-size:21px}.workshop-mode #workshop #return{font-size:0!important;width:44px;min-width:44px;padding:4px}.workshop-mode #workshop #return:before{content:'↓';font-size:24px}.workshop-mode #workshop .selection-controls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.workshop-mode #workshop .selection-controls .secondary{font-size:0;padding:6px;min-width:0}.workshop-mode #multi-select:after{content:'Группа';font-size:12px}.workshop-mode #selection-move:after{content:'Перенести';font-size:12px}.workshop-mode #selection-clear:after{content:'Снять выбор';font-size:12px}.workshop-mode #workshop #selection-hint{grid-column:1/-1}.workshop-mode #workshop .top-actions #reference-open{font-size:0;min-width:80px}.workshop-mode #reference-open:after{content:'Образец';font-size:13px}.workshop-mode #workshop .workshop-title h1{font-size:20px}.workshop-mode #workshop .workshop-controls{padding:6px}.workshop-mode #workshop .tray{grid-template-rows:52px;grid-auto-columns:52px;max-height:78px;gap:10px}.workshop-mode #workshop .workbench{gap:6px}.workshop-mode #workshop .canvas-panel,.workshop-mode #workshop .reference-panel{padding:4px}.workshop-mode #workshop .workbench .panel-heading{font-size:10px}.workshop-mode #workshop .reference-panel h2{font-size:11px}}
+/* Short landscape windows keep the controls in a side rail instead of shrinking text. */
+@media(max-height:520px) and (min-width:701px){
+  html.workshop-mode .page-header .brand>span:first-child{font-size:18px;line-height:1}
+  html.workshop-mode .page-header .brand,html.workshop-mode .page-header .chapter{font-size:10px;line-height:1.5}
+  html.workshop-mode #workshop .workshop-heading button{min-height:32px;height:32px;padding-top:3px;padding-bottom:3px}
+  html.workshop-mode #workshop .workshop-title h1{font-size:18px}
+  html.workshop-mode #workshop .tray-panel>.panel-heading{height:20px;margin:0}
+  html.workshop-mode #workshop .tray-panel .panel-heading h2{font-size:13px}
+  html.workshop-mode body #workshop .tray{grid-template-rows:56px;grid-auto-columns:56px;max-height:76px;padding:4px 6px 8px}
+  html.workshop-mode #workshop .workbench .panel-heading{height:26px;min-height:26px;max-height:26px;margin-bottom:2px}
+  html.workshop-mode #workshop .board,html.workshop-mode #workshop .reference-art{width:min(100%,calc((100cqh - 46px) * var(--art-ratio)))}
+  html.workshop-mode #workshop .workshop-footer,html.workshop-mode #workshop .workshop-footer .text-button{min-height:20px;font-size:10px}
+}
+@media(max-width:700px){
+  html.workshop-mode .page-header{padding:3px 0;gap:4px}
+  html.workshop-mode .page-footer{padding:2px 0}
+  html.workshop-mode .page-footer>p:first-child,html.workshop-mode .page-footer .credits a{display:none}
+  html.workshop-mode .page-footer .credits{margin:0;font-size:10px;line-height:1.5}
+  html.workshop-mode #workshop .workshop-heading{gap:2px 8px}
+  html.workshop-mode #workshop #back{min-height:32px;font-size:12px;padding:4px 0}
+  html.workshop-mode #workshop .top-actions .secondary,html.workshop-mode #workshop .top-actions .icon-button{min-height:34px;height:34px;padding:4px 8px}
+  html.workshop-mode #workshop .top-actions .icon-button{width:34px}
+  html.workshop-mode #workshop .workshop-title h1{font-size:17px}
+  html.workshop-mode #workshop .workshop-controls{padding:5px;gap:4px}
+  html.workshop-mode #workshop .tool-button,html.workshop-mode #workshop #return{min-height:36px;padding:4px;font-size:19px}
+  html.workshop-mode #workshop .tool-button span{font-size:11px!important}
+  html.workshop-mode #workshop #return{min-width:34px;width:34px}
+  html.workshop-mode #workshop .selection-controls .secondary{min-height:32px;padding:3px;font-size:0}
+  html.workshop-mode #workshop .selection-controls .secondary:after{font-size:11px;white-space:nowrap}
+  html.workshop-mode #workshop .tray-panel>.panel-heading{height:22px;padding-right:105px;display:block;margin:0}
+  html.workshop-mode #workshop .tray-panel .panel-heading h2{font-size:13px;white-space:nowrap}
+  html.workshop-mode #workshop #tray-count{display:none}
+  html.workshop-mode #workshop .tray-actions .text-button{font-size:11px;min-height:22px}
+  html.workshop-mode #workshop .tray{grid-template-rows:64px;grid-auto-columns:64px;max-height:88px;padding:5px 6px 9px}
+  html.workshop-mode #workshop .workbench .panel-heading{height:26px;min-height:26px;max-height:26px;margin-bottom:2px}
+  html.workshop-mode #workshop .board,html.workshop-mode #workshop .reference-art{width:min(100%,calc((100cqh - 46px) * var(--art-ratio)))}
+  html.workshop-mode #workshop .workshop-footer,html.workshop-mode #workshop .workshop-footer .text-button{font-size:10px;min-height:20px}
+}
+@media(max-height:720px) and (min-width:701px){
+  html.workshop-mode #workshop{grid-template-columns:minmax(0,1fr) 220px}
+  html.workshop-mode #workshop .workshop-controls{padding:6px;gap:6px}
+  html.workshop-mode #workshop .tool-button,html.workshop-mode #workshop #return{min-height:34px;padding:4px;font-size:18px}
+  html.workshop-mode #workshop .tool-button span{font-size:11px!important}
+  html.workshop-mode #workshop #return{font-size:11px}
+  html.workshop-mode #workshop .selection-controls .secondary{min-height:32px;font-size:11px;padding:4px}
+  html.workshop-mode #workshop .tray{grid-template-rows:60px;grid-auto-columns:60px;max-height:84px}
+}
+@media(max-height:720px) and (min-width:701px){.workshop-mode .page-header{padding:3px 0}.workshop-mode .page-footer>p:first-child{display:none}.workshop-mode .page-footer{padding:2px 0}.workshop-mode #workshop{grid-template-columns:minmax(0,1fr) 270px;grid-template-rows:auto auto minmax(0,1fr) auto auto;gap:6px}.workshop-mode #workshop>.workshop-heading{grid-column:1/-1;grid-row:1;grid-template-columns:auto minmax(0,1fr) auto}.workshop-mode #workshop .top-actions{grid-column:3;grid-row:1}.workshop-mode #workshop .workshop-title h1{font-size:20px}.workshop-mode #workshop>.workshop-controls{grid-column:2;grid-row:2/5;align-content:start;padding:8px;gap:10px}.workshop-mode #workshop .tools{display:block}.workshop-mode #workshop .preview{display:none}.workshop-mode #workshop .tool-buttons>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.workshop-mode #workshop .tool-button{padding:6px;font-size:21px}.workshop-mode #workshop .tool-button span{font-size:12px!important}.workshop-mode #workshop #return{grid-column:1/-1;min-height:40px;padding:6px;font-size:12px}.workshop-mode #workshop .selection-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.workshop-mode #workshop .selection-controls .secondary{padding:6px;font-size:12px}.workshop-mode #workshop #selection-clear{grid-column:1/-1}.workshop-mode #workshop #selection-hint{grid-column:1/-1}.workshop-mode #workshop>.tray-panel{grid-column:1;grid-row:2}.workshop-mode #workshop .tray{grid-template-rows:48px;grid-auto-columns:48px;max-height:70px}.workshop-mode #workshop>.workbench{grid-column:1;grid-row:3}.workshop-mode #workshop>.workshop-footer{grid-column:1;grid-row:4}.workshop-mode #workshop>.completion{grid-column:1/-1;grid-row:5}}
