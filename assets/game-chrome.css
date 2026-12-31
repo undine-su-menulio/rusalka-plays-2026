@@ -49,9 +49,11 @@ html body .page-footer .credits a:hover {text-decoration:underline;text-underlin
 }
 @media(max-width:640px) {
   html body .page-header {grid-template-columns:minmax(0,1fr);gap:8px;min-height:0;padding:12px 0}
-  html body .page-header .brand {grid-column:1;grid-row:1;font-size:12px}
+  html body .page-header .brand {grid-column:1;grid-row:1;font-size:12px;justify-content:center;text-align:center}
   html body .page-header .chapter {grid-column:1;grid-row:2;font-size:10px}
-  html body .page-header .game-header-tools {grid-column:1;grid-row:3;gap:8px}
+  html body .page-header .game-header-tools {grid-column:1;grid-row:3;flex-direction:column;flex-wrap:nowrap;justify-content:center;gap:8px}
+  html body .page-header .music-controls,
+  html body .page-header .languages {justify-content:center;max-width:100%}
   html body .page-footer {min-height:72px;padding-top:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom,0px))}
   html body .page-footer p,html body .page-footer .credits {font-size:10.5px;line-height:1.5}
 }

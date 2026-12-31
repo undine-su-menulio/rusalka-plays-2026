@@ -46,6 +46,10 @@
       if (engine.validRound(value.round, cases)) {
         round = value.round;
         engine.alignPortraits(round, cases);
+        // Legacy saves did not distinguish opened cases from reserved ones.
+        // Preserve their progress without counting a resumed case twice.
+        if (!Array.isArray(round.shown)) round.shown = round.ids.slice(0, Math.min(round.index + 1, round.ids.length));
+        round.shown = [...new Set(round.shown.filter(id => round.ids.includes(id)))];
       }
       if (Number.isInteger(value.best) && value.best >= 0 && value.best <= 10 && value.best % 2 === 0) best = value.best;
       if (Array.isArray(value.seen)) seen = [...new Set(value.seen.filter(id => byID.has(id)))];
@@ -183,9 +187,7 @@
     openPractice(id);
   }
   function begin() {
-    if (seen.length === cases.length) seen = [];
     round = engine.createRound(cases, seen);
-    seen = [...new Set([...seen, ...round.ids])];
     save();
     renderCase();
   }
@@ -220,6 +222,13 @@
     show('play');
     const index = round.index;
     const item = byID.get(round.ids[index]);
+    if (!practice) {
+      round.shown ||= [];
+      if (!round.shown.includes(item.id)) {
+        seen = engine.remember(cases, seen, item.id);
+        round.shown.push(item.id);
+      }
+    }
     const answered = round.answers.length > index;
     $('progress-label').textContent = practice ? 'Отдельное рассмотрение' : `Дело ${index + 1} из 5`;
     $('day-score').hidden = practice;

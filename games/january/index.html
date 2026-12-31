@@ -9,7 +9,8 @@
   <link rel="stylesheet" href="style.css?v=12">
   <link rel="stylesheet" href="typography.css?v=2">
   <script src="quotes-data.js?v=6" defer></script>
-  <script src="game.js?v=12" defer></script>
+  <script src="quote-deck.js?v=1" defer></script>
+  <script src="game.js?v=13" defer></script>
   <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
   <script src="../../assets/game-chrome.js?v=1" defer></script>
 </head>
@@ -50,6 +51,7 @@
           <div class="instructions"><p>Прочитай цитату и выбери<br><b>картинку нужной книги</b>.</p><p>Верно — едем дальше.<br>Ошибка — покажем ответ<br>и дадим новую цитату.</p></div>
           <button class="primary" id="start" disabled>Готовим дорогу…</button>
           <p class="details">10 остановок · любой верный ответ открывает путь<br>Без ограничения времени</p>
+          <p id="quote-notice" class="details" role="status" hidden></p>
           <p id="load-error" class="load-error" role="alert" hidden></p>
           <button class="secondary" id="retry" hidden>Повторить загрузку</button>
           <noscript><p>Для игры нужно включить JavaScript.</p></noscript>

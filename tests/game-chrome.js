@@ -26,6 +26,16 @@
             check(box.left>=-1&&box.right<=width+1&&box.top>=h.top-1&&box.bottom<=h.bottom+1,`${month}/${language}/${width}: header item fits: ${element.id||element.className}`);
           }
           const languages=header.querySelector('.languages'),music=header.querySelector('.music-controls,#sound');
+          if(width<=640) {
+            let previous=c;
+            for(const element of [music,languages].filter(Boolean)) {
+              const box=element.getBoundingClientRect();
+              check(Math.abs(box.left+box.width/2-h.left-h.width/2)<1,`${month}/${language}/${width}: ${element.className||element.id} centered`);
+              check(box.top>=previous.bottom-1,`${month}/${language}/${width}: separate rows: month, music, languages`);
+              previous=box;
+            }
+            check(doc.documentElement.scrollWidth<=width,`${month}/${language}/${width}: no horizontal overflow`);
+          }
           if(languages) {
             check(style(languages).borderTopWidth==='0px',`${month}: no language panel border`);
             if(music) {

@@ -9,7 +9,8 @@ async function testJanuary() {
     const frame = document.createElement('iframe');
     frame.style.cssText = `position:fixed;left:0;top:0;width:${width}px;height:${height}px;z-index:99999;border:0`;
     const js = source.replace('ready = true;', 'ready = true; window.dispatchEvent(new Event("game-ready"));')
-      .replace(/\}\)\(\);\s*$/, `window.test={start,answer,pause,resume,advance,nextQuote,paint,get:()=>({state,phase,phaseTime,passed,current,order,bags,pools,mistakes,signalX,background,panoramaProgress,panoramaAspect})};})();`);
+      .replace('window.JanuaryQuoteDeck.create(Object.values(allPools).flat())', 'window.JanuaryQuoteDeck.create(Object.values(allPools).flat(), {storage:null})')
+      .replace(/\}\)\(\);\s*$/, `window.test={start,answer,pause,resume,advance,nextQuote,paint,get:()=>({state,phase,phaseTime,passed,current,order,pools,mistakes,signalX,background,panoramaProgress,panoramaAspect})};})();`);
     const preload = `window.requestAnimationFrame=()=>0;window.JANUARY_QUOTES=${JSON.stringify(data)};window.__ready=new Promise(r=>window.addEventListener('game-ready',r,{once:true}));`;
     frame.srcdoc = html.replace('<head>', `<head><base href="${location.href}"><script>${preload}<\/script>`)
       .replace(/<script src="quotes-data[^>]*><\/script>/, '')
@@ -58,8 +59,7 @@ async function testJanuary() {
         assert(t.get().current.workId!==old.workId,'different book after error');
         const now=t.get().current;
         seen[now.workId] ||= new Set();
-        if(seen[now.workId].size===t.get().pools[now.workId].length) seen[now.workId].clear();
-        assert(!seen[now.workId].has(now.id), 'no repeats before bag exhausted');
+        assert(!seen[now.workId].has(now.id), 'no repeats anywhere in this trip');
         seen[now.workId].add(now.id);
         assert(t.get().passed===0,'errors do not advance the route');
       }

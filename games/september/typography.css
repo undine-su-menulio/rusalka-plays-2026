@@ -1,6 +1,7 @@
 /* Local copy of the shared October/November/December overlay type scale. */
 :root{--type-title:44px;--type-heading:34px;--type-body:15px;--type-instruction:14px;--type-lead:15px;--type-detail:13px;--type-label:12px;--type-button:14px;--type-footer:12px;--type-brand:14px;--type-chapter:11px;--type-score:64px}
-#start-screen{max-height:100%;overflow-y:auto;overscroll-behavior:contain}
+/* The intro grows with the page: do not trap swipes in a nested scroller. */
+#start-screen{max-height:none;overflow:visible;overscroll-behavior:auto}
 #start-screen h1{font-size:var(--type-title)}
 #pause-screen h2,#end-screen h2{font-size:var(--type-heading)}
 #start-screen .hero-lead,#start-screen .hero-description,#pause-screen>.intro,#end-screen>.intro{font-size:var(--type-body);line-height:1.6;font-weight:600}

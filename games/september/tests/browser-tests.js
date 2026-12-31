@@ -201,6 +201,8 @@
       check(card.getBoundingClientRect().right <= win.innerWidth + 1, 'Whole start card stays inside viewport');
       check(doc.documentElement.scrollWidth <= win.innerWidth + 1, `No menu horizontal overflow ${width}`);
       check(card.clientHeight > 250, 'Start card has usable height');
+      check(win.getComputedStyle(card).overflowY === 'visible', `Intro uses page scroll, not a nested scroller ${width}`);
+      check(win.getComputedStyle(card).overscrollBehaviorY === 'auto', `Intro does not trap vertical swipes ${width}`);
       const startBox = doc.getElementById('start').getBoundingClientRect();
       const startText = doc.getElementById('start').firstChild;
       const arrowRange = doc.createRange();

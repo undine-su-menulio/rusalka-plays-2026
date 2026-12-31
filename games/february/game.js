@@ -65,7 +65,7 @@
   }
 
   function remember(card) {
-    seen = [...new Set([...seen.filter(id => id !== card.id), card.id])].slice(-100);
+    seen = engine.remember(data.cards, seen, card.id);
     storage.set('seen', seen);
   }
 
@@ -174,6 +174,9 @@
   function renderCard() {
     state = 'question';
     document.body.classList.remove('showing-results');
+    // Select only when the story is actually opened. Unread stories are not
+    // consumed, and skipping cannot invalidate a preselected future story.
+    if (!round[index]) round[index] = engine.nextCard(data.cards, seen, [...round, ...skipped.map(id => data.cards.find(card => card.id === id))]);
     const card = round[index];
     const playerRole = card.player_role || card.audience;
     remember(card);
@@ -214,7 +217,7 @@
 
   function start() {
     if ($('start').disabled || paused) return;
-    round = engine.chooseRound(data.cards, seen);
+    round = [];
     index = 0;
     answers = [];
     interior = window.FEBRUARY_INTERIORS[Math.floor(Math.random() * window.FEBRUARY_INTERIORS.length)];

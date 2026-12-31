@@ -17,7 +17,7 @@
   let order = [];
   let pools = {};
   let allPools = {};
-  let bags = {};
+  let quoteDeck = null;
   let current = null;
   let ready = false;
   let lastFrame = null;
@@ -128,7 +128,6 @@
     pools = Object.fromEntries(Object.entries(allPools).map(([work, quotes]) => {
       const fitting = quotes.filter(quote => measured[quote.id] <= available);
       const pool = fitting.length >= 2 ? fitting : [...quotes].sort((a, b) => measured[a.id] - measured[b.id]).slice(0, 2);
-      if (bags[work]) bags[work] = bags[work].filter(quote => pool.some(item => item.id === quote.id));
       return [work, pool];
     }));
   }
@@ -142,20 +141,30 @@
     });
   }
 
-  function nextQuote() {
+  function nextQuote(avoidWork) {
     delete $('book-deck').dataset.result;
-    const work = order[passed];
-    if (!bags[work]?.length) {
-      bags[work] = shuffle(pools[work]);
-      if (bags[work].at(-1)?.id === current?.id) bags[work].unshift(bags[work].pop());
+    current = quoteDeck.next({
+      preferredWork: order[passed],
+      preferredIds: Object.values(pools).flat().map(quote => quote.id),
+      avoidWork
+    });
+    if (!current) {
+      state = 'start';
+      setBooksEnabled(false);
+      $('quote-notice').textContent = 'Все доступные для этой поездки цитаты уже показаны. Начни новую поездку, чтобы продолжить без повторов внутри игры.';
+      $('quote-notice').hidden = false;
+      showScreen('start-screen');
+      say($('quote-notice').textContent);
+      return;
     }
-    current = bags[work].pop();
+    const work = current.workId;
     $('quote-hint').textContent = 'Выбери произведение внизу';
     $('quote-hint').classList.remove('answer-reveal');
     $('feedback').textContent = 'Красный свет. Из какой книги эта цитата?';
     $('quote-text').textContent = displayQuote(current);
     $('quotation').classList.toggle('verse', work === 'onegin');
     $('quotation').hidden = false;
+    $('quotation').scrollTop = 0;
     $('travel-caption').hidden = true;
     phase = 'question';
     phaseTime = 0;
@@ -173,7 +182,8 @@
     state = 'playing';
     passed = 0;
     mistakes = 0;
-    bags = {};
+    quoteDeck.startRound();
+    $('quote-notice').hidden = true;
     current = null;
     // Each stop is independent: no minimum or maximum count per book.
     order = Array.from({ length: TOTAL_STOPS }, () => shuffle(Object.keys(pools))[0]);
@@ -305,7 +315,7 @@
     } else if (phase === 'wrong' && phaseTime >= ANSWER_SECONDS) {
       buttons.forEach(button => button.classList.remove('wrong', 'revealed'));
       changeWorkAfterError();
-      nextQuote();
+      nextQuote(current.workId);
     } else if (phase === 'green' && phaseTime >= 1.1) {
       buttons.forEach(button => button.classList.remove('correct'));
       if (passed === TOTAL_STOPS) {
@@ -375,6 +385,7 @@
       if (!data?.quotes?.length || data.works?.length !== 5) throw new Error('Не найдена подборка цитат. Проверь файл quotes-data.js рядом с игрой.');
       allPools = Object.fromEntries(data.works.map(work => [work.id, data.quotes.filter(q => q.workId === work.id && q.pool === 'short' && q.readingSeconds <= 10 && q.text.length <= 190 && q.text.split('\n').length <= 4)]));
       if (Object.values(allPools).some(pool => pool.length < 2)) throw new Error('Недостаточно коротких цитат для игры.');
+      if (!quoteDeck) quoteDeck = window.JanuaryQuoteDeck.create(Object.values(allPools).flat());
       layoutScene();
       document.fonts.ready.then(layoutScene);
       const [panorama] = await Promise.all(['assets/moscow-panorama.webp', 'assets/car.png', 'assets/signal-red.png', 'assets/signal-green.png', ...buttons.map(button => button.querySelector('img').getAttribute('src'))].map(loadImage));

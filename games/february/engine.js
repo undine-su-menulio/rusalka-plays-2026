@@ -17,26 +17,52 @@
     return result;
   }
 
+  function history(cards, seenIds) {
+    const valid = new Set(cards.map(card => card.id));
+    return new Set(seenIds.filter(id => valid.has(id)));
+  }
+
+  function remember(cards, seenIds, id) {
+    const seen = history(cards, seenIds);
+    if (seen.size === cards.length) seen.clear();
+    if (cards.some(card => card.id === id)) seen.add(id);
+    return [...seen];
+  }
+
+  function nextCard(cards, seenIds = [], previous = [], random = Math.random) {
+    const seen = history(cards, seenIds);
+    if (seen.size === cards.length) seen.clear();
+    const excluded = new Set(previous.map(card => card.id));
+    const themes = new Set(previous.map(card => card.theme));
+    const people = new Set(previous.map(card => card.character_id));
+    let pool = cards.filter(card => !seen.has(card.id) && !excluded.has(card.id));
+    // Variety never takes priority over the global no-repeat cycle.
+    const newThemes = pool.filter(card => !themes.has(card.theme));
+    if (newThemes.length) pool = newThemes;
+    const newPeople = pool.filter(card => !people.has(card.character_id));
+    if (newPeople.length) pool = newPeople;
+    return shuffle(pool, random)[0] || null;
+  }
+
   function chooseRound(cards, seenIds = [], random = Math.random) {
-    const seen = new Set(seenIds);
-    const themes = shuffle([...new Set(cards.map(card => card.theme))], random).slice(0, TOTAL);
-    const people = new Set();
-    return themes.map(theme => {
-      const group = cards.filter(card => card.theme === theme);
-      const unseen = group.filter(card => !seen.has(card.id));
-      const pool = shuffle(unseen.length ? unseen : group, random);
-      const chosen = pool.find(card => !people.has(card.character_id)) || pool[0];
-      people.add(chosen.character_id);
-      return chosen;
-    });
+    const round = [];
+    let seen = seenIds;
+    while (round.length < TOTAL) {
+      const card = nextCard(cards, seen, round, random);
+      if (!card) break;
+      round.push(card);
+      seen = remember(cards, seen, card.id);
+    }
+    return round;
   }
 
   function replacement(cards, current, reservedIds, seenIds = [], random = Math.random) {
     const reserved = new Set(reservedIds);
-    const seen = new Set(seenIds);
+    const seen = history(cards, seenIds);
+    if (seen.size === cards.length) seen.clear();
     const pool = cards.filter(card => card.theme === current.theme && !reserved.has(card.id));
     const fresh = pool.filter(card => !seen.has(card.id));
-    return shuffle(fresh.length ? fresh : pool, random)[0] || null;
+    return shuffle(fresh, random)[0] || null;
   }
 
   function scoreAnswers(kinds) {
@@ -61,5 +87,5 @@
     return { title: 'Вы согрелись', text: 'Тёплый свет окружил вас. Пусть немного этого тепла останется и за пределами игры.' };
   }
 
-  return Object.freeze({ TOTAL, VALUES, shuffle, chooseRound, replacement, scoreAnswers, atmosphere, outcome });
+  return Object.freeze({ TOTAL, VALUES, shuffle, remember, nextCard, chooseRound, replacement, scoreAnswers, atmosphere, outcome });
 });

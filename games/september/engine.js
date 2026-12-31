@@ -72,9 +72,17 @@
       portraits: Array(ROUND_SIZE).fill(null),
       answers: [],
       index: 0,
+      shown: [],
     };
     alignPortraits(round, cases, random);
     return round;
+  }
+  function remember(cases, seenIds, id) {
+    const valid = new Set(cases.map(item => item.id));
+    const seen = new Set(seenIds.filter(value => valid.has(value)));
+    if (seen.size === valid.size) seen.clear();
+    if (valid.has(id)) seen.add(id);
+    return [...seen];
   }
   function validRound(value, cases) {
     if (!value || value.version !== VERSION || !Array.isArray(value.ids) || value.ids.length !== ROUND_SIZE) return false;
@@ -108,7 +116,7 @@
   function score(round, cases) {
     return results(round, cases).reduce((total, entry) => Math.max(0, total + entry.choice.delta), 0);
   }
-  const api = {VERSION, ROUND_SIZE, DATA_REVISION, migrateSave, shuffle, createRound, validRound, choose, next, results, score, portraitMatches, portraitSource, alignPortraits};
+  const api = {VERSION, ROUND_SIZE, DATA_REVISION, migrateSave, shuffle, createRound, remember, validRound, choose, next, results, score, portraitMatches, portraitSource, alignPortraits};
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.SeptemberEngine = api;
 })(globalThis);
