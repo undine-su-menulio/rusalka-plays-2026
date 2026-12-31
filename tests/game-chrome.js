@@ -1,8 +1,8 @@
 (async () => {
   const frame=document.getElementById('game'),log=document.getElementById('log');
   const months=['january','february','march','april','may','june','july','august','september','october','november','december'];
-  // August and September have not yet completed localization.
-  const translated=['january','february','march','april','may','june','july','october','november','december'];
+  // September has not yet completed localization.
+  const translated=['january','february','march','april','may','june','july','august','october','november','december'];
   let checks=0;
   const check=(value,message)=>{checks++;if(!value)throw new Error(message);};
   try {

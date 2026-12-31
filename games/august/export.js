@@ -2,8 +2,10 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
+  const ui = window.AugustI18n;
+  const text = (id, source, vars) => ui.text(id, source, vars);
   const pending = new Map();
-  let fontReady, current = null, generation = 0, downloading = false;
+  let fontReady, cjkReady, current = null, generation = 0, downloading = false;
 
   function asset(id) {
     if (pending.has(id)) return pending.get(id).promise;
@@ -30,6 +32,24 @@
       document.fonts.add(face);
     }).catch(error => { fontReady = null; throw error; });
     return fontReady;
+  }
+  function cjkFont() {
+    if (!cjkReady) cjkReady = new Promise((resolve,reject) => {
+      const script = document.createElement('script');
+      // Reuse the site's existing, licensed unmodified font data; works on file:.
+      script.src = '../february/export-cjk-font.js?v=1';
+      script.onload = () => { script.remove(); resolve(window.FEBRUARY_EXPORT_CJK?.font); };
+      script.onerror = () => { script.remove(); reject(new Error('CJK font')); };
+      document.head.append(script);
+    }).then(async data => {
+      if (!data) throw new Error('CJK font missing');
+      const face = await new FontFace('AugustSignatureCJK', `url(${data})`).load();
+      document.fonts.add(face);
+    }).catch(error => { cjkReady = null; throw error; });
+    return cjkReady;
+  }
+  function dateLabel() {
+    text('export-date', 'Дата подписи: {date} · Шрифт {font}', {date:localDate(),font:'Comfortaa + Unifont'});
   }
   function localDate(now = new Date()) {
     return [now.getDate(), now.getMonth() + 1, now.getFullYear()].map((n, i) => i < 2 ? String(n).padStart(2, '0') : n).join('.');
@@ -102,56 +122,59 @@
     const name = $('export-name').value.replace(/\s+/g, ' ').trim();
     function line(text, y, initial) {
       let fontSize = initial;
-      ctx.font = `${fontSize}px AugustSignature`;
-      while (fontSize > 12 && ctx.measureText(text).width > available) ctx.font = `${--fontSize}px AugustSignature`;
+      ctx.font = `${fontSize}px AugustSignature, AugustSignatureCJK`;
+      while (fontSize > 12 && ctx.measureText(text).width > available) ctx.font = `${--fontSize}px AugustSignature, AugustSignatureCJK`;
       ctx.fillText(text, pad, y, available);
     }
     line(current.title, height + 50, 32);
     ctx.fillStyle = '#626c63';
     line(name ? `${name.replace(/[.\s]+$/, '')}. ${localDate()}` : localDate(), height + 108, 25);
-    $('export-date').textContent = `Дата подписи: ${localDate()} · Шрифт Comfortaa`;
+    dateLabel();
     canvas.hidden = false;
   }
   async function open(art, boardState) {
     const token = ++generation;
+    // Freeze caption language/title before any asynchronous asset or font load.
+    const language = ui.lang, title = ui.title(art, language), translate = ui.translator(language);
     $('export-tiled').checked = true;
     $('export-options').disabled = true;
-    $('export-description').textContent = 'Текущее расположение плиток со швами и глазурью, включая незаполненные клетки.';
+    text('export-description', 'Текущее расположение плиток со швами и глазурью, включая незаполненные клетки.');
     $('export-download').disabled = true; $('export-canvas').hidden = true;
-    $('export-status').textContent = 'Готовим плиточное панно…';
-    $('export-date').textContent = `Дата подписи: ${localDate()} · Шрифт Comfortaa`;
+    text('export-status', 'Готовим плиточное панно…');
+    dateLabel();
     try {
       // Snapshot before awaiting assets: later gameplay must not alter the exported board.
       const state = JSON.parse(JSON.stringify(boardState));
       if (!window.AugustEngine.valid(state, art.id, state.mode, art.portrait)) throw new Error('state');
-      const [data] = await Promise.all([current?.id === art.id ? current.data : asset(art.id), font()]);
+      const [data] = await Promise.all([current?.id === art.id ? current.data : asset(art.id), font(), cjkFont()]);
       const grid = data[`${state.cols}x${state.rows}`];
       const images = new Map(await Promise.all(state.board.filter(id => id !== null).map(async id => [id, await image(grid[id])])));
       if (token !== generation) return;
-      current = {id: art.id, title: art.title, state, data, images, whole: current?.id === art.id ? current.whole : null};
+      current = {id: art.id, title, language, translate, state, data, images, whole: current?.id === art.id ? current.whole : null};
+      $('export-canvas').lang = language;
       draw(); $('export-download').disabled = false;
       $('export-options').disabled = false;
-      $('export-status').textContent = 'Имя можно оставить пустым — дата сохранится автоматически.';
+      text('export-status', 'Имя можно оставить пустым — дата сохранится автоматически.');
     } catch {
       if (token !== generation) return;
       current = null;
-      $('export-status').textContent = 'Не удалось подготовить PNG. Проверь папку assets/export и открой это окно снова.';
+      text('export-status', 'Не удалось подготовить PNG. Проверь папку assets/export и открой это окно снова.');
     }
   }
   async function changeVersion() {
     if (!current) return;
     const token = ++generation, chosen = current;
     $('export-download').disabled = true; $('export-canvas').hidden = true;
-    $('export-status').textContent = 'Готовим выбранную версию…';
+    text('export-status', 'Готовим выбранную версию…');
     try {
       if ($('export-whole').checked && !chosen.whole) chosen.whole = await asset(`full-${chosen.id}`).then(image);
       if (token !== generation || chosen !== current) return;
       draw(); $('export-download').disabled = false;
-      $('export-description').textContent = $('export-whole').checked ? 'Цельная исходная картинка без швов и глазури, независимо от хода сборки.' : 'Текущее расположение плиток со швами и глазурью, включая незаполненные клетки.';
-      $('export-status').textContent = 'Имя можно оставить пустым — дата сохранится автоматически.';
+      text('export-description', $('export-whole').checked ? 'Цельная исходная картинка без швов и глазури, независимо от хода сборки.' : 'Текущее расположение плиток со швами и глазурью, включая незаполненные клетки.');
+      text('export-status', 'Имя можно оставить пустым — дата сохранится автоматически.');
     } catch {
       if (token !== generation) return;
-      $('export-status').textContent = 'Не удалось загрузить выбранную версию. Выбери другую или попробуй снова.';
+      text('export-status', 'Не удалось загрузить выбранную версию. Выбери другую или попробуй снова.');
     }
   }
   for (const id of ['export-tiled', 'export-whole']) $(id).addEventListener('change', changeVersion);
@@ -165,12 +188,12 @@
       const blob = await new Promise(resolve => $('export-canvas').toBlob(resolve, 'image/png'));
       if (!blob) throw new Error('PNG');
       const url = URL.createObjectURL(blob), link = document.createElement('a');
-      link.href = url; link.download = `Расписной август — панно ${current.id} — ${$('export-whole').checked ? 'цельное' : 'плиточное'} — ${localDate()}.png`;
+      link.href = url; link.download = current.translate('Расписной август — панно {id} — {version} — {date}.png', {id:current.id,version:current.translate($('export-whole').checked ? 'цельное' : 'плиточное'),date:localDate()});
       document.body.append(link); link.click(); link.remove();
       setTimeout(() => URL.revokeObjectURL(url), 60000);
-      $('export-status').textContent = 'PNG готов. Если браузер спросит, разреши сохранение файла.';
+      text('export-status', 'PNG готов. Если браузер спросит, разреши сохранение файла.');
     } catch {
-      $('export-status').textContent = 'Не удалось сохранить PNG. Попробуй скачать ещё раз.';
+      text('export-status', 'Не удалось сохранить PNG. Попробуй скачать ещё раз.');
     } finally { downloading = false; $('export-download').disabled = false; $('export-options').disabled = false; }
   });
   window.AugustExport = {open, receive};

@@ -2,6 +2,8 @@
   'use strict';
   const E = window.AugustEngine, artworks = window.AugustArt;
   const $ = id => document.getElementById(id);
+  const ui = window.AugustI18n, t = ui.t;
+  const text = (id, source, vars) => ui.text(id, source, vars);
   const KEY = 'august-maiolica-v1';
   let saves = {}, state = null, art = null, selected = null, drag = null, suppressClick = false;
   const selection = new Set();
@@ -16,11 +18,11 @@
   }
   const sessionKey = (id, mode) => `${id}:${mode}`;
 
-  function announce(text) { $('live').textContent = text; }
+  function announce(source, vars) { text('live', source, vars); }
   function storageWarning() {
     storageOK = false;
-    $('save-status').textContent = 'Сохранение недоступно — не закрывай эту вкладку';
-    $('notice').textContent = 'Браузер не разрешает сохранять прогресс. Можно играть в этой вкладке; после её закрытия новые изменения могут потеряться.';
+    text('save-status', 'Сохранение недоступно — не закрывай эту вкладку');
+    text('notice', 'Браузер не разрешает сохранять прогресс. Можно играть в этой вкладке; после её закрытия новые изменения могут потеряться.');
     $('notice').hidden = false;
   }
   try {
@@ -33,7 +35,7 @@
     try {
       localStorage.setItem(KEY, JSON.stringify(saves));
       storageOK = true;
-      $('save-status').textContent = 'Прогресс сохраняется на этом устройстве';
+      text('save-status', 'Прогресс сохраняется на этом устройстве');
       $('notice').hidden = true;
     } catch { storageWarning(); }
   }
@@ -56,7 +58,7 @@
       cover.className = 'cover';
       const img = document.createElement('img');
       img.src = item.base + '/cover.webp';
-      img.alt = item.title;
+      ui.attr(img, 'alt', '{title}', () => ({title:ui.title(item)}));
       img.width = item.portrait ? 450 : 600; img.height = item.portrait ? 600 : 450;
       if (item.portrait) img.style.objectFit = 'contain';
       if (index > 1) img.loading = 'lazy';
@@ -65,7 +67,7 @@
       meta.className = 'art-meta';
       const number = document.createElement('span');
       number.className = 'art-number'; number.textContent = String(item.id).padStart(2, '0') + ' /';
-      const title = document.createElement('h3'); title.textContent = item.title;
+      const title = document.createElement('h3'); ui.bind(title, () => ui.title(item));
       meta.append(number, title);
       const actions = document.createElement('div'); actions.className = 'mode-actions';
       for (const mode of Object.keys(E.MODES)) {
@@ -75,11 +77,11 @@
         button.className = 'mode-button' + (count === total ? ' completed' : '');
         button.dataset.art = item.id; button.dataset.mode = mode;
         const heading = document.createElement('strong');
-        heading.textContent = `${cols} × ${rows} · ${total} плиток`;
+        text(heading, '{cols} × {rows} · {total} плиток', {cols,rows,total});
         const status = document.createElement('span');
-        status.textContent = count === total ? '✓ Панно собрано' : prior ? `Продолжить · ${count} из ${total}` : {simple: 'Крупные плитки →', easy: 'Начать сборку →', detailed: 'Для любителей деталей →'}[mode];
+        text(status, count === total ? '✓ Панно собрано' : prior ? 'Продолжить · {count} из {total}' : {simple: 'Крупные плитки →', easy: 'Начать сборку →', detailed: 'Для любителей деталей →'}[mode], {count,total});
         button.append(heading, status);
-        button.setAttribute('aria-label', `${item.title}, ${heading.textContent}, ${status.textContent}`);
+        ui.attr(button, 'aria-label', '{title}, {heading}, {status}', () => ({title:ui.title(item),heading:heading.textContent,status:status.textContent}));
         button.addEventListener('click', () => open(item, mode));
         actions.append(button);
       }
@@ -102,14 +104,14 @@
     $('welcome-screen').hidden = true;
     $('gallery').hidden = true;
     $('workshop').hidden = false;
-    $('art-title').textContent = item.title;
-    $('art-title').title = item.title;
+    ui.bind($('art-title'), () => ui.title(item));
+    ui.attr('art-title', 'title', '{title}', () => ({title:ui.title(item)}));
     $('workshop').style.setProperty('--art-ratio', state.cols / state.rows);
     $('reference-peek').hidden = false;
-    $('reference-open').textContent = 'Скрыть картинку';
+    text('reference-open', 'Скрыть картинку');
     $('reference-open').setAttribute('aria-expanded', 'true');
     $('peek-image').src = item.base + '/full.webp';
-    $('grid-label').textContent = `${state.cols} × ${state.rows} · КЕРАМИЧЕСКОЕ ПАННО`;
+    text('grid-label', '{cols} × {rows} · КЕРАМИЧЕСКОЕ ПАННО', {cols:state.cols,rows:state.rows});
     $('board').style.setProperty('--cols', state.cols);
     $('board').style.setProperty('--rows', state.rows);
     $('board').classList.toggle('detailed', mode === 'detailed');
@@ -134,7 +136,7 @@
     button.dataset.tile = id;
     button.style.setProperty('--tilt', `${((id * 7) % 9) - 4}deg`);
     const position = state.tray.indexOf(id) + 1;
-    button.setAttribute('aria-label', `Плитка в россыпи ${position}`);
+    ui.attr(button, 'aria-label', 'Плитка в россыпи {position}', {position});
     button.setAttribute('aria-pressed', String(selection.has(id)));
     button.append(face(id));
     return button;
@@ -146,7 +148,7 @@
       const button = document.createElement('button');
       button.className = 'cell'; button.dataset.cell = index;
       const row = Math.floor(index / state.cols) + 1, col = index % state.cols + 1;
-      let label = `Ряд ${row}, столбец ${col}`;
+      let suffix;
       if (id !== null) {
         button.dataset.tile = id;
         const locked = state.tiles[id].locked;
@@ -155,25 +157,29 @@
         button.classList.toggle('selected', selection.has(id));
         button.setAttribute('aria-disabled', String(locked));
         button.setAttribute('aria-pressed', String(selection.has(id)));
-        label += locked ? ', плитка закреплена' : ', плитка не закреплена';
+        suffix = locked ? ', плитка закреплена' : ', плитка не закреплена';
         button.append(face(id));
-      } else label += ', пусто';
-      button.setAttribute('aria-label', label);
+      } else suffix = ', пусто';
+      ui.attr(button, 'aria-label', '{location}{suffix}', () => ({location:t('Ряд {row}, столбец {col}',{row,col}),suffix:t(suffix)}));
       return button;
     });
     $('board').replaceChildren(...cells);
     $('tray').replaceChildren(...state.tray.map(tileButton));
     $('tray').classList.toggle('empty', !state.tray.length);
-    if (!state.tray.length) $('tray').textContent = E.count(state) === state.tiles.length ? 'Все плитки нашли своё место ✧' : 'Все плитки на холсте. Можно менять их местами.';
+    if (!state.tray.length) {
+      const message = document.createElement('span');
+      text(message, E.count(state) === state.tiles.length ? 'Все плитки нашли своё место ✧' : 'Все плитки на холсте. Можно менять их местами.');
+      $('tray').append(message);
+    }
     const count = E.count(state), total = state.tiles.length, complete = count === total;
     $('export-open').hidden = !complete; $('export-open').disabled = !complete;
     $('result-actions').hidden = !complete;
     $('admire-next').hidden = !complete || artworks.length < 2;
     $('finish-download').disabled = !complete;
-    $('progress-label').textContent = `${count} из ${total} на месте`;
-    $('tray-count').textContent = `${state.tray.length} шт.`;
+    text('progress-label', '{count} из {total} на месте', {count,total});
+    text('tray-count', '{count} шт.', {count:state.tray.length});
     $('progress-fill').style.width = `${count / total * 100}%`;
-    $('board-caption').textContent = complete ? 'Панно собрано. Можно просто полюбоваться.' : 'Верная плитка засветится зелёным и останется на месте.';
+    text('board-caption', complete ? 'Панно собрано. Можно просто полюбоваться.' : 'Верная плитка засветится зелёным и останется на месте.');
     $('completion').hidden = !complete;
     $('next-art').hidden = artworks.length < 2;
     $('pause').disabled = complete;
@@ -192,20 +198,21 @@
       for (const id of Array.from(selection).slice(0, 4)) $('preview').append(face(id));
     }
     else { const mark = document.createElement('span'); mark.textContent = '✧'; $('preview').append(mark); }
-    $('selection-label').textContent = !active ? 'Выбери плитку' : single ? 'ВЫБРАННАЯ ПЛИТКА' : `ВЫБРАНО ПЛИТОК: ${selection.size}`;
+    text('selection-label', !active ? 'Выбери плитку' : single ? 'ВЫБРАННАЯ ПЛИТКА' : 'ВЫБРАНО ПЛИТОК: {count}', {count:selection.size});
     $('rotate').disabled = !single || !movable; $('flip').disabled = !single || !movable;
     $('return').disabled = !movable || !Array.from(selection).every(id => state.board.includes(id));
-    $('return').textContent = single ? 'Вернуть в россыпь ↓' : 'Вернуть группу в россыпь ↓';
-    $('return').setAttribute('aria-label', $('return').textContent);
-    $('return').title = $('return').textContent;
+    const returnLabel = single ? 'Вернуть в россыпь ↓' : 'Вернуть группу в россыпь ↓';
+    text('return', returnLabel);
+    ui.attr('return', 'aria-label', returnLabel);
+    ui.attr('return', 'title', returnLabel);
     $('multi-select').setAttribute('aria-pressed', String(multiSelect));
-    $('multi-select').textContent = multiSelect ? '✓ Выбор нескольких' : 'Выбрать несколько';
+    text('multi-select', multiSelect ? '✓ Выбор нескольких' : 'Выбрать несколько');
     $('selection-move').disabled = !movable;
     $('selection-move').setAttribute('aria-pressed', String(placingSelection));
-    $('selection-move').textContent = placingSelection ? 'Отменить перенос' : 'Перенести выбранное';
+    text('selection-move', placingSelection ? 'Отменить перенос' : 'Перенести выбранное');
     $('selection-clear').disabled = !active;
     $('board').classList.toggle('placing-selection', placingSelection);
-    $('selection-hint').textContent = placingSelection ? 'Нажми на клетку для первой выбранной плитки. Для группы с поля расположение сохранится.' : selection.size > 1 ? 'Перетащи группу или нажми «Перенести выбранное». Повернуть и отзеркалить можно по одной плитке.' : multiSelect ? 'Нажимай на плитки, чтобы добавить или убрать их из группы. Плитки с поля и из россыпи выбираются отдельно.' : 'Для группы: Shift/Ctrl + клик или «Выбрать несколько».';
+    text('selection-hint', placingSelection ? 'Нажми на клетку для первой выбранной плитки. Для группы с поля расположение сохранится.' : selection.size > 1 ? 'Перетащи группу или нажми «Перенести выбранное». Повернуть и отзеркалить можно по одной плитке.' : multiSelect ? 'Нажимай на плитки, чтобы добавить или убрать их из группы. Плитки с поля и из россыпи выбираются отдельно.' : 'Для группы: Shift/Ctrl + клик или «Выбрать несколько».');
   }
   function paintSelection() {
     document.querySelectorAll('#board [data-tile],#tray [data-tile]').forEach(node => {
@@ -234,7 +241,7 @@
     selected = selection.values().next().value ?? null;
     placingSelection = false;
     paintSelection();
-    announce(!selection.size ? 'Выбор снят.' : selection.size > 1 ? `Выбрано плиток: ${selection.size}. Перетащи группу или нажми «Перенести выбранное».` : 'Плитка выбрана. Поверни, отзеркаль или перетащи её.');
+    announce(!selection.size ? 'Выбор снят.' : selection.size > 1 ? 'Выбрано плиток: {count}. Перетащи группу или нажми «Перенести выбранное».' : 'Плитка выбрана. Поверни, отзеркаль или перетащи её.', {count:selection.size});
   }
   function apply(result) {
     if (!result.changed) {
@@ -296,11 +303,11 @@
   $('return').addEventListener('click', returnSelection);
   $('multi-select').addEventListener('click', () => { multiSelect = !multiSelect; renderTools(); });
   $('selection-clear').addEventListener('click', () => clearSelection(true));
-  $('selection-move').addEventListener('click', () => { placingSelection = !placingSelection; renderTools(); announce($('selection-hint').textContent); });
+  $('selection-move').addEventListener('click', () => { placingSelection = !placingSelection; renderTools(); ui.bind($('live'), () => $('selection-hint').textContent); });
   document.addEventListener('click', event => {
     // Rendering replaces cell nodes during the click. Its original event path still
     // contains the board, so an internal click must not be mistaken for an outside one.
-    if ($('workshop').hidden || suppressClick || event.composedPath().some(node => node.matches?.('#board,#tray,#workshop-controls,dialog'))) return;
+    if ($('workshop').hidden || suppressClick || event.composedPath().some(node => node.matches?.('#board,#tray,#workshop-controls,dialog,.languages'))) return;
     if (selection.size) clearSelection(true);
   });
   $('shuffle').addEventListener('click', () => { state.tray = E.shuffle(state.tray); persist(); render(); announce('Плитки в россыпи перемешаны.'); });
@@ -413,11 +420,11 @@
   function showFinish() {
     if (!finishPending || $('workshop').hidden || E.count(state) !== state.tiles.length || document.querySelector('dialog[open]')) return;
     finishPending = false;
-    $('finish-art').textContent = '«' + art.title + '»';
+    ui.bind($('finish-art'), () => '«' + ui.title(art) + '»');
     const preview = $('finish-preview');
     preview.style.setProperty('--art-ratio', state.cols / state.rows);
     preview.src = art.base + '/full.webp';
-    preview.alt = `Готовое панно «${art.title}» целиком`;
+    ui.attr(preview, 'alt', 'Готовое панно «{title}» целиком', () => ({title:ui.title(art)}));
     $('finish-tiles').textContent = state.tiles.length;
     $('finish-next').hidden = artworks.length < 2;
     $('workshop').classList.add('is-finishing'); $('workshop').inert = true;
@@ -442,12 +449,12 @@
   $('reference-open').addEventListener('click', () => {
     const show = $('reference-peek').hidden;
     $('reference-peek').hidden = !show;
-    $('reference-open').textContent = show ? 'Скрыть картинку' : 'Подсмотреть картинку';
+    text('reference-open', show ? 'Скрыть картинку' : 'Подсмотреть картинку');
     $('reference-open').setAttribute('aria-expanded', String(show));
     if (show) $('peek-image').src = art.base + '/full.webp';
   });
   $('reference-large').addEventListener('click', () => {
-    $('reference-title').textContent = art.title;
+    ui.bind($('reference-title'), () => ui.title(art));
     $('reference-image').src = art.base + '/full.webp';
     dialog('reference-dialog');
   });
@@ -491,10 +498,10 @@
   document.addEventListener('error', event => {
     if (event.target.tagName !== 'IMG') return;
     $('notice').hidden = false;
-    $('notice').textContent = 'Не удалось загрузить изображение. Проверь, что папка assets находится рядом с index.html и все подготовленные плитки на месте.';
+    text('notice', 'Не удалось загрузить изображение. Проверь, что папка assets находится рядом с index.html и все подготовленные плитки на месте.');
   }, true);
   if (!artworks?.length) {
-    $('notice').hidden = false; $('notice').textContent = 'Пока нет подготовленных панно. Запусти prepare_assets.py после добавления изображений.';
+    $('notice').hidden = false; text('notice', 'Пока нет подготовленных панно. Запусти prepare_assets.py после добавления изображений.');
     return;
   }
   gallery();

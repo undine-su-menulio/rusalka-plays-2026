@@ -14,4 +14,24 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!wrapper.children.length) wrapper.remove();
   }
   header.append(tools);
+  // Header typography only. Keep the existing text nodes so each month's
+  // translation bindings still own them; do not touch game text or listeners.
+  const brand = header.querySelector('.brand');
+  if (brand) {
+    const keepMoonTogether = () => {
+      const walker = document.createTreeWalker(brand, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        const text = node.nodeValue
+          .replace(/from[ \u00a0]+the[ \u00a0]+Moon/g, 'from\u00a0the\u00a0Moon')
+          .replace(/του[ \u00a0]+Φεγγαριού/g, 'του\u00a0Φεγγαριού');
+        if (text !== node.nodeValue) node.nodeValue = text;
+      }
+    };
+    // Localizers use both textContent and individual text-node bindings.
+    // Observe this one link, not the page, to cover initial and live languages.
+    const observer = new MutationObserver(keepMoonTogether);
+    observer.observe(brand, {subtree:true, childList:true, characterData:true});
+    keepMoonTogether();
+  }
 });
