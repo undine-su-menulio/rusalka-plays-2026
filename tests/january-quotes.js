@@ -88,7 +88,7 @@
       .replace(/\}\)\(\);\s*$/, 'window.testGame = {advance, current: () => current, state: () => state}; })();');
     const frame = document.createElement('iframe');
     const loaded = new Promise(resolve => { frame.onload = resolve; });
-    frame.srcdoc = html.replace('<head>', `<head><base href="${base}">`)
+    frame.srcdoc = html.replace('<head>', `<head><base href="${base}"><script>Object.defineProperty(window,'localStorage',{value:{getItem:()=>null,setItem:()=>{}}});<\/script>`)
       .replace(/<script src="game\.js[^>]*><\/script>/, `<script defer src="${URL.createObjectURL(new Blob([instrumented], {type:'text/javascript'}))}"></script>`);
     document.body.append(frame);
     await loaded;

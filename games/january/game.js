@@ -1,6 +1,8 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
+  const ui = window.JanuaryI18n;
+  const { t, text, attr } = ui;
   const buttons = [...document.querySelectorAll('.book')];
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const TOTAL_STOPS = 10;
@@ -53,8 +55,8 @@
     }
   }
 
-  function say(text) {
-    $('announcement').textContent = text;
+  function say(source, values = {}) {
+    text('announcement', source, values);
   }
 
   function setBooksEnabled(enabled) {
@@ -66,7 +68,7 @@
   }
 
   function displayQuote(quote) {
-    return (quote.displayText || quote.text).replace(/\s*\n\s*/g, ' ');
+    return ui.quote(quote).replace(/\s*\n\s*/g, ' ');
   }
 
   function changeWorkAfterError() {
@@ -116,10 +118,10 @@
       probe.querySelector('blockquote').textContent = displayQuote(quote);
       const hint = probe.querySelector('.quote-hint');
       hint.classList.remove('answer-reveal');
-      hint.textContent = 'Выбери произведение внизу';
+      hint.textContent = t('Выбери произведение внизу');
       let height = probe.offsetHeight;
       hint.classList.add('answer-reveal');
-      hint.textContent = `Это «${workTitle(quote.workId)}».`;
+      hint.textContent = t('Это «{title}».', { title: workTitle(quote.workId) });
       height = Math.max(height, probe.offsetHeight);
       measured[quote.id] = height;
     }
@@ -134,7 +136,7 @@
 
   function updateHud() {
     $('route-count').textContent = `${passed} / ${TOTAL_STOPS}`;
-    $('route').setAttribute('aria-label', `Пройдено ${passed} из ${TOTAL_STOPS} остановок`);
+    attr('route', 'aria-label', 'Пройдено {passed} из {total} остановок', { passed, total: TOTAL_STOPS });
     [...$('route').querySelectorAll('i')].forEach((dot, index) => {
       dot.classList.toggle('done', index < passed);
       dot.classList.toggle('current', index === passed);
@@ -151,17 +153,18 @@
     if (!current) {
       state = 'start';
       setBooksEnabled(false);
-      $('quote-notice').textContent = 'Все доступные для этой поездки цитаты уже показаны. Начни новую поездку, чтобы продолжить без повторов внутри игры.';
+      text('quote-notice', 'Все доступные для этой поездки цитаты уже показаны. Начни новую поездку, чтобы продолжить без повторов внутри игры.');
       $('quote-notice').hidden = false;
       showScreen('start-screen');
-      say($('quote-notice').textContent);
+      say('Все доступные для этой поездки цитаты уже показаны. Начни новую поездку, чтобы продолжить без повторов внутри игры.');
       return;
     }
     const work = current.workId;
-    $('quote-hint').textContent = 'Выбери произведение внизу';
+    text('quote-hint', 'Выбери произведение внизу');
     $('quote-hint').classList.remove('answer-reveal');
-    $('feedback').textContent = 'Красный свет. Из какой книги эта цитата?';
+    text('feedback', 'Красный свет. Из какой книги эта цитата?');
     $('quote-text').textContent = displayQuote(current);
+    $('quote-text').lang = ui.quoteLanguage(current);
     $('quotation').classList.toggle('verse', work === 'onegin');
     $('quotation').hidden = false;
     $('quotation').scrollTop = 0;
@@ -169,7 +172,8 @@
     phase = 'question';
     phaseTime = 0;
     setBooksEnabled(state === 'playing');
-    say(`Остановка ${passed + 1} из ${TOTAL_STOPS}. ${current.text} Выбери произведение.`);
+    const shownQuote = current, shownStop = passed + 1;
+    say('Остановка {stop} из {total}. {quote} Выбери произведение.', () => ({ stop: shownStop, total: TOTAL_STOPS, quote: ui.lang === 'ru' ? shownQuote.text : displayQuote(shownQuote) }));
   }
 
   function setPhase(next) {
@@ -201,11 +205,11 @@
     $('car').hidden = false;
     $('quotation').hidden = true;
     $('travel-caption').hidden = false;
-    $('travel-caption').textContent = 'У каждой улицы — своя история';
+    text('travel-caption', 'У каждой улицы — своя история');
     $('stage').classList.remove('departing');
     $('book-deck').hidden = false;
     layoutScene();
-    $('feedback').textContent = 'Подъезжаем к светофору…';
+    text('feedback', 'Подъезжаем к светофору…');
     setBooksEnabled(false);
     showScreen(null);
     setPhase('approach');
@@ -219,27 +223,27 @@
     setBooksEnabled(false);
     const button = buttons.find(item => item.dataset.work === work);
     if (work !== current.workId) {
+      const correctWork = current.workId;
       mistakes++;
       button.classList.add('wrong');
       $('book-deck').dataset.result = 'wrong';
-      const reveal = `Это «${workTitle(current.workId)}».`;
       buttons.find(item => item.dataset.work === current.workId).classList.add('revealed');
-      $('quote-hint').textContent = reveal;
+      text('quote-hint', 'Это «{title}».', () => ({ title: workTitle(correctWork) }));
       $('quote-hint').classList.add('answer-reveal');
-      $('feedback').textContent = `Не эта книга. Ответ: «${workTitle(current.workId)}».`;
-      say(`Не эта книга. ${reveal} Сейчас появится новая цитата.`);
+      text('feedback', 'Не эта книга. Ответ: «{title}».', () => ({ title: workTitle(correctWork) }));
+      say('Не эта книга. Это «{title}». Сейчас появится новая цитата.', () => ({ title: workTitle(correctWork) }));
       setPhase('wrong');
       return;
     }
     button.classList.add('correct');
     $('book-deck').dataset.result = 'correct';
-    $('feedback').textContent = `Верно! «${workTitle(work)}».`;
+    text('feedback', 'Верно! «{title}».', () => ({ title: workTitle(work) }));
     passed++;
     $('signal-red').hidden = true;
     $('signal-green').hidden = false;
     $('quotation').hidden = true;
     $('travel-caption').hidden = true;
-    say(passed === TOTAL_STOPS ? 'Верно! Последний зелёный. Дорога открыта.' : `Верно! Зелёный свет. Пройдено ${passed} из ${TOTAL_STOPS}.`);
+    say(passed === TOTAL_STOPS ? 'Верно! Последний зелёный. Дорога открыта.' : 'Верно! Зелёный свет. Пройдено {passed} из {total}.', { passed, total: TOTAL_STOPS });
     setPhase('green');
     updateHud();
   }
@@ -271,7 +275,7 @@
     $('travel-caption').hidden = true;
     $('hud').hidden = true;
     $('book-deck').style.visibility = 'hidden';
-    $('letter-result').textContent = 'Десять зелёных. Пять книг. И новая глава впереди.';
+    text('letter-result', 'Десять зелёных. Пять книг. И новая глава впереди.');
     showScreen('letter-screen');
     say('Путь открыт. На экране — письмо Владимира Гиляровского.');
   }
@@ -309,7 +313,7 @@
       movePanorama(progress - previous, 1);
       if (phaseTime >= APPROACH_SECONDS) {
         signalX = signalStop();
-        $('feedback').textContent = 'Красный свет. Из какой книги эта цитата?';
+        text('feedback', 'Красный свет. Из какой книги эта цитата?');
         nextQuote();
       }
     } else if (phase === 'wrong' && phaseTime >= ANSWER_SECONDS) {
@@ -321,7 +325,7 @@
       if (passed === TOTAL_STOPS) {
         carX = carHome();
         $('stage').classList.add('departing');
-        $('feedback').textContent = 'Все остановки позади. Впереди — новая глава.';
+        text('feedback', 'Все остановки позади. Впереди — новая глава.');
         setPhase('exit');
       } else setPhase('leave');
     } else if (phase === 'leave') {
@@ -335,7 +339,7 @@
       if (phaseTime >= LEAVE_SECONDS) {
         $('signal-red').hidden = false;
         $('signal-green').hidden = true;
-        $('feedback').textContent = 'Едем к следующему светофору…';
+        text('feedback', 'Едем к следующему светофору…');
         signalX = 1.36;
         setPhase('approach');
       }
@@ -370,7 +374,7 @@
     return new Promise((resolve, reject) => {
       const image = new Image();
       image.onload = () => resolve(image);
-      image.onerror = () => reject(new Error(`Не удалось загрузить ${url}`));
+      image.onerror = () => reject(Object.assign(new Error('Не удалось загрузить {url}'), { values: { url } }));
       image.src = url;
     });
   }
@@ -379,7 +383,7 @@
     $('retry').hidden = true;
     $('load-error').hidden = true;
     $('start').disabled = true;
-    $('start').textContent = 'Готовим дорогу…';
+    text('start', 'Готовим дорогу…');
     try {
       const data = window.JANUARY_QUOTES;
       if (!data?.quotes?.length || data.works?.length !== 5) throw new Error('Не найдена подборка цитат. Проверь файл quotes-data.js рядом с игрой.');
@@ -394,12 +398,12 @@
       paint();
       ready = true;
       $('start').disabled = false;
-      $('start').textContent = 'В путь →';
+      text('start', 'В путь →');
     } catch (error) {
       ready = false;
-      $('load-error').textContent = `${error.message} Исходные файлы должны находиться рядом с игрой.`;
+      ui.bind($('load-error'), () => t('{error} Исходные файлы должны находиться рядом с игрой.', { error: t(error.message, error.values || {}) }));
       $('load-error').hidden = false;
-      $('start').textContent = 'Дорога пока не готова';
+      text('start', 'Дорога пока не готова');
       $('retry').hidden = false;
     }
   }
@@ -416,6 +420,16 @@
   document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); });
   window.addEventListener('blur', pause);
   window.addEventListener('resize', () => { layoutScene(); paint(); });
+  window.addEventListener('january-language-change', () => {
+    // Re-measure display preferences only: do not draw a card or touch history.
+    layoutScene();
+    if (current) {
+      $('quote-text').textContent = displayQuote(current);
+      $('quote-text').lang = ui.quoteLanguage(current);
+    }
+    document.fonts.ready.then(layoutScene);
+    paint();
+  });
   document.addEventListener('keydown', event => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.repeat) return;
     if (event.key === 'Escape' || event.code === 'KeyP') {
@@ -427,11 +441,11 @@
     }
     if (event.key === 'Tab' && !$('overlay').hidden) {
       const screen = screens.map(id => $(id)).find(item => !item.hidden);
-      const focusable = [...screen.querySelectorAll('button:not([disabled]),[tabindex="0"]')].filter(item => !item.hidden);
+      const focusable = [...document.querySelectorAll('.languages button'), ...screen.querySelectorAll('button:not([disabled]),[tabindex="0"]')].filter(item => !item.hidden);
       const first = focusable[0], last = focusable.at(-1);
-      if (first && event.shiftKey && (document.activeElement === first || !screen.contains(document.activeElement))) {
+      if (first && event.shiftKey && (document.activeElement === first || !focusable.includes(document.activeElement))) {
         event.preventDefault(); last.focus();
-      } else if (first && !event.shiftKey && (document.activeElement === last || !screen.contains(document.activeElement))) {
+      } else if (first && !event.shiftKey && (document.activeElement === last || !focusable.includes(document.activeElement))) {
         event.preventDefault(); first.focus();
       }
     }

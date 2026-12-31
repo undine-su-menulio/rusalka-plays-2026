@@ -7,10 +7,17 @@
   <meta name="description" content="Январь. Литературная поездка по зимней Москве: десять остановок, пять книг и новая глава впереди. Без ограничения времени.">
   <title>Январь · Навстречу новым историям</title>
   <link rel="stylesheet" href="style.css?v=12">
-  <link rel="stylesheet" href="typography.css?v=2">
+   <link rel="stylesheet" href="typography.css?v=2">
+   <link rel="stylesheet" href="../../assets/i18n/games.css?v=month-palettes-2">
+    <link rel="stylesheet" href="localization.css?v=3">
+   <script src="../../assets/i18n/runtime.js?v=month-palettes-2" defer></script>
+   <script src="../../assets/i18n/bindings.js?v=1" defer></script>
+     <script src="translations.js?v=4" defer></script>
+    <script src="literature.js?v=11" defer></script>
+   <script src="i18n.js?v=1" defer></script>
   <script src="quotes-data.js?v=6" defer></script>
   <script src="quote-deck.js?v=1" defer></script>
-  <script src="game.js?v=13" defer></script>
+   <script src="game.js?v=14" defer></script>
   <link rel="stylesheet" href="../../assets/game-chrome.css?v=2">
   <script src="../../assets/game-chrome.js?v=1" defer></script>
 </head>
@@ -27,7 +34,7 @@
         </div>
         <section class="quotation" id="quotation" aria-labelledby="quote-heading" hidden>
           <span class="eyebrow" id="quote-heading">УЗНАЕШЬ ЭТУ ИСТОРИЮ?</span>
-          <blockquote id="quote-text"></blockquote>
+          <blockquote id="quote-text" translate="no" lang="ru"></blockquote>
           <p class="quote-hint" id="quote-hint">Выбери произведение внизу</p>
         </section>
         <p class="travel-caption" id="travel-caption" hidden>У каждой улицы — своя история</p>
@@ -49,6 +56,7 @@
           <span class="eyebrow">ЯНВАРЬ · ЛИТЕРАТУРНАЯ ДОРОГА</span><div class="ornament" aria-hidden="true">✧ — ✧</div>
           <h1 id="start-title">Навстречу<br><em>новым историям</em></h1>
           <div class="instructions"><p>Прочитай цитату и выбери<br><b>картинку нужной книги</b>.</p><p>Верно — едем дальше.<br>Ошибка — покажем ответ<br>и дадим новую цитату.</p></div>
+          <p class="details localization-notice" hidden>Все игровые цитаты переведены для игры, а не взяты из опубликованных переводов.</p>
           <button class="primary" id="start" disabled>Готовим дорогу…</button>
           <p class="details">10 остановок · любой верный ответ открывает путь<br>Без ограничения времени</p>
           <p id="quote-notice" class="details" role="status" hidden></p>
@@ -68,7 +76,8 @@
           </header>
           <article class="letter" tabindex="0">
             <div class="letter-ornament" aria-hidden="true">❦</div>
-            <blockquote><p>Грядущее проходит предо мною...<br>И минувшее проходит предо мной.</p><p>На пёстром фоне хорошо знакомого мне прошлого я вижу растущую не по дням, а по часам новую Москву. Она ширится, стремится вверх и вниз, в неведомую доселе стратосферу</p></blockquote>
+            <p class="localization-notice" hidden>Перевод фрагмента подготовлен для игры, а не взят из опубликованного перевода.</p>
+            <blockquote id="letter-text" translate="no" lang="ru"><p>Грядущее проходит предо мною...<br>И минувшее проходит предо мной.</p><p>На пёстром фоне хорошо знакомого мне прошлого я вижу растущую не по дням, а по часам новую Москву. Она ширится, стремится вверх и вниз, в неведомую доселе стратосферу</p></blockquote>
             <p class="signature">Владимир Гиляровский</p>
           </article>
           <p class="letter-result" id="letter-result"></p><button class="primary" id="restart">Ещё одна поездка ↻</button>

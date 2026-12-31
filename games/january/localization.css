@@ -1,0 +1,25 @@
+/* Preserve the Russian typography; use the existing local CJK fallback. */
+html[lang="zh"] .panel h1,html[lang="zh"] .panel h1 em,
+html[lang="zh"] .panel h2,html[lang="zh"] .finish-message h2,
+html[lang="zh"] .book-title,html[lang="zh"] .book-author,
+html[lang="zh"] .signature,
+html[lang="zh"] #quote-text[lang="zh"],
+html[lang="zh"] #letter-text[lang="zh"]{font-family:Comfortaa,system-ui,"Microsoft YaHei","PingFang SC",GamesCJK,sans-serif}
+.localization-notice{font:600 12px/1.5 Comfortaa,system-ui,GamesCJK,sans-serif;color:#42564a}
+.book-title,.book-author{overflow-wrap:anywhere}
+/* Shared headers and translated answers can exceed a short viewport. Keep the
+   road and a readable quote window instead of clipping them inside the stage. */
+.shell{height:auto;min-height:100dvh}
+.game,.stage{flex:1 0 auto}
+.stage{min-height:calc(var(--quote-top) + 310px)}
+@media(max-width:700px){.stage{min-height:calc(var(--quote-top) + 270px)}}
+@media(max-width:360px){html[lang="el"] .stage{--quote-top:88px}}
+/* Keep a single scroll owner when a translated dialog is taller than the scene.
+   Auto block margins centre short dialogs without hiding the top of tall ones. */
+.overlay>.panel{max-height:none;overflow:visible;flex-shrink:0;margin-block:auto}
+@media(max-height:500px) and (min-width:701px){
+  #start-screen .localization-notice{grid-column:1/-1;grid-row:4}
+  #start-screen #quote-notice{grid-column:1/-1;grid-row:5}
+  #start-screen .load-error{grid-column:1/-1;grid-row:6}
+  #start-screen .secondary{grid-column:1/-1;grid-row:7}
+}

@@ -1,6 +1,6 @@
 {
-  "january/index.html": "Load shared header/footer geometry and persistent quote deck; add a notice for exhausted no-repeat trips.",
-  "january/game.js": "Use browser-local quote cycles and exclude every quote already shown in the current trip, including wrong answers; prefer fitting quotes without permanently excluding others.",
+  "january/index.html": "Load shared geometry, persistent deck and local-review interface/literary projections; disclose incomplete translations and game-created excerpts. Preserve original Russian literary text.",
+  "january/game.js": "Use browser-local quote cycles, including wrong answers; bind translated interface and project excerpts by original ID without changing selection/history. Keep keyboard language controls reachable during overlays.",
   "january/README.md": "Document persistent no-repeat cycles and updated script dependencies.",
   "january/editorial/browser-tests.js": "Adapt isolated gameplay fixtures to the persistent deck without touching user history; assert no trip repeats.",
   "february/index.html": "Load shared header/footer geometry, local locale dictionaries/published excerpts and on-demand PNG fonts; add the user-approved Turkish-only copyright disclosure. Preserve original Russian story data.",
