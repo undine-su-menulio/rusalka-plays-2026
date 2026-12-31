@@ -1,17 +1,22 @@
 (async () => {
   const frame=document.getElementById('game'),log=document.getElementById('log');
   const months=['january','february','march','april','may','june','july','august','september','october','november','december'];
-  // September has not yet completed localization.
-  const translated=['january','february','march','april','may','june','july','august','october','november','december'];
   let checks=0;
   const check=(value,message)=>{checks++;if(!value)throw new Error(message);};
   try {
     log.textContent='';
     for(const month of months) {
-      for(const language of translated.includes(month)?['ru','en','el','tr','zh']:['ru']) {
-        await new Promise(resolve=>{frame.onload=resolve;frame.src=`../games/${month}/index.html?lang=${language}`;});
+      for(const language of ['ru','en','el','tr','zh']) {
+        await MemoryFrame.load(frame, `../games/${month}/index.html`, language);
         const doc=frame.contentDocument,win=frame.contentWindow;
         await doc.fonts.ready;
+        check(doc.documentElement.lang===language,`${month}: ${language} actually active`);
+        const priority={march:'tr',june:'tr',july:'tr',april:'zh',may:'el'}[month]||'en';
+        const expected=month==='april'?['ru','zh','en','el','tr']:['ru',priority,...['en','el','tr','zh'].filter(code=>code!==priority)];
+        check([...doc.querySelectorAll('.page-header .languages button')].map(button=>button.lang).join(',')===expected.join(','),`${month}: requested language order`);
+        if(language==='zh')check(doc.querySelector('.page-footer').textContent.includes('明月（Maria Kazakova）'),`${month}: Chinese author`);
+        const term={en:'Undine from the Moon',tr:'Su Perisi',zh:'水仙女'}[language];
+        if(term)check(doc.querySelector('.brand').textContent.replace(/\s+/g,' ').includes(term),`${month}: authorial brand (${language})`);
         for(const width of [320,360,390,640,768,1024,1280,1600]) {
           frame.width=width;
           const header=doc.querySelector('.page-header'),chapter=doc.querySelector('.chapter');

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>September interface text — isolated checks</title>
+<script>
+  window.storageCalls = 0;
+  Object.defineProperty(window, 'localStorage', {value: {
+    getItem() { storageCalls++; throw Error('Unexpected storage read'); },
+    setItem() { storageCalls++; throw Error('Unexpected storage write'); },
+    removeItem() { storageCalls++; throw Error('Unexpected storage removal'); },
+    clear() { storageCalls++; throw Error('Unexpected storage clear'); }
+  }});
+</script>
+<script src="../translations.js?v=1" defer></script>
+<script src="../interface.js?v=2" defer></script>
+<script src="interface-tests.js?v=2" defer></script>
+</head><body><h1>September interface text checks</h1><p id="log">Running…</p>
+<p>Text lookup and outcomes only; no game controller, preference runtime or engine is loaded.</p>
+</body></html>

@@ -3,15 +3,11 @@
   let checks = 0, frame;
   const log = text => { document.getElementById('log').textContent += text + '\n'; };
   const check = (condition, label) => { checks++; if (!condition) throw new Error(label); };
-  function load(url) {
-    return new Promise((resolve, reject) => {
+  async function load(url) {
       frame?.remove();
       frame = document.createElement('iframe');
       frame.width = 1280; frame.height = 900;
-      frame.onload = () => resolve(frame.contentDocument);
-      frame.onerror = reject;
-      frame.src = url; document.body.append(frame);
-    });
+      return MemoryFrame.load(frame, url);
   }
   try {
     const doc = await load('../index.html');
@@ -49,6 +45,7 @@
       await home.fonts.ready;
       check(home.documentElement.lang === language, `Document language: ${language}`);
       if(language==='tr')check(home.querySelector('.title-copy').innerHTML.split(/<br\s*\/?>/).map(line=>line.trim()).join('|')==='Ay’daki Su|Perisi’nin Yılı','Turkish title has the requested two lines');
+      if(language==='zh')check(home.querySelector('.subtitle').textContent.includes('明月（Maria Kazakova）'),'Chinese homepage author');
       check(home.querySelectorAll('.language-switch a').length === 5, `Five language links: ${language}`);
       check(home.querySelector('.language-switch [aria-current="page"]').hreflang === language, `Current language: ${language}`);
       check(home.querySelectorAll('.game-description').length === 12, `Twelve descriptions: ${language}`);
@@ -72,8 +69,10 @@
         }
       }
       check(Array.from(home.querySelectorAll('.month-card')).every((a,i) => new URL(a.href).pathname === new URL(paths[i]).pathname), `Game destinations unchanged: ${language}`);
-      const february = home.querySelector('.month-card[href^="games/february/index.html"]');
-      check(february && new URL(february.href).searchParams.get('lang') === language, `February receives homepage language: ${language}`);
+      for(const month of ['february','september']) {
+        const card = home.querySelector(`.month-card[href^="games/${month}/index.html"]`);
+        check(card && new URL(card.href).searchParams.get('lang') === language, `${month} receives homepage language: ${language}`);
+      }
       for(const a of home.querySelectorAll('.month-card')) {
         const url=new URL(a.href);
         if(url.searchParams.has('lang')) check(url.searchParams.get('lang')===language, `Game receives homepage language: ${language}`);

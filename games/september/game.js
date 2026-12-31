@@ -3,11 +3,12 @@
   const $ = id => document.getElementById(id);
   const cases = globalThis.SeptemberCases;
   const engine = globalThis.SeptemberEngine;
+  const ui = globalThis.SeptemberI18n;
+  const content = ui.content;
   const STORAGE_KEY = 'september-right-to-points-v1';
   const CATALOG_KEY = 'september-catalog-progress-v1';
   let completed = new Set();
   let catalogStorageAvailable = true;
-  const letters = ['А', 'Б', 'В'];
   let round = null;
   let seen = [];
   let best = 0;
@@ -20,7 +21,7 @@
 
   if (!engine || !Array.isArray(cases) || cases.length !== 100) {
     $('load-error').hidden = false;
-    $('load-error').textContent = 'Не удалось загрузить банк дел. Проверь, что cases.js, engine.js и game.js лежат рядом с index.html, и обнови страницу.';
+    ui.text('load-error', 'Не удалось загрузить банк дел. Проверь, что cases.js, engine.js и game.js лежат рядом с index.html, и обнови страницу.');
     return;
   }
   const byID = new Map(cases.map(item => [item.id, item]));
@@ -81,9 +82,9 @@
     $('announcement').textContent = message;
   }
   function updateMenu() {
-    $('start').textContent = round && round.index < 5 ? 'Новый день\u00a0↗' : 'За работу\u00a0→';
+    ui.bind('start', () => ui.t(round && round.index < 5 ? 'Новый день\u00a0↗' : 'За работу\u00a0→'));
     $('continue').hidden = !round;
-    $('continue').textContent = round && round.index === 5 ? 'Итоги последнего дня →' : 'Продолжить день →';
+    ui.bind('continue', () => ui.t(round && round.index === 5 ? 'Итоги последнего дня →' : 'Продолжить день →'));
     $('storage-notice').hidden = storageAvailable;
   }
   function menu() {
@@ -104,67 +105,98 @@
     renderCatalog();
     focus('catalog-title');
   }
-  function renderCatalog() {
-    const normalize = text => text.toLocaleLowerCase('ru').replace(/ё/g, 'е');
-    const query = normalize($('catalog-search').value.trim());
-    let count = 0;
-    catalogOrder = [];
-    const groups = [];
+  const catalogNodes = new Map();
+  function buildCatalog() {
     for (const group of globalThis.SeptemberCatalog) {
       const details = document.createElement('details');
       details.className = 'catalog-group';
-      details.open = Boolean(query);
+      details.dataset.group = group.title;
       const summary = document.createElement('summary');
-      summary.textContent = group.title;
       details.append(summary);
-      let groupCount = 0;
+      const record = {details, sections: new Map(), count: 0};
+      ui.bind(summary, () => content.catalogLabel(group.title) + ' · ' + record.count);
       for (const section of group.sections) {
-        const items = section.ids.map(id => byID.get(id)).filter(item =>
-          !query || normalize(group.title + ' ' + section.title + ' ' + item.program + ' ' + item.name).includes(query)
-        ).sort((a, b) => a.program.localeCompare(b.program, 'ru') || a.id - b.id);
-        if (!items.length) continue;
         const block = document.createElement('section');
+        block.dataset.section = section.title;
         const heading = document.createElement('h3');
-        heading.textContent = section.title;
+        ui.bind(heading, () => content.catalogLabel(section.title));
         const list = document.createElement('ul');
-        for (const item of items) {
-          catalogOrder.push(item.id);
+        const sectionRecord = {block, list, items: new Map()};
+        for (const id of section.ids) {
+          const item = byID.get(id);
           const li = document.createElement('li');
           const button = document.createElement('button');
           button.className = 'catalog-case';
           button.dataset.caseId = item.id;
           const specialty = document.createElement('strong');
-          specialty.textContent = item.program[0].toUpperCase() + item.program.slice(1);
+          ui.bind(specialty, () => ui.capitalize(content.field(item.id, 'program')));
           const label = document.createElement('span');
-          label.textContent = item.title + ' · дело № ' + String(item.id).padStart(3, '0');
+          ui.bind(label, () => ui.t('{title} · дело № {id}', {title: content.title(item.id), id: String(item.id).padStart(3, '0')}));
           button.append(specialty, label);
-          if (completed.has(item.id)) {
-            button.classList.add('is-completed');
-            const mark = document.createElement('span');
-            mark.className = 'catalog-completed';
-            mark.textContent = '✓ Решено';
-            button.append(mark);
-          }
+          const mark = document.createElement('span');
+          mark.className = 'catalog-completed';
+          ui.text(mark, '✓ Решено');
+          button.append(mark);
           button.addEventListener('click', () => openPractice(item.id));
           li.append(button);
           list.append(li);
+          sectionRecord.items.set(item.id, {li, button, mark});
         }
         block.append(heading, list);
         details.append(block);
-        groupCount += items.length;
+        record.sections.set(section.title, sectionRecord);
       }
-      if (groupCount) {
-        summary.append(document.createTextNode(' · ' + groupCount));
-        groups.push(details);
-        count += groupCount;
+      $('catalog-groups').append(details);
+      catalogNodes.set(group.title, record);
+    }
+  }
+  // Move existing nodes only when their relative order changes. No rebuilding
+  // on language changes: query, details state, listeners and practice order survive.
+  function reorder(parent, nodes, offset = 0) {
+    nodes.forEach((node, index) => {
+      const current = parent.children[index + offset];
+      if (current !== node) parent.insertBefore(node, current || null);
+    });
+  }
+  function renderCatalog(queryChanged = true) {
+    if (!catalogNodes.size) buildCatalog();
+    const view = content.catalogView($('catalog-search').value);
+    const order = [];
+    for (const record of catalogNodes.values()) {
+      record.details.hidden = true;
+      record.count = 0;
+      if (queryChanged) record.details.open = Boolean($('catalog-search').value.trim());
+      for (const section of record.sections.values()) {
+        section.block.hidden = true;
+        for (const [id, {li, button, mark}] of section.items) {
+          li.hidden = true;
+          mark.hidden = !completed.has(id);
+          button.classList.toggle('is-completed', completed.has(id));
+        }
       }
     }
-    $('catalog-groups').replaceChildren(...groups);
-    $('catalog-count').textContent = 'Доступно дел: ' + count + ' из ' + cases.length;
-    $('catalog-progress').textContent = 'Решено: ' + completed.size + ' из ' + cases.length;
+    for (const group of view) {
+      const record = catalogNodes.get(group.key);
+      record.details.hidden = false;
+      for (const section of group.sections) {
+        const entry = record.sections.get(section.key);
+        entry.block.hidden = false;
+        for (const id of section.ids) entry.items.get(id).li.hidden = false;
+        reorder(entry.list, section.ids.map(id => entry.items.get(id).li));
+        record.count += section.ids.length;
+        order.push(...section.ids);
+      }
+      reorder(record.details, group.sections.map(section => record.sections.get(section.key).block), 1);
+      // Rebinding updates the count immediately, not only on a locale change.
+      ui.bind(record.details.querySelector('summary'), () => content.catalogLabel(group.key) + ' · ' + record.count);
+    }
+    reorder($('catalog-groups'), view.map(group => catalogNodes.get(group.key).details));
+    if (screen === 'catalog') catalogOrder = order;
+    ui.text('catalog-count', 'Доступно дел: {count} из {total}', {count: order.length, total: cases.length});
+    ui.text('catalog-progress', 'Решено: {count} из {total}', {count: completed.size, total: cases.length});
     $('catalog-reset').disabled = completed.size === 0 && practiceRounds.size === 0;
     $('catalog-storage-notice').hidden = catalogStorageAvailable;
-    $('catalog-empty').hidden = count !== 0;
+    $('catalog-empty').hidden = order.length !== 0;
   }
   function openPractice(id) {
     if (!byID.has(id)) return;
@@ -230,7 +262,7 @@
       }
     }
     const answered = round.answers.length > index;
-    $('progress-label').textContent = practice ? 'Отдельное рассмотрение' : `Дело ${index + 1} из 5`;
+    ui.bind('progress-label', () => ui.t(practice ? 'Отдельное рассмотрение' : 'Дело {number} из 5', {number: index + 1}));
     $('day-score').hidden = practice;
     $('folders').hidden = practice;
     $('case-catalog').hidden = !practice;
@@ -239,9 +271,9 @@
     for (const id of ['case-next', 'result-next-case']) {
       $(id).hidden = !practice;
       $(id).disabled = !hasNextPractice;
-      $(id).textContent = hasNextPractice ? 'Следующее дело →' : 'Последнее дело в списке';
+      ui.text(id, hasNextPractice ? 'Следующее дело →' : 'Последнее дело в списке');
     }
-    $('resume').textContent = practice ? 'Вернуться к делу →' : 'Продолжить день →';
+    ui.bind('resume', () => ui.t(practice ? 'Вернуться к делу →' : 'Продолжить день →'));
     $('score').replaceChildren(document.createTextNode(engine.score(round, cases) + ' '));
     const maximum = document.createElement('small');
     maximum.textContent = '/ 10';
@@ -250,16 +282,17 @@
       const li = document.createElement('li');
       li.textContent = i < round.answers.length ? '✓' : i + 1;
       li.className = i === index ? 'current' : i < round.answers.length ? 'done' : '';
-      li.setAttribute('aria-label', `Дело ${i + 1}: ${i < round.answers.length ? 'решение принято' : i === index ? 'сейчас открыто' : 'ожидает'}`);
+      const status = i < round.answers.length ? 'решение принято' : i === index ? 'сейчас открыто' : 'ожидает';
+      ui.attr(li, 'aria-label', () => ui.t('Дело {number}: {status}', {number: i + 1, status: ui.t(status)}));
       if (i === index) li.setAttribute('aria-current', 'step');
       return li;
     }));
     $('case-number').textContent = '№ ' + String(item.id).padStart(3, '0');
     $('portrait').src = engine.portraitSource(item, round.portraits[index]);
     $('portrait').parentElement.classList.toggle('personal-portrait', $('portrait').getAttribute('src').startsWith('assets/personal-'));
-    $('portrait').alt = 'Портрет: ' + item.title;
-    $('program').textContent = 'Специальность: ' + item.program[0].toUpperCase() + item.program.slice(1);
-    $('case-title').textContent = item.title;
+    ui.attr('portrait', 'alt', () => ui.t('Портрет: {title}', {title: content.title(item.id)}));
+    ui.bind('program', () => ui.t('Специальность: {program}', {program: ui.capitalize(content.field(item.id, 'program'))}));
+    ui.bind('case-title', () => content.title(item.id));
     $('exam').textContent = item.exam;
     renderPages();
     save();
@@ -270,21 +303,15 @@
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'choice';
+      button.dataset.choiceId = choiceID;
       button.disabled = answered;
       const letter = document.createElement('span');
       letter.className = 'choice-letter';
       letter.setAttribute('aria-hidden', 'true');
-      letter.textContent = letters[position];
+      ui.bind(letter, () => ui.letter(position));
       const text = document.createElement('span');
       text.className = 'choice-text';
-      const colon = choice.text.indexOf(':');
-      if (colon > 0) {
-        const lead = document.createElement('strong');
-        lead.textContent = choice.text.slice(0, colon);
-        text.append(lead, document.createTextNode(choice.text.slice(colon)));
-      } else {
-        text.textContent = choice.text;
-      }
+      ui.lead(text, () => content.choice(item.id, choiceID, 'text'), 'choice');
       button.append(letter, text);
       if (answered) {
         const selected = round.answers[index] === choiceID;
@@ -293,7 +320,7 @@
         if (selected) {
           const label = document.createElement('span');
           label.className = 'choice-state';
-          label.textContent = 'ВЫБРАННЫЙ АРГУМЕНТ';
+          ui.text(label, 'ВЫБРАННЫЙ АРГУМЕНТ');
           text.append(label);
         }
       }
@@ -306,7 +333,7 @@
         save();
         renderCase();
         const selected = item.choices.find(choice => choice.id === choiceID);
-        announce(`${signed(selected.delta)}. ${selected.verdict}`);
+        ui.bind('announcement', () => `${signed(selected.delta)}. ${content.choice(item.id, choiceID, 'verdict')}`);
         $('verdict').focus({preventScroll: true});
       });
       return button;
@@ -317,12 +344,12 @@
       const choice = item.choices.find(choice => choice.id === round.answers[index]);
       $('verdict').dataset.delta = choice.delta;
       $('verdict-delta').textContent = signed(choice.delta);
-      $('verdict-title').textContent = choice.delta > 0 ? 'Достижение зачтено' : choice.delta < 0 ? 'Прежняя ошибка исправлена' : 'Оснований для прибавки нет';
-      $('verdict-text').textContent = choice.verdict;
-      $('verdict-selected').textContent = choice.text;
+      ui.text('verdict-title', choice.delta > 0 ? 'Достижение зачтено' : choice.delta < 0 ? 'Прежняя ошибка исправлена' : 'Оснований для прибавки нет');
+      ui.bind('verdict-text', () => content.choice(item.id, choice.id, 'verdict'));
+      ui.bind('verdict-selected', () => content.choice(item.id, choice.id, 'text'));
       $('verdict-footnote').hidden = choice.delta >= 0;
-      $('verdict-footnote').textContent = choice.delta < 0 ? 'Отменены ошибочно начисленные баллы портфолио. Это исправление прежней ошибки, а не штраф за обращение.' : '';
-      $('next').textContent = practice ? 'Выбрать другое дело →' : index === 4 ? 'Подвести итоги →' : 'Следующее дело →';
+      ui.text('verdict-footnote', choice.delta < 0 ? 'Отменены ошибочно начисленные баллы портфолио. Это исправление прежней ошибки, а не штраф за обращение.' : '');
+      ui.bind('next', () => ui.t(practice ? 'Выбрать другое дело →' : index === 4 ? 'Подвести итоги →' : 'Следующее дело →'));
     }
     focus('case-title');
     if (answered && !$('result-dialog').open) $('result-dialog').showModal();
@@ -337,18 +364,18 @@
     const count = delta => result.filter(entry => entry.choice.delta === delta).length;
     $('end-score').textContent = score;
     const admitted = count(2);
-    const people = admitted === 1 ? 'человек' : admitted >= 2 && admitted <= 4 ? 'человека' : 'человек';
-    $('end-message').textContent = admitted ? `Благодаря вам сегодня в университет ${admitted === 1 ? 'поступил' : 'поступили'} ${admitted} ${people}. ${admitted === 1 ? 'Дополнительные 2 балла помогли подтвердить достижение и пройти конкурс.' : 'Каждому из них помогли дополнительные 2 балла за подтверждённое достижение.'}` : 'Сегодня изменить решение комиссии в пользу абитуриентов не получилось. Завтра — новые дела и ещё один шанс помочь. Попробуем снова?';
-    $('end-summary').textContent = `Прибавка: ${count(2)} из 5 · Без изменений: ${count(0)} · Исправлено прежних ошибок: ${count(-2)}`;
-    $('best').textContent = 'Лучший результат на этом устройстве: ' + best + ' / 10';
+    ui.bind('end-message', () => ui.admitted(admitted));
+    ui.text('end-summary', 'Прибавка: {added} из 5 · Без изменений: {unchanged} · Исправлено прежних ошибок: {corrected}', {added: count(2), unchanged: count(0), corrected: count(-2)});
+    ui.bind('best', () => ui.t('Лучший результат на этом устройстве: {best} / 10', {best}));
     renderReview(result);
     focus('end-title');
-    announce('Рабочий день завершён. ' + score + ' баллов из 10.');
+    ui.text('announcement', 'Рабочий день завершён. {score} баллов из 10.', {score});
   }
   function paragraph(className, text) {
     const node = document.createElement('p');
     node.className = className;
-    node.textContent = text;
+    if (typeof text === 'function') ui.bind(node, text);
+    else ui.text(node, text);
     return node;
   }
   function renderReview(result) {
@@ -356,14 +383,14 @@
       const article = document.createElement('article');
       article.className = 'review-item';
       const title = document.createElement('h3');
-      title.textContent = `${i + 1}. ${item.title}`;
-      const delta = paragraph('review-delta', signed(choice.delta) + ' · ' + item.program);
+      ui.bind(title, () => `${i + 1}. ${content.title(item.id)}`);
+      const delta = paragraph('review-delta', () => signed(choice.delta) + ' · ' + content.field(item.id, 'program'));
       const correct = item.choices.find(option => option.delta === 2);
       article.append(delta, title,
-        paragraph('review-label', 'ВЫБРАННЫЙ АРГУМЕНТ'), paragraph('', choice.text),
-        paragraph('', choice.verdict));
-      if (choice.delta !== 2) article.append(paragraph('review-label', 'ОСНОВАНИЕ ДЛЯ ПРИБАВКИ'), paragraph('', correct.text), paragraph('', correct.verdict));
-      article.append(paragraph('review-rule', item.rule));
+        paragraph('review-label', 'ВЫБРАННЫЙ АРГУМЕНТ'), paragraph('', () => content.choice(item.id, choice.id, 'text')),
+        paragraph('', () => content.choice(item.id, choice.id, 'verdict')));
+      if (choice.delta !== 2) article.append(paragraph('review-label', 'ОСНОВАНИЕ ДЛЯ ПРИБАВКИ'), paragraph('', () => content.choice(item.id, correct.id, 'text')), paragraph('', () => content.choice(item.id, correct.id, 'verdict')));
+      article.append(paragraph('review-rule', () => content.field(item.id, 'rule')));
       return article;
     }));
   }
@@ -400,31 +427,31 @@
       $(group).replaceChildren();
       $(group + '-tab').setAttribute('aria-pressed', String(active));
       const title = document.createElement('h4');
-      title.textContent = group === 'credited' ? 'Зачтено. Баллы начислены' : 'Отклонено';
+      ui.text(title, group === 'credited' ? 'Зачтено. Баллы начислены' : 'Отклонено');
       const list = document.createElement('ul');
       list.className = 'portfolio-list';
       for (const index of view[group + 'Order']) {
-        const entry = item[group][index];
         const text = document.createElement('li');
         text.className = 'document-text';
-        const stop = entry.search(/[,.;]/);
-        const end = stop < 0 ? entry.length : stop;
-        const lead = document.createElement('strong');
-        lead.textContent = entry.slice(0, end);
-        text.append(lead, document.createTextNode(entry.slice(end)));
+        text.dataset.documentIndex = index;
+        ui.lead(text, () => content.field(item.id, group, index), 'document');
         list.append(text);
       }
       $(group).append(title, list);
     }
-    const rules = view.ruleOrder.map(index => item.ruleBullets[index]);
-    const remarks = item.criticisms.map(text => text.replace(/[а-яёa-z]/i, letter => letter.toUpperCase()).replace(/\.*$/, '.'));
     for (const tab of ['rules', 'commission']) {
-      const entries = tab === 'rules' ? rules : remarks;
       const active = tab === view.tab;
       $(tab + '-panel').hidden = !active;
       $(tab + '-tab').setAttribute('aria-selected', String(active));
       $(tab + '-tab').tabIndex = active ? 0 : -1;
-      fillList(tab === 'rules' ? 'rule' : 'criticisms', entries);
+      const list = $(tab === 'rules' ? 'rule' : 'criticisms');
+      const indices = tab === 'rules' ? view.ruleOrder : item.criticisms.map((_, index) => index);
+      list.replaceChildren(...indices.map(index => {
+        const li = document.createElement('li');
+        li.dataset.textIndex = index;
+        ui.bind(li, () => tab === 'rules' ? content.field(item.id, 'ruleBullets', index) : ui.remark(content.field(item.id, 'criticisms', index)));
+        return li;
+      }));
     }
     $('portfolio-pages').scrollTop = 0;
     $('note-window').scrollTop = 0;
@@ -451,7 +478,7 @@
   $('case-catalog').addEventListener('click', openCatalog);
   $('case-next').addEventListener('click', nextPractice);
   $('result-next-case').addEventListener('click', nextPractice);
-  $('catalog-search').addEventListener('input', renderCatalog);
+  $('catalog-search').addEventListener('input', () => renderCatalog());
   $('catalog-reset').addEventListener('click', () => $('catalog-reset-dialog').showModal());
   $('catalog-reset-cancel').addEventListener('click', () => {
     $('catalog-reset-dialog').close();
@@ -464,7 +491,7 @@
     $('catalog-reset-dialog').close();
     renderCatalog();
     focus('catalog-title');
-    announce('Прогресс отдельных рассмотрений сброшен. Игровой день и рекорд сохранены.');
+    ui.text('announcement', 'Прогресс отдельных рассмотрений сброшен. Игровой день и рекорд сохранены.');
   });
   $('restart').addEventListener('click', requestNewDay);
   $('continue').addEventListener('click', () => round && (round.index === 5 ? finish() : renderCase()));
@@ -511,6 +538,16 @@
   });
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) pause();
+  });
+  window.addEventListener('september-language-change', () => {
+    // Text callbacks have already run. Never call renderCase, renderPages,
+    // currentView, save or engine methods here.
+    if (screen !== 'catalog') return;
+    const active = document.activeElement;
+    const left = window.scrollX, top = window.scrollY;
+    renderCatalog(false);
+    if (active?.isConnected && document.activeElement !== active) active.focus({preventScroll: true});
+    window.scrollTo({left, top, behavior: 'instant'});
   });
   load();
   loadCatalogProgress();

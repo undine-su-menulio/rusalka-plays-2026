@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>September presentation data — isolated checks</title>
+<script>
+  // Installed before any game material. No actual player storage is read.
+  window.storageCalls = 0;
+  Object.defineProperty(window, 'localStorage', {value: {
+    getItem() { storageCalls++; throw Error('Unexpected storage read'); },
+    setItem() { storageCalls++; throw Error('Unexpected storage write'); },
+    removeItem() { storageCalls++; throw Error('Unexpected storage removal'); },
+    clear() { storageCalls++; throw Error('Unexpected storage clear'); }
+  }});
+</script>
+<script src="../cases.js?v=35" defer></script>
+<script src="../catalog.js?v=25" defer></script>
+<script src="../case-translations.js?v=12" defer></script>
+<script src="../catalog-translations.js?v=2" defer></script>
+<script src="../presentation.js?v=3" defer></script>
+<script src="presentation-tests.js?v=12" defer></script>
+</head><body><h1>September presentation checks</h1><p id="log">Running…</p>
+<p>Presentation data only; this does not certify live game integration or visual quality.</p></body></html>

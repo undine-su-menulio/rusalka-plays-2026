@@ -3,7 +3,7 @@
   'use strict';
   const months=['january','february','march','april','may','june','july','august','september','october','november','december'];
   const phrases=['from\u00a0the\u00a0Moon','του\u00a0Φεγγαριού'];
-  const log=document.getElementById('log'),real=Object.keys(localStorage).sort().map(k=>[k,localStorage.getItem(k)]);
+  const log=document.getElementById('log');
   let checks=0,frame;
   const check=(ok,message)=>{checks++;if(!ok)throw Error(message);};
   const settle=async()=>{await Promise.resolve();await Promise.resolve();await Promise.resolve();};
@@ -25,7 +25,7 @@
       // Exercise repeated actual UI switches, not just dictionary values.
       for(const language of ['en','el','tr','zh','ru','el','en']){
         const button=d.querySelector(`.languages [data-language="${language}"]`);
-        if(!button)continue; // September remains unlocalized, not registered.
+        check(!!button,`${month}: ${language} switch exists`);
         button.click();await settle();
         const text=brand.textContent;
         if(language==='en')check(text.includes(phrases[0]),`${month}: English nonbreaking spaces`);
@@ -45,7 +45,7 @@
         check(progress(w)===saved,`${month}: language/typography do not write player progress`);
         check(music.every(el=>el.isConnected),`${month}: music nodes retained`);
       }
-      // The shared rule also covers September's future translated header and
+      // The shared rule also covers dynamically appended text and
       // both text-node updates and textContent replacement by any localizer.
       const label=d.createElement('span');label.textContent='from the Moon · του Φεγγαριού';
       brand.append(label);const node=label.firstChild;await settle();
@@ -55,7 +55,6 @@
       check(label.textContent===phrases[0],`${month}: replacement text also formatted`);
       label.remove();
     }
-    check(JSON.stringify(real)===JSON.stringify(Object.keys(localStorage).sort().map(k=>[k,localStorage.getItem(k)])),'Real player storage unchanged');
-    log.textContent=`PASS: ${checks} assertions; all twelve shared headers, live language switching, nonbreaking English/Greek phrases, eight widths, single-line ranges, existing text/music nodes and player progress preserved. Memory-only storage. September remains unlocalized.`;
+    log.textContent=`PASS: ${checks} assertions; all twelve shared headers, live language switching, nonbreaking English/Greek phrases, eight widths, single-line ranges, existing text/music nodes and player progress preserved. Memory-only storage; real player storage is never read.`;
   }catch(e){log.textContent=`FAIL after ${checks}: ${e.stack}`;console.error(e);}
 })();

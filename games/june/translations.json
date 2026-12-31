@@ -42,7 +42,7 @@
   },
   "names": {
     "en": {"cormorant":["Cormorant"],"gull":["Gull"],"flying-gull":["Flying gull","In flight"],"angler":["Angler"],"magnolia":["Magnolia pudding","Dessert"],"ticket":["Plane ticket","Ticket"],"ferry":["Passenger ferry","Ferry"],"swimmer":["Swimmer"],"sandals":["Flip-flops"],"flag":["Turkish flag","Flag"],"nazar":["Nazar amulet"],"cargo":["Cargo ship","Ship"]},
-    "el": {"cormorant":["Κορμοράνος"],"gull":["Γλάρος"],"flying-gull":["Γλάρος σε πτήση","Σε πτήση"],"angler":["Ψαράς"],"magnolia":["Γλυκό μαγκνόλια","Γλυκό"],"ticket":["Αεροπορικό εισιτήριο","Εισιτήριο"],"ferry":["Επιβατικό πλοίο","Πλοίο"],"swimmer":["Κολυμβητής"],"sandals":["Σαγιονάρες"],"flag":["Τουρκική σημαία","Σημαία"],"nazar":["Φυλαχτό για το μάτι"],"cargo":["Φορτηγό πλοίο","Φορτηγό"]},
+    "el": {"cormorant":["Κορμοράνος"],"gull":["Γλάρος"],"flying-gull":["Γλάρος σε πτήση","Σε πτήση"],"angler":["Ψαράς"],"magnolia":["Γλυκό μαγκνόλια","Γλυκό"],"ticket":["Αεροπορικό εισιτήριο","Εισιτήριο"],"ferry":["Επιβατικό πλοίο","Πλοίο"],"swimmer":["Κολυμβητής"],"sandals":["Σαγιονάρες"],"flag":["Τουρκική σημαία","Σημαία"],"nazar":["Φυλαχτό για το μάτι"],"cargo":["Φορτηγό πλοίο","Φορτηγό πλοίο"]},
     "zh": {"cormorant":["鸬鹚"],"gull":["海鸥"],"flying-gull":["飞翔的海鸥","飞翔中"],"angler":["钓鱼人"],"magnolia":["马格诺利亚布丁","甜点"],"ticket":["飞机票","机票"],"ferry":["客运渡轮","渡轮"],"swimmer":["游泳者"],"sandals":["人字拖"],"flag":["土耳其国旗","国旗"],"nazar":["蓝眼睛护身符"],"cargo":["货船","船"]}
   },
   "scenes": {

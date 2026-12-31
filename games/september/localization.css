@@ -1,0 +1,13 @@
+/* Keep the existing scale; allow translated labels and CJK text to wrap. */
+.languages { margin-block: 0 12px; }
+.desk-tools { flex-wrap: wrap; }
+.desk-tools button, .book-tabs button, .file-tabs button { white-space: normal; }
+.applicant-copy, .catalog-case, .choice-text, .review-item { min-width: 0; overflow-wrap: anywhere; }
+.review-item .review-delta { white-space: normal; }
+html[lang="zh"] input, html[lang="zh"] select { font-family: Comfortaa, GamesCJK, sans-serif; }
+@media (max-width: 640px) {
+  .desk-header, .desk-tools { gap: 8px; }
+  .desk-tools { justify-content: center; }
+  dialog .languages { gap: 4px; }
+  dialog .dialog-inner:has(.dialog-close) > .languages { margin-top: 36px; }
+}

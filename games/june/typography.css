@@ -39,3 +39,6 @@ html[lang=tr] .item-content{min-width:0}
 @media(max-width:650px){.toolbar{position:relative}.location{display:block;padding-right:100px;min-height:32px}.location h1{text-align:left;font-size:12px}.toolbar .counter{position:absolute;right:9px;top:10px;margin:0}.toolbar .tools{justify-content:flex-end}.toolbar .hint-button{height:40px;font-size:12px;padding:3px 7px}.toolbar .hint-button span{font-size:17px}.item-count{font-size:10px;padding:0 3px}}
 @media(max-width:800px){.item-card[data-item="flying-gull"] .name{letter-spacing:-.65px}}
 @media(max-width:360px){.toolbar .loupe-tool{gap:3px}.toolbar .hint-button{padding-left:5px;padding-right:5px}.toolbar .tools{gap:5px}}
+/* Translated reference names must remain readable inside their own cards. */
+html:not([lang=ru]) .item-card .item-content{min-width:0}
+html:not([lang=ru]) .item-card .name{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;letter-spacing:normal}

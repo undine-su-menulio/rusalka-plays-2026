@@ -1,6 +1,10 @@
 /* No external libraries. Serve the September folder and open tests/index.html. */
 (async function () {
   'use strict';
+  const values = new Map();
+  const localStorage = {getItem: key => values.get(key) ?? null,
+    setItem: (key, value) => values.set(key, String(value)), removeItem: key => values.delete(key), clear: () => values.clear()};
+  window.SeptemberLegacyStorage = localStorage;
   const key = 'september-right-to-points-v1';
   const original = localStorage.getItem(key);
   const catalogKey = 'september-catalog-progress-v1';
@@ -16,15 +20,16 @@
   document.body.append(frame);
   const saved = () => JSON.parse(localStorage.getItem(key));
   let sequence = 0;
+  const sourceHTML = await (await fetch('../index.html', {cache: 'no-store'})).text();
   async function load(width = 1280, height = 800) {
     frame.width = width;
     frame.height = height;
     await new Promise(resolve => {
-      const query = '?test=' + Date.now() + '-' + ++sequence;
-      frame.onload = () => {
-        if (frame.contentWindow.location.search === query) resolve();
-      };
-      frame.src = '../index.html' + query;
+      sequence++;
+      frame.onload = () => { if (frame.contentWindow.SeptemberI18n) resolve(); };
+      const base = new URL('../index.html', location.href).href;
+      const setup = '<base href="' + base + '"><script>Object.defineProperty(window,"localStorage",{value:parent.SeptemberLegacyStorage});<\/script>';
+      frame.srcdoc = sourceHTML.replace('<head>', '<head>' + setup);
     });
     await frame.contentDocument.fonts.ready;
     return frame.contentDocument;
@@ -297,14 +302,17 @@
       doc.getElementById('catalog-search').value = text;
       doc.getElementById('catalog-search').dispatchEvent(new frame.contentWindow.Event('input'));
     };
+    // Integrated catalog retains filtered-out nodes to preserve focus/listeners.
+    const catalogButtons = () => [...doc.querySelectorAll('.catalog-case')].filter(node => !node.closest('[hidden]'));
+    const marks = () => [...doc.querySelectorAll('.catalog-completed')].filter(node => !node.hidden);
     searchCatalog('БУХГАЛТЕРСКИЙ УЧЕТ');
     searchCatalog('МАРИЯ');
-    check(doc.querySelectorAll('.catalog-case').length === 1 && doc.querySelector('.catalog-case').dataset.caseId === '72', 'Name search finds Maria in data journalism');
+    check(catalogButtons().length === 1 && catalogButtons()[0].dataset.caseId === '72', 'Name search finds Maria in data journalism');
     searchCatalog('евдокия');
-    check(doc.querySelectorAll('.catalog-case').length === 1 && doc.querySelector('.catalog-case').dataset.caseId === '51', 'Name search finds Evdokia');
+    check(catalogButtons().length === 1 && catalogButtons()[0].dataset.caseId === '51', 'Name search finds Evdokia');
     searchCatalog('БУХГАЛТЕРСКИЙ УЧЕТ');
-    check(doc.querySelectorAll('.catalog-case').length === 1 && doc.querySelector('.catalog-case').dataset.caseId === '30', 'Search ignores case and ё/е');
-    doc.querySelector('.catalog-case').click();
+    check(catalogButtons().length === 1 && catalogButtons()[0].dataset.caseId === '30', 'Search ignores case and ё/е');
+    catalogButtons()[0].click();
     check(doc.getElementById('case-title').textContent === 'Диана, 55 лет', 'Catalog opens selected accounting case');
     check(doc.getElementById('day-score').hidden && doc.getElementById('folders').hidden, 'Practice has no day score or progress');
     check(!doc.getElementById('case-catalog').hidden, 'Practice has direct catalog return');
@@ -318,14 +326,14 @@
     check(doc.querySelector('.catalog-case[data-case-id="30"] .catalog-completed')?.textContent === '✓ Решено', 'Solved practice case has a checkmark');
     check(doc.getElementById('catalog-progress').textContent === 'Решено: 1 из 100', 'Catalog shows solved count');
     check(JSON.parse(localStorage.getItem(catalogKey)).completed.includes(30), 'Completion is stored separately from the game');
-    doc.querySelector('.catalog-case').click();
+    catalogButtons()[0].click();
     check(doc.getElementById('result-dialog').open, 'Reopening a practice case retains its chosen argument during the session');
     click(doc, 'result-close'); click(doc, 'case-catalog');
     searchCatalog('журналист');
-    check(doc.querySelector('.catalog-case[data-case-id="1"]') && doc.querySelector('.catalog-case[data-case-id="72"]'), 'Journalism search includes both journalism specialties');
-    check([...doc.querySelectorAll('.catalog-group>summary')].every(node => /журналист/i.test(node.textContent)), 'Search can match a whole direction');
+    check([1, 72].every(id => catalogButtons().some(node => Number(node.dataset.caseId) === id)), 'Journalism search includes both journalism specialties');
+    check([...doc.querySelectorAll('.catalog-group:not([hidden])>summary')].every(node => /журналист/i.test(node.textContent)), 'Search can match a whole direction');
     searchCatalog('нет-такой-специальности');
-    check(!doc.getElementById('catalog-empty').hidden && doc.querySelectorAll('.catalog-case').length === 0, 'Catalog has an empty-search message');
+    check(!doc.getElementById('catalog-empty').hidden && catalogButtons().length === 0, 'Catalog has an empty-search message');
     searchCatalog('');
     for (const width of [320, 1280]) {
       frame.width = width;
@@ -341,24 +349,24 @@
     doc = await load();
     check(JSON.stringify(saved().round) === roundBeforeCatalog, 'Reload during practice restores original game without overwriting progress');
     click(doc, 'catalog-open');
-    check(doc.querySelector('.catalog-case[data-case-id="30"] .catalog-completed'), 'Checkmark survives reload');
+    check(marks().some(node => node.closest('.catalog-case').dataset.caseId === '30'), 'Checkmark survives reload');
     const beforeReset = localStorage.getItem(key);
     click(doc, 'catalog-reset'); click(doc, 'catalog-reset-cancel');
-    check(doc.querySelector('.catalog-case[data-case-id="30"] .catalog-completed'), 'Cancel reset preserves completion');
+    check(marks().some(node => node.closest('.catalog-case').dataset.caseId === '30'), 'Cancel reset preserves completion');
     click(doc, 'catalog-reset'); click(doc, 'catalog-reset-confirm');
-    check(doc.querySelectorAll('.catalog-completed').length === 0 && doc.getElementById('catalog-progress').textContent === 'Решено: 0 из 100', 'Confirmed reset clears all checkmarks');
+    check(marks().length === 0 && doc.getElementById('catalog-progress').textContent === 'Решено: 0 из 100', 'Confirmed reset clears all checkmarks');
     check(localStorage.getItem(key) === beforeReset, 'Catalog reset does not change game save or record');
     doc.querySelector('.catalog-case[data-case-id="30"]').click();
     check(!doc.getElementById('arguments').hidden, 'Reset allows choosing an argument again');
     click(doc, 'case-catalog'); click(doc, 'catalog-menu');
     doc = await load(); click(doc, 'catalog-open');
-    check(doc.querySelectorAll('.catalog-completed').length === 0, 'Reset persists after reload');
+    check(marks().length === 0, 'Reset persists after reload');
     const saveBeforeNext = localStorage.getItem(key);
     const progressBeforeNext = localStorage.getItem(catalogKey);
     searchCatalog('Бухгалтерия и финансы');
-    const orderedIDs = [...doc.querySelectorAll('.catalog-case')].map(node => Number(node.dataset.caseId));
+    const orderedIDs = catalogButtons().map(node => Number(node.dataset.caseId));
     check(orderedIDs.length === 3, 'Filtered subgroup supplies ordered navigation');
-    doc.querySelector('.catalog-case').click();
+    catalogButtons()[0].click();
     click(doc, 'case-next');
     check(doc.getElementById('case-title').textContent === SeptemberCases.find(item => item.id === orderedIDs[1]).title, 'Direct next opens second visible catalog entry');
     check(localStorage.getItem(catalogKey) === progressBeforeNext, 'Skipping without answer does not mark a case solved');
@@ -370,7 +378,7 @@
     doc.querySelector('.choice').click();
     check(doc.getElementById('result-next-case').disabled, 'Last result has disabled next, no wraparound');
     click(doc, 'next');
-    check(!doc.getElementById('catalog').hidden && doc.querySelectorAll('.catalog-case').length === 3, 'Catalog return preserves search');
+    check(!doc.getElementById('catalog').hidden && catalogButtons().length === 3, 'Catalog return preserves search');
     check(localStorage.getItem(key) === saveBeforeNext, 'Next-case navigation leaves game save intact');
     searchCatalog('');
     const fullOrder = [...doc.querySelectorAll('.catalog-case')].map(node => Number(node.dataset.caseId));
@@ -397,8 +405,7 @@
     status.textContent = 'FAILED: ' + error.message;
     print(error.stack);
   } finally {
-    // Leave play before restoring the user's save: hiding the iframe must not
-    // autosave the synthetic test round over it afterwards.
+    // Finish the isolated fixture without a later visibility autosave.
     const doc = frame.contentDocument;
     if (doc?.getElementById('play')?.hidden === false) {
       for (const dialog of doc.querySelectorAll('dialog[open]')) dialog.close();
