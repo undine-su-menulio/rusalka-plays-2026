@@ -1,0 +1,6 @@
+.quote-rights{max-width:900px;margin:16px auto 0;text-align:left;line-height:1.8;overflow-wrap:anywhere}
+.quote-rights summary{cursor:pointer}
+.quote-rights p{margin:10px 0}
+@media(min-width:760px) and (min-height:500px){.quote-rights[open]{max-height:32dvh;overflow-y:auto;padding-right:10px}}
+html[lang="zh"] .radar-art text{font-family:Comfortaa,GamesCJK,sans-serif}
+html[lang="zh"] .chapter,html[lang="zh"] .eyebrow{letter-spacing:.06em}

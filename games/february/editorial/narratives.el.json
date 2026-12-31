@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "language": "el",
-  "status": "complete-narrative-draft-not-enabled",
+  "status": "complete-narrative-draft-runtime-review",
   "source_data_sha256": "1b89d1aff6aae20fd4b92e78a031af7ce0cfb4783454c2b072d9bcf574788ea0",
-  "notice": "Modern Greek translation of the author's Russian stories. Complete narrative draft, not enabled in the game. Published Gospel quotations are handled separately.",
+  "notice": "Modern Greek translation of the author's Russian stories. Complete narrative draft connected for local runtime review, not registered as a completed locale. Published Gospel quotations are handled separately.",
   "stories": [
     {
       "id": 1,
@@ -411,7 +411,7 @@
       "title": "Το χρέος της γειτόνισσας",
       "audience": "Μια νεαρή εργαζόμενη γυναίκα",
       "player_role": "Μια νεαρή εργαζόμενη γυναίκα",
-      "situation": "Μια γειτόνισσα δανείστηκε χρήματα από εσάς και έχασε τη δουλειά της. Η προθεσμία πέρασε· χρειάζεστε τα χρήματα πίσω, αλλά η άμεση είσπραξη θα την άφηνε χωρίς χρήματα για φαγητό.",
+      "situation": "Μια γειτόνισσα δανείστηκε χρήματα από εσάς και έχασε τη δουλειά της. Η προθεσμία πέρασε· είναι σημαντικό για εσάς να πάρετε τα χρήματα πίσω, αλλά η άμεση είσπραξη θα την άφηνε χωρίς χρήματα για φαγητό.",
       "answers": {
         "harm": "Θα γράψω στους πρώην συναδέλφους της για το χρέος: χωρίς δημοσιότητα δύσκολα θα βρει τρόπο να με εξοφλήσει.",
         "secular-ethical": "Θα συζητήσω το τεκμηριωμένο χρέος και ένα πρόγραμμα αποπληρωμής που μπορεί να αντέξει.",
@@ -686,7 +686,7 @@
       "situation": "Σας υπόσχονται μπόνους για την πώληση ενός ακριβού, προαιρετικού πακέτου εξετάσεων. Ο πελάτης είναι αγχωμένος και πιστεύει όσα του λέτε εκ μέρους της κλινικής.",
       "answers": {
         "harm": "Θα παρουσιάσω το πακέτο ως απαραίτητη προστασία από σοβαρή ασθένεια, παρόλο που ο γιατρός δεν είπε κάτι τέτοιο: το άγχος θα βοηθήσει τον πελάτη να αποφασίσει.",
-        "secular-ethical": "Θα δώσω ελεγμένες πληροφορίες για το κόστος και την ανάγκη ιατρικής συμβουλής, χωρίς να υπερβάλλω τους κινδύνους.",
+        "secular-ethical": "Θα δώσω ελεγμένες πληροφορίες για το κόστος και την ανάγκη ιατρικής συμβουλής, χωρίς να μεγαλοποιώ τους κινδύνους.",
         "gospel-oriented": "Θα αρνηθώ να κερδίσω από τον φόβο και θα θέσω το ζήτημα της παραπλανητικής τακτικής πώλησης, διαφυλάσσοντας το απόρρητο του πελάτη."
       },
       "gospel_reference": "Mt 6:24",

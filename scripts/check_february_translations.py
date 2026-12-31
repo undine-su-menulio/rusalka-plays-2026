@@ -42,7 +42,7 @@ def placeholders(text):
 def validate_interface(data, language, sources):
     assert set(data) == {'schema_version', 'language', 'status', 'dictionary'}
     assert data['schema_version'] == 1 and data['language'] == language
-    assert data['status'] == 'complete-interface-draft-not-enabled'
+    assert data['status'] in {'complete-interface-draft-not-enabled', 'complete-interface-draft-runtime-review'}
     dictionary = data['dictionary']
     assert isinstance(dictionary, dict), f'{language}: interface dictionary must be an object'
     missing = set(sources) - set(dictionary)
@@ -102,7 +102,7 @@ def main(require_complete=False):
         if not done:
             assert data['status'] == 'partial-editorial-draft-not-enabled'
         else:
-            assert data['status'] == 'complete-narrative-draft-not-enabled'
+            assert data['status'] in {'complete-narrative-draft-not-enabled', 'complete-narrative-draft-runtime-review'}
         print(f"PASS: {language}, {len(ids)}/{len(cards)} structured story drafts; IDs, answer kinds and references preserved")
     locales = json.loads((ROOT / 'game-locales.json').read_text(encoding='utf-8'))
     if not complete:

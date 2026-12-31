@@ -1,7 +1,7 @@
 (async () => {
   const frame=document.getElementById('game'),log=document.getElementById('log');
   const months=['january','february','march','april','may','june','july','august','september','october','november','december'];
-  const translated=['march','april','may','june','july','october','november','december'];
+  const translated=['february','march','april','may','june','july','october','november','december'];
   let checks=0;
   const check=(value,message)=>{checks++;if(!value)throw new Error(message);};
   try {

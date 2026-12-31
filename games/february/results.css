@@ -1,5 +1,9 @@
 .reflection .gospel-context { font-size: 14px; line-height: 1.65; color: #566059; margin: 8px 0 12px; }
 .gospel-context::before { content: 'Контекст. '; font-weight: 700; }
+html[lang="en"] .gospel-context::before { content: 'Context. '; }
+html[lang="el"] .gospel-context::before { content: 'Πλαίσιο. '; }
+html[lang="tr"] .gospel-context::before { content: 'Bağlam. '; }
+html[lang="zh"] .gospel-context::before { content: '背景。'; }
 
 /* Only the final report uses document scrolling. Story reading stays viewport-fit. */
 .showing-results .shell { height: auto; min-height: 100dvh; display: block; }

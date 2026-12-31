@@ -1,4 +1,5 @@
 {
+  "february": ["ru", "en", "el", "tr", "zh"],
   "march": ["ru", "tr", "en", "el", "zh"],
   "april": ["ru", "zh", "en", "el", "tr"],
   "may": ["ru", "el", "en", "tr", "zh"],

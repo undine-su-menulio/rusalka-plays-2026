@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "language": "en",
-  "status": "complete-narrative-draft-not-enabled",
+  "status": "complete-narrative-draft-runtime-review",
   "source_data_sha256": "1b89d1aff6aae20fd4b92e78a031af7ce0cfb4783454c2b072d9bcf574788ea0",
-  "notice": "Translated for the game from the author's Russian stories. Complete narrative draft, not yet enabled in the game; published Gospel quotation texts are handled separately.",
+  "notice": "Translated for the game from the author's Russian stories. Complete narrative draft connected for local runtime review, not registered as a completed locale; published Gospel quotation texts are handled separately.",
   "stories": [
     {
       "id": 1,
@@ -59,7 +59,7 @@
       "title": "A donation from the children's money",
       "audience": "A father on a low income",
       "player_role": "A father on a low income",
-      "situation": "You promised a large donation, but your family has faced unexpected medical expenses. Keeping your promise now would mean going without things your children need.",
+      "situation": "You promised a large donation, but your family has faced unexpected medical expenses. Keeping your promise now would mean depriving your children of essentials.",
       "answers": {
         "harm": "I will give the full amount I promised: commitments to God cannot be revised because of family expenses.",
         "secular-ethical": "I will explain the circumstances and ask to postpone the donation until there is money left after meeting my family's expenses.",
@@ -411,7 +411,7 @@
       "title": "A neighbour's debt",
       "audience": "A young working woman",
       "player_role": "A young working woman",
-      "situation": "A female neighbour borrowed money from you and then lost her job. Repayment is overdue; you need the money back, but collecting it immediately would leave her unable to afford food.",
+      "situation": "A female neighbour borrowed money from you and then lost her job. Repayment is overdue; getting the money back matters to you, but collecting it immediately would leave her unable to afford food.",
       "answers": {
         "harm": "I will tell her former colleagues about the debt: without publicity, she is unlikely to find a way to repay me.",
         "secular-ethical": "I will discuss the documented debt and an affordable repayment schedule.",
@@ -911,7 +911,7 @@
       "answers": {
         "harm": "I will describe my success as entirely the result of my own efforts: plenty of people received help at the beginning.",
         "secular-ethical": "In my public account, I will acknowledge my mentor's contribution and explain specifically how she helped. I will describe my own work without exaggeration too.",
-        "gospel-oriented": "I will not conceal her help in my public account, and I will thank her personally. I will suggest supporting someone who is starting out together, without making it an advertisement for my own gratitude."
+        "gospel-oriented": "I will not conceal her help in my public account, and I will thank her personally. I will suggest that she and I support someone who is starting out, without making it an advertisement for my own gratitude."
       },
       "gospel_reference": "Lk 17:15-16",
       "gospel_context": "Jesus has healed ten people with leprosy. One of them, a Samaritan, returns to thank him; he is the person referred to at the beginning of the passage.",
@@ -1327,7 +1327,7 @@
       "answers": {
         "harm": "I will call the fundraiser a thief in the local chat even though I have no evidence: it is better for others not to take the risk.",
         "secular-ethical": "I will refuse to transfer money under pressure and, if I wish, choose a verified organisation later.",
-        "gospel-oriented": "I will refuse the transfer and keep my fare home. If I want to help, I will later offer an affordable amount of time to a trusted organisation rather than give money under pressure from a stranger."
+        "gospel-oriented": "I will refuse the transfer and keep my fare home. If I want to help, I will later offer as much time as I can manage to a trusted organisation rather than give money under pressure from a stranger."
       },
       "gospel_reference": "Mt 10:16",
       "gospel_context": "Sending the disciples out to preach, Jesus warns them of hostility and danger. The call to innocence appears alongside a call to caution.",

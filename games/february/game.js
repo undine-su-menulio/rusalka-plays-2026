@@ -3,7 +3,9 @@
   const $ = id => document.getElementById(id);
   const engine = window.FebruaryEngine;
   const data = window.FEBRUARY_DATA;
-  const { format, set: setText } = window.FebruaryText;
+  const locale = window.FebruaryI18n;
+  const t = locale.t;
+  const { set: setText } = window.FebruaryText;
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const storage = {
     get(key, fallback) { try { return JSON.parse(localStorage.getItem(`february-${key}`)) ?? fallback; } catch { return fallback; } },
@@ -29,15 +31,15 @@
   let fitting = false;
   const weather = new window.FebruaryAtmosphere($('effects'));
 
-  function announce(text) { $('announcement').textContent = text; }
+  function announce(text) { $('announcement').textContent = t(text); }
   function motionEnabled() { return motionPreference && !reducedMotion.matches; }
   function syncMotion() {
     const enabled = motionEnabled();
     $('game-shell').classList.toggle('motion-off', !enabled);
-    $('motion-toggle').textContent = `Анимация: ${enabled ? 'вкл.' : 'выкл.'}`;
+    $('motion-toggle').textContent = t('Анимация: {state}', { state: t(enabled ? 'вкл.' : 'выкл.') });
     $('motion-toggle').setAttribute('aria-pressed', String(!enabled));
     $('motion-toggle').disabled = reducedMotion.matches;
-    $('motion-toggle').title = reducedMotion.matches ? 'Учитывается настройка уменьшения движения на устройстве' : 'Включить или выключить эффекты';
+    $('motion-toggle').title = t(reducedMotion.matches ? 'Учитывается настройка уменьшения движения на устройстве' : 'Включить или выключить эффекты');
     for (const element of document.querySelectorAll('.candle-light')) {
       element.style.animationPlayState = paused || document.hidden ? 'paused' : 'running';
     }
@@ -58,8 +60,8 @@
     ][answers.length];
     setText($('scene-caption'), caption);
     setText($('climate-status'), caption);
-    $('scene').setAttribute('aria-label', !answers.length ? 'Персонаж стоит в белом пространстве' :
-      `Вокруг персонажа постепенно проявляется интерьер. ${caption}.`);
+    $('scene').setAttribute('aria-label', !answers.length ? t('Персонаж стоит в белом пространстве') :
+      t('Вокруг персонажа постепенно проявляется интерьер. {caption}.', { caption: t(caption) }));
     weather.setTarget({ warm: progress });
     syncMotion();
   }
@@ -75,7 +77,7 @@
   }
 
   function updateProgress() {
-    setText($('progress-label'), state === 'finish' ? 'ПЯТЬ ИСТОРИЙ ПОЗАДИ' : `ИСТОРИЯ ${index + 1} ИЗ 5`);
+    setText($('progress-label'), state === 'finish' ? 'ПЯТЬ ИСТОРИЙ ПОЗАДИ' : t('ИСТОРИЯ {number} ИЗ 5', { number: index + 1 }));
     [...$('progress-dots').children].forEach((dot, position) => {
       dot.classList.toggle('done', position < answers.length);
       dot.classList.toggle('current', state !== 'finish' && position === index);
@@ -94,7 +96,7 @@
   function showQuestionPart(part) {
     readingPart = part;
     $('game-shell').classList.toggle('choosing-answers', part === 'answers');
-    $('game-shell').classList.remove('wide-reading', 'dense-spacing');
+    $('game-shell').classList.remove('wide-reading', 'dense-spacing', 'full-reading', 'flow-reading');
     $('story').hidden = false;
     $('story').classList.toggle('compact-story', part === 'answers');
     $('read-answers').hidden = part !== 'story';
@@ -102,6 +104,10 @@
     $('decision-deck').hidden = part === 'story';
     if (desktopLayout() && part !== 'together' && !readingFits()) $('game-shell').classList.add('wide-reading');
     if (desktopLayout() && part !== 'together' && !readingFits()) $('game-shell').classList.add('dense-spacing');
+    if (desktopLayout() && part !== 'together' && !readingFits()) $('game-shell').classList.add('full-reading');
+    // Very short windows or exceptional translations keep readable type and
+    // use normal page scrolling rather than clipping or nested scroll panes.
+    if (desktopLayout() && part !== 'together' && !readingFits()) $('game-shell').classList.add('flow-reading');
   }
 
   function fitQuestion(preferredPart = 'story') {
@@ -111,7 +117,7 @@
   }
 
   function paintReflection(page, position, count) {
-    const card = round[index];
+    const card = locale.card(round[index]);
     const full = page.type === 'full';
     $('chosen-answer').hidden = !full;
     $('gospel-block').hidden = !full && page.type !== 'quote';
@@ -124,37 +130,37 @@
     $('reflection-page').textContent = count > 1 ? `${position + 1} / ${count}` : '';
     $('reflection-back').disabled = position === 0;
     $('reflection-back').classList.toggle('reflection-back-hidden', position === 0);
-    $('next').textContent = position < count - 1 ? 'Продолжить →' :
-      index === engine.TOTAL - 1 ? 'Завершить пять историй →' : 'Следующая история →';
+    $('next').textContent = t(position < count - 1 ? 'Продолжить →' :
+      index === engine.TOTAL - 1 ? 'Завершить пять историй →' : 'Следующая история →');
   }
 
   function fitReflection() {
     if (state !== 'reflection') return;
     const oldPage = reflectionPage;
-    const card = round[index];
+    const card = locale.card(round[index]);
     reflectionPages = [{ type: 'full' }];
     paintReflection(reflectionPages[0], 0, 1);
     if (desktopLayout() && !readingFits()) {
       reflectionPages = [];
       for (const [type, text] of [['context', card.gospel.context], ['quote', card.gospel.text], ['comment', card.comment]]) {
         // Keep nonbreaking word groups together even across reflection pages.
-        const words = format(text).split(' ');
+        const { units: words, separator } = window.FebruaryText.segments(text);
         let start = 0;
         while (start < words.length) {
           let low = start + 1, high = words.length, best = start + 1;
           while (low <= high) {
             const end = Math.floor((low + high) / 2);
-            paintReflection({ type, text: words.slice(start, end).join(' ') }, 1, 9);
+            paintReflection({ type, text: words.slice(start, end).join(separator) }, 1, 9);
             if (readingFits()) { best = end; low = end + 1; }
             else high = end - 1;
           }
           // Prefer sentence/clause boundaries without changing any quoted words.
           if (best < words.length) {
             for (let end = best; end > start + (best - start) * .65; end--) {
-              if (/[.,;?!]$/.test(words[end - 1])) { best = end; break; }
+              if (/[.,;?!。；，？！][”’」』）]*$/u.test(words[end - 1])) { best = end; break; }
             }
           }
-          reflectionPages.push({ type, text: words.slice(start, best).join(' ') });
+          reflectionPages.push({ type, text: words.slice(start, best).join(separator) });
           start = best;
         }
       }
@@ -171,6 +177,16 @@
     fitting = false;
   }
 
+  function paintStory() {
+    const card = locale.card(round[index]);
+    const playerRole = card.player_role || card.audience;
+    setText($('role'), playerRole);
+    setText($('story-title'), card.title);
+    setText($('situation'), card.situation);
+    $('character').alt = playerRole;
+    return card;
+  }
+
   function renderCard() {
     state = 'question';
     document.body.classList.remove('showing-results');
@@ -178,19 +194,15 @@
     // consumed, and skipping cannot invalidate a preselected future story.
     if (!round[index]) round[index] = engine.nextCard(data.cards, seen, [...round, ...skipped.map(id => data.cards.find(card => card.id === id))]);
     const card = round[index];
-    const playerRole = card.player_role || card.audience;
     remember(card);
     $('story').hidden = false;
     $('reflection').hidden = true;
     $('finish-panel').hidden = true;
     $('decision-deck').hidden = false;
     $('game-shell').classList.remove('finish-atmosphere');
-    setText($('role'), playerRole);
-    setText($('story-title'), card.title);
-    setText($('situation'), card.situation);
+    paintStory();
     const sprite = data.sprites[card.character_id];
     $('character').src = sprite.src;
-    $('character').alt = playerRole;
     $('character').width = sprite.width;
     $('character').height = sprite.height;
     options = engine.shuffle(card.answers);
@@ -202,7 +214,7 @@
       key.setAttribute('aria-hidden', 'true');
       key.textContent = position + 1;
       const text = document.createElement('span');
-      setText(text, answer.text);
+       setText(text, locale.answer(card, answer.kind));
       button.append(key, text);
       button.addEventListener('click', () => choose(position));
       return button;
@@ -212,7 +224,9 @@
     updateAtmosphere();
     fitQuestion();
     focusOn('role');
-    announce(`История ${index + 1} из 5. Вы в этой истории: ${playerRole}. ${card.title}.`);
+    const display = locale.card(card);
+    announce(t('История {number} из 5. Вы в этой истории: {role}. {title}.',
+      { number: index + 1, role: display.player_role || display.audience, title: display.title }));
   }
 
   function start() {
@@ -236,18 +250,19 @@
     // Lock synchronously before any DOM work: double clicks can never score twice.
     state = 'reflection';
     reflectionPage = 0;
-    $('game-shell').classList.remove('wide-reading', 'dense-spacing', 'choosing-answers');
+    $('game-shell').classList.remove('wide-reading', 'dense-spacing', 'choosing-answers', 'full-reading', 'flow-reading');
     $('story').hidden = desktopLayout();
     const card = round[index];
     answers.push({ id: card.id, kind: answer.kind, text: answer.text });
     for (const button of $('answers').children) button.disabled = true;
     $('decision-deck').hidden = true;
     $('reflection').hidden = false;
-    setText($('chosen-answer'), `Ваш выбор: ${answer.text}`);
-    setText($('gospel-text'), card.gospel.text);
-    setText($('gospel-reference'), card.gospel.label);
-    setText($('comment'), card.comment);
-    $('next').textContent = index === engine.TOTAL - 1 ? 'Завершить пять историй →' : 'Следующая история →';
+    setText($('chosen-answer'), t('Ваш выбор: {answer}', { answer: locale.answer(card, answer.kind) }));
+    const display = locale.card(card);
+    setText($('gospel-text'), display.gospel.text);
+    setText($('gospel-reference'), display.gospel.label);
+    setText($('comment'), display.comment);
+    $('next').textContent = t(index === engine.TOTAL - 1 ? 'Завершить пять историй →' : 'Следующая история →');
     updateProgress();
     updateAtmosphere();
     fitReflection();
@@ -282,7 +297,7 @@
     renderCard();
   }
 
-  function finish() {
+  function finish(preserveView = false) {
     state = 'finish';
     $('story').hidden = true;
     $('reflection').hidden = true;
@@ -292,17 +307,20 @@
     setText($('finish-title'), 'Что для вас значимо');
     setText($('finish-text'), 'Чем дальше от центра, тем чаще эта ценность проявлялась в ваших ответах.');
     $('arrival-image').src = interior.src;
-    $('arrival-image').alt = interior.alt;
+    $('arrival-image').alt = t(interior.alt);
     setText($('arrival-title'), interior.title);
     setText($('arrival-welcome'), interior.welcome);
     window.FebruaryResults.render(answers, round, interior);
     $('game-shell').classList.add('finish-atmosphere');
-    $('game-shell').classList.remove('wide-reading', 'dense-spacing', 'choosing-answers');
+    $('game-shell').classList.remove('wide-reading', 'dense-spacing', 'choosing-answers', 'full-reading', 'flow-reading');
     updateProgress();
     updateAtmosphere();
-    focusOn('arrival-title', false);
-    $('finish-panel').scrollIntoView({ block: 'start', behavior: 'instant' });
-    announce(`${interior.title} ${interior.welcome} Ниже — две диаграммы решений и скачивание картинки.`);
+    if (!preserveView) {
+      focusOn('arrival-title', false);
+      $('finish-panel').scrollIntoView({ block: 'start', behavior: 'instant' });
+      announce(t('{title} {welcome} Ниже — две диаграммы решений и скачивание картинки.',
+        { title: t(interior.title), welcome: t(interior.welcome) }));
+    }
   }
 
   function setPaused(value) {
@@ -325,7 +343,7 @@
     $('welcome-screen').hidden = false;
     $('play-screen').hidden = true;
     $('game-shell').classList.remove('finish-atmosphere');
-    $('game-shell').classList.remove('wide-reading', 'dense-spacing', 'choosing-answers');
+    $('game-shell').classList.remove('wide-reading', 'dense-spacing', 'choosing-answers', 'full-reading', 'flow-reading');
     updateAtmosphere();
     focusOn('start');
   }
@@ -333,7 +351,7 @@
   async function load() {
     const generation = ++loadGeneration;
     $('start').disabled = true;
-    $('start').textContent = 'Готовим истории…';
+    setText($('start'), 'Готовим истории…');
     $('load-error').hidden = true;
     $('retry').hidden = true;
     try {
@@ -358,9 +376,38 @@
       setText($('load-error'), 'Не удалось загрузить материалы. Проверьте, что папка assets находится рядом с index.html, и попробуйте ещё раз.');
       $('load-error').hidden = false;
       $('retry').hidden = false;
-      $('start').textContent = 'Материалы пока недоступны';
+      setText($('start'), 'Материалы пока недоступны');
     }
   }
+
+  window.addEventListener('february-language-change', () => {
+    // Repaint only: no selection, shuffle, scoring, remembering or navigation.
+    if (state === 'question' || state === 'reflection') {
+      paintStory();
+      [...$('answers').children].forEach((button, position) =>
+        setText(button.querySelector('span'), locale.answer(round[index], options[position].kind)));
+      if (state === 'reflection') {
+        const chosen = answers[answers.length - 1];
+        setText($('chosen-answer'), t('Ваш выбор: {answer}', { answer: locale.answer(round[index], chosen.kind) }));
+        fitReflection();
+      } else fitQuestion(readingPart);
+    } else if (state === 'finish') finish(true);
+    else {
+      setText($('start'), !$('retry').hidden ? 'Материалы пока недоступны' : $('start').disabled ? 'Готовим истории…' : 'К первой истории →');
+      if (!$('load-error').hidden) setText($('load-error'), 'Не удалось загрузить материалы. Проверьте, что папка assets находится рядом с index.html, и попробуйте ещё раз.');
+    }
+    updateProgress();
+    updateAtmosphere();
+    if (state === 'question') {
+      const display = locale.card(round[index]);
+      announce(t('История {number} из 5. Вы в этой истории: {role}. {title}.',
+        { number: index + 1, role: display.player_role || display.audience, title: display.title }));
+    } else if (state === 'reflection') announce('Выбор сделан. Прочитайте слова для размышления и продолжите, когда будете готовы.');
+    else if (state === 'finish') announce(t('{title} {welcome} Ниже — две диаграммы решений и скачивание картинки.',
+      { title: t(interior.title), welcome: t(interior.welcome) }));
+    else announce('');
+    document.fonts.ready.then(refit);
+  });
 
   $('start').addEventListener('click', start);
   $('retry').addEventListener('click', load);

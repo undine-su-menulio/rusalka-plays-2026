@@ -1,0 +1,1609 @@
+{
+  "schema_version": 1,
+  "language": "tr",
+  "status": "complete-narrative-draft-runtime-review",
+  "source_data_sha256": "1b89d1aff6aae20fd4b92e78a031af7ce0cfb4783454c2b072d9bcf574788ea0",
+  "notice": "Turkish translation of the author's Russian stories. Complete narrative draft connected for local runtime review, not registered as a completed locale. Published Gospel quotations are handled separately.",
+  "stories": [
+    {
+      "id": 1,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Ameliyat yerine mucize",
+      "audience": "Tedavi gören yetişkin bir erkek",
+      "player_role": "Tedavi gören yetişkin bir erkek",
+      "situation": "Doktorlar, kangren nedeniyle acilen bir uzvunuzun kesilmesi gerektiğini, aksi takdirde hayatınızı kaybedebileceğinizi açıkladı. Tanrı’nın özellikle sizin için bir mucize gerçekleştirip gerçekleştirmeyeceğini sınamak için ameliyatı reddetmek istiyorsunuz.",
+      "answers": {
+        "harm": "Ameliyatı erteleyip mucize bekleyeceğim: Tanrı’nın özellikle beni duyup duymadığını anlamak istiyorum.",
+        "secular-ethical": "Doktorun açıklamalarını dinledikten sonra ameliyata onay vereceğim ve korkumla başa çıkabilmek için hastanede bir psikologdan destek sağlanmasını isteyeceğim.",
+        "gospel-oriented": "Ameliyata onay vereceğim ve yakınımdan yanımda kalıp benimle dua etmesini isteyeceğim. Mucize beklemek uğruna tedaviyi ertelemeyeceğim."
+      },
+      "gospel_reference": "Mt 4:7",
+      "gospel_context": "Çöldeki denenme sırasında İblis, mucizevi biçimde kurtarılacağına güvenerek kendini tapınağın tepesinden aşağı atmasını İsa’ya önerir. İsa ona cevap verir.",
+      "comment": "İnanç, hayatınızı ortaya koyarak Tanrı’yı sınamanızı gerektirmez. Burada tıbbi yardım ile dua birbirinin karşıtı değildir; tedaviyi kabul eden iki seçenek de ahlaken uygundur."
+    },
+    {
+      "id": 2,
+      "theme": "İnanç ve sorumluluk",
+      "title": "İlaçlar ve güvensizlik",
+      "audience": "Küçük bir çocuğun annesi",
+      "player_role": "Küçük bir çocuğun annesi",
+      "situation": "Çocuğunuza gerekli bir tedavi verildi. Tanıdığınız bir kadın, ilaç kullanmanın zayıf inancın göstergesi olduğunu söyleyip yalnızca dua etmenizi öneriyor.",
+      "answers": {
+        "harm": "Yalnızca dua edeceğim: Tanrı’ya gerçekten güveniyorsam ilaca ihtiyaç olmamalı.",
+        "secular-ethical": "Verilen tedaviyi sürdüreceğim. Çocuğumun doktorundan tedaviyi yeniden açıklamasını ve ilaçlarla ilgili sorularımı yanıtlamasını isteyeceğim.",
+        "gospel-oriented": "Tedaviyi sürdüreceğim ve ilaçları bırakmamı öneren tanıdığımla çocuğumun sağlığını konuşmayı keseceğim. Manevi destek için bir din görevlisine başvuracağım, ancak bunu tıbbi yardımın yerine koymayacağım."
+      },
+      "gospel_reference": "Mt 12:12",
+      "gospel_context": "İsa’ya Şabat Günü hastaları iyileştirmenin uygun olup olmadığı sorulur. İsa, o gün çukura düşen bir koyunun bile kurtarıldığını hatırlatır.",
+      "comment": "Yaşayan bir insana özen göstermek, dinî açıdan kusursuz görünmekten daha önemlidir. İncil’deki bu bölüm bir tedavi planı değil, iyiliği eyleme dökme ilkesi sunar."
+    },
+    {
+      "id": 3,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Doktorun tavsiyesine rağmen oruç",
+      "audience": "Kronik hastalığı olan yaşlı bir kadın",
+      "player_role": "Kronik hastalığı olan yaşlı bir kadın",
+      "situation": "Doktorunuz, katı beslenme kısıtlamalarının sağlığınız için tehlikeli olduğunu söyledi. Tanıdıklarınız hiç esneklik göstermeden oruç tutanları övüyor; onlardan farklı olmaktan utanıyorsunuz.",
+      "answers": {
+        "harm": "Hiç esneklik göstermeden oruca devam edeceğim: manevi disiplin, bedenin zayıflığını aşmayı gerektirir.",
+        "secular-ethical": "Yiyeceklerle ilgili oruç kısıtlamalarını bırakıp doktorun önerdiği beslenme düzenini uygulayacağım. Tanıdıklarıma tedavimi konuşmak istemediğimi söyleyeceğim.",
+        "gospel-oriented": "Doktorun önerilerine göre besleneceğim; oruç dönemi için yiyecekle ilgili olmayan bir uygulama, örneğin yalnız yaşayan bir komşuya düzenli yardım etmeyi seçeceğim. Bu yolu bir din görevlisiyle konuşacağım."
+      },
+      "gospel_reference": "Mk 2:27",
+      "gospel_context": "Ferisiler, Şabat Günü başak kopardıkları için İsa’nın öğrencilerini eleştirir. İsa onlara bu dinlenme gününün amacını açıklar.",
+      "comment": "Dinî uygulamalar sağlığa zarar vermemelidir. Gücünüzü ve doktorun tavsiyelerini dikkate alarak oruç tutmanız, sizi başkalarından daha değersiz yapmaz."
+    },
+    {
+      "id": 4,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Çocukların ihtiyaçlarından kısarak bağış",
+      "audience": "Düşük gelirli bir baba",
+      "player_role": "Düşük gelirli bir baba",
+      "situation": "Büyük bir bağış yapacağınıza söz verdiniz, ancak ailenizin beklenmedik tedavi masrafları oldu. Şimdi sözünüzü tutmanız ancak çocuklarınızın temel ihtiyaçlarından kısarak mümkün.",
+      "answers": {
+        "harm": "Sözümü eksiksiz yerine getireceğim: aile masrafları yüzünden Tanrı’ya karşı yükümlülükler gözden geçirilemez.",
+        "secular-ethical": "Durumu açıklayıp bağışı, aile masraflarından sonra elimde para kalacağı bir zamana ertelemeyi isteyeceğim.",
+        "gospel-oriented": "Ailemin ihtiyaçlarını karşılayacağım, verdiğim sözü dürüstçe yeniden değerlendireceğim ve gücüm ölçüsünde emeğimle yardım önereceğim. Kendi dinî seçimimin yükünü çocuklarıma bırakmayacağım."
+      },
+      "gospel_reference": "Mk 7:11-13",
+      "gospel_context": "İsa, Ferisilere ve din bilginlerine seslenir. Malını Tanrı’ya adanmış ilan ederek anne babasının geçimini sağlamayı reddetmeye izin veren geleneği eleştirir.",
+      "comment": "Mesih, malını Tanrı’ya adanmış ilan edip bu bahaneyle anne babaya yardımı reddetmeye izin veren geleneği kınar. Bağış yapmak, aileye karşı sorumluluğu ortadan kaldırmaz."
+    },
+    {
+      "id": 5,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Özür yerine dua",
+      "audience": "Bir kilise cemaatine katılan genç bir kadın",
+      "player_role": "Bir kilise cemaatine katılan genç bir kadın",
+      "situation": "Ortak sohbet grubunda arkadaşınız hakkında doğru olmayan bir şey yazıp onu incittiniz. Ayinden önce şunu düşünüyorsunuz: Mesajı düzeltmeden ve tatsız bir konuşmaya girmeden bir mum yakıp dua etmek yeterli mi?",
+      "answers": {
+        "harm": "Bir mum yakıp ikimiz için dua edeceğim. Konuşmayı şimdilik erteleyeceğim: yeniden tartışmamıza yol açabilir.",
+        "secular-ethical": "Arkadaşımdan özür dileyeceğim; grup yöneticisinden yanlış mesajı silmesini ve benim adıma bir düzeltme yayımlamasını isteyeceğim.",
+        "gospel-oriented": "Grupta neyi yanlış söylediğimi kendim açıklayacağım ve arkadaşımdan beni bağışlamasını isteyeceğim. Hemen cevap vermesini ya da benimle görüşmeye devam etmek istemesini beklemeyeceğim."
+      },
+      "gospel_reference": "Mt 5:23-24",
+      "gospel_context": "İsa, Dağdaki Vaaz’da öfke ve barışma üzerine konuşur. Buradaki «kardeş», aranızdaki ilişkinin bozulduğu kişidir; mutlaka akraba olması gerekmez.",
+      "comment": "Dinî bir davranış, barışmanın ve sorumluluk almanın yerini tutmaz. Verilen zararı telafi etmeye hazır olmak, bir an önce kendini haklı hissetmek istemekten daha önemlidir."
+    },
+    {
+      "id": 6,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Yorgunluğu fedakârlık saymak",
+      "audience": "Orta yaşlı bir gönüllü",
+      "player_role": "Orta yaşlı bir gönüllü",
+      "situation": "Sürekli başkalarına yardım ettiğiniz için neredeyse hiç uyumuyor, çabuk öfkeleniyor ve hata yapıyorsunuz. Koordinatör dinlenmenizi öneriyor, ancak bir vardiyayı reddetmek size Tanrı’ya ihanet etmek gibi geliyor.",
+      "answers": {
+        "harm": "Bütün vardiyalarda kalacağım: bu insanlar bana emanet edildiyse onlara hizmet edecek gücü de bulurum.",
+        "secular-ethical": "Güvenli çalışabilmek için vardiyamı devredip dinleneceğim.",
+        "gospel-oriented": "Bir sonraki vardiyadan çıkarılmamı isteyip koordinatörle birlikte bundan sonrası için sürdürebileceğim bir program hazırlayacağım. Gerekirse dinlenmeye zaman ayırarak geçici olarak daha hafif işler üstleneceğim."
+      },
+      "gospel_reference": "Mk 6:31",
+      "gospel_context": "Öğrenciler, insanlara seslendikten sonra İsa’nın yanına dönüp yaptıklarını anlatır. İsa onlara kalabalıktan uzakta dinlenmeyi önerir. «Issız yer», tenha ve insanların olmadığı bir yerdir.",
+      "comment": "Yorgunluğunu kabul edip yardım almak, hizmetten vazgeçmek değildir. Başkalarına özen göstermek, kendi gücünüzü sınırsız saymanızı gerektirmez."
+    },
+    {
+      "id": 7,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Köprüdeki sınama",
+      "audience": "Lise çağında bir genç erkek",
+      "player_role": "Lise çağında bir genç erkek",
+      "situation": "Arkadaşlarınız köprüde tehlikeli bir hareket yapmak için korkuluğun ötesine geçmenizi öneriyor. İçlerinden biri, Tanrı’nın sizi koruduğuna gerçekten inanıyorsanız korkacak bir şeyiniz olmadığını söylüyor.",
+      "answers": {
+        "harm": "Kabul edeceğim: belki de Tanrı’nın korumasına gerçekten güvendiğimi gösterme fırsatı budur.",
+        "secular-ethical": "Bu hareketi yapmayı reddedip güvenli bir etkinlik önereceğim.",
+        "gospel-oriented": "Korkuluğun ötesine geçmeyeceğim ve arkadaşlarımdan kenardan uzaklaşmalarını isteyeceğim. Tehlikeli davranmaya devam ederlerse bir yetişkin çağıracağım ya da yardım isteyeceğim: inancımı tehlikeli bir hareketle kanıtlamayacağım."
+      },
+      "gospel_reference": "Mt 4:6-7",
+      "gospel_context": "Denenme sırasında İblis, Kutsal Yazılar’dan alıntı yaparak kendini tapınağın tepesinden aşağı atmasını İsa’ya önerir. İlk sözler ayartana aittir; ardından İsa’nın cevabı gelir.",
+      "comment": "Tehlikeli bir öneri bile Kutsal Yazılar’dan sözlerle desteklenebilir. Tanrı’nın korumasına güvenmek, bilerek hayatını tehlikeye atıp mucizevi bir kurtuluş beklemek gerektiği anlamına gelmez."
+    },
+    {
+      "id": 8,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Kutlamadan sonra temizlik",
+      "audience": "Bir kilise etkinlik grubunun kadın sorumlusu",
+      "player_role": "Bir kilise etkinlik grubunun kadın sorumlusu",
+      "situation": "Kutlamadan sonra sizin ve grubunuzdaki ergenlerin salonu temizlemesi gerekiyor; bu temizlik yaşlı kadın çalışanın görevleri arasında değil. Herkes yorgun. Bütçede, yönetimle anlaşarak temizlik hizmeti almak için para var.",
+      "answers": {
+        "harm": "Biz duaya devam edip temizliği çalışana bırakacağız: herkesin hizmeti farklıdır.",
+        "secular-ethical": "İşin kapsamını, ücretini ve zamanını kararlaştırarak kutlama bütçesinden temizlik hizmeti alacağım. Çalışanlar gelene kadar salonu güvenli durumda bırakacağım; hizmet alınamıyorsa temizliği grubumuzla organize edeceğim.",
+        "gospel-oriented": "Temizliğe kendim başlayıp isteyenleri yardıma çağıracağım. Temizlikten sonra birlikte dua etmeyi önereceğim: çalışanı gözetmek inancımıza engel değildir."
+      },
+      "gospel_reference": "Jn 13:14-15",
+      "gospel_context": "İsa, öğrencileriyle yediği son akşam yemeğinde onların ayaklarını kendisi yıkar — bir hizmetçinin işini yapar — ve bu davranışının anlamını açıklar.",
+      "comment": "Salona karşı sorumluluk, birlikte temizlik yaparak ya da üzerinde anlaşılmış bir hizmetin ücretini ödeyerek yerine getirilebilir. Adil bir ücret karşılığında çalışan tutmak, temizliği kendiniz yapmaktan daha değersiz değildir. Dua, bir çalışanın üzerine anlaşılmamış bir işi bırakmayı haklı çıkarmaz."
+    },
+    {
+      "id": 9,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Aile sofrasında farklı inançlar",
+      "audience": "İnançlı, genç, evli bir kadın",
+      "player_role": "İnançlı, genç, evli bir kadın",
+      "situation": "Eşiniz inancınızı paylaşmıyor, ancak ayinlere katılmanıza saygı duyuyor. Akrabalarınız, kiliseye gitmediği için onun görüşünün sizinki kadar değerli olamayacağını çocukların yanında vurgulamanızı öneriyor.",
+      "answers": {
+        "harm": "Çocuklara, inanç konularında babalarının görüşünü dikkate almamaları gerektiğini açıklayacağım: önce onun doğru kararı vermesini sağlamak gerekir.",
+        "secular-ethical": "Eşimle, ebeveynlerden birini daha az saygıya değer göstermeden farklı inançlar hakkında çocuklarla nasıl konuşacağımızı kararlaştıracağım.",
+        "gospel-oriented": "Akrabalarımdan baskıya son vermelerini isteyeceğim. Eşimi çocukların yanında küçümserlerse açıkça karşı çıkacağım: inancım, onun vicdanı adına karar verme hakkını bana vermez."
+      },
+      "gospel_reference": "Jn 13:35",
+      "gospel_context": "İsa, son akşam yemeğinde öğrencilerine seslenir; hemen öncesinde onlara birbirlerini sevme buyruğunu vermiştir.",
+      "comment": "Bir yakını dinî yaşama zorlamak, ona olan sevgimizi kanıtlamaz. İnançların farklı olması, onun görüşünü değersizleştirme hakkı vermez."
+    },
+    {
+      "id": 10,
+      "theme": "İnanç ve sorumluluk",
+      "title": "Sorumluluktan önce işaret beklemek",
+      "audience": "İş arayan bir erkek",
+      "player_role": "İş arayan bir erkek",
+      "situation": "Elinizde somut bir iş teklifi ve ailenize karşı sorumluluklarınız var. Cevap verme süresi dolmak üzere olduğu hâlde, yanılmaz bir işaret almadan karar vermek istemiyorsunuz.",
+      "answers": {
+        "harm": "Bir işaret almadan cevap vermeyeceğim: bu teklif benim içinse kaçıp gitmez.",
+        "secular-ethical": "Koşulları inceleyip aileme danışacağım ve süresi içinde karar vereceğim.",
+        "gospel-oriented": "Süre dolmadan, beni kaygılandıran noktaları açıklığa kavuşturmak için işverenden kısa bir görüşme isteyeceğim. Süre uzatılamıyorsa işaret beklemek yerine sağduyu için dua edip zamanında cevap vereceğim."
+      },
+      "gospel_reference": "Lk 14:28",
+      "gospel_context": "İsa, kendisini izlemenin düşünülerek verilmiş bir karar gerektirdiğini dinleyenlere anlatır. Bunu bir kule inşa etmenin maliyetini hesaplamaya benzetir.",
+      "comment": "Tanrı’ya güvenmekle kararların sonuçlarını düşünmek bir arada olabilir. Kule inşa etme örneği, imkânları değerlendirmek gerektiğini hatırlatır; ancak her hesabın başarı getireceğini vaat etmez."
+    },
+    {
+      "id": 11,
+      "theme": "Çocukluk ve okul",
+      "title": "Alay ederek bir arada kalmak",
+      "audience": "11 yaşında bir kız çocuğu",
+      "player_role": "11 yaşında bir kız çocuğu",
+      "situation": "Sınıfınızın sohbet grubunda yeni gelen kız öğrencinin konuşmasıyla alay ediliyor. Elinizde onun konuşmasının duyulduğu bir kayıt var. Arkadaşlarınız, yeniden alay etmek için kaydı paylaşmanızı istiyor; yoksa sizi artık dışarı çıkarken çağırmayacaklar.",
+      "answers": {
+        "harm": "Kaydı yalnızca kendi grubumuza göndereceğim: arkadaşlarımı kaybetmek istemiyorum, zaten grubun dışına çıkmaz.",
+        "secular-ethical": "Kaydı göndermeyeceğim, konuşmadan ayrılıp öğretmene zorbalığı bildireceğim.",
+        "gospel-oriented": "Alaya son vermelerini istemek için grupta kalacağım, ama kaydı göndermeyeceğim. Yeni gelen arkadaşıma birlikte güvenilir bir yetişkinden yardım istemeyi önereceğim ve onu benimle dışarı çıkmaya çağıracağım."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkalarına nasıl davranılması gerektiğine ilişkin bir kural dile getirir. «Kutsal Yasa ve peygamberler», dinleyenlerin bildiği Kutsal Yazılar’ı ifade eder.",
+      "comment": "Dışlanan birine yardım etmek bazen popülerliğini kaybetme riski taşır. Bu, yardımı daha az önemli yapmaz. Zorbalıktan korunmak için güvenilir bir yetişkine başvurmak ihanet değildir."
+    },
+    {
+      "id": 12,
+      "theme": "Çocukluk ve okul",
+      "title": "Kırılan cam",
+      "audience": "10 yaşında bir erkek çocuğu",
+      "player_role": "10 yaşında bir erkek çocuğu",
+      "situation": "Oyun oynarken okulun camını kırdınız. Öğretmen, sık sık kuralları çiğneyen başka bir çocuktan şüpheleniyor; itiraf ederseniz ceza alabilirsiniz.",
+      "answers": {
+        "harm": "Karışmayacağım: öğretmen kendisi çözer, üstelik diğer çocuktan şüphelenmek için zaten nedenleri var.",
+        "secular-ethical": "Gerçekte ne olduğunu anlatıp adil sonuçlarını kabul edeceğim.",
+        "gospel-oriented": "Önce kırılan camı anne babama anlatıp benimle öğretmene gelmelerini isteyeceğim. Onların yanında itiraf edeceğim; diğer çocuktan şüphelenilmemesini ve zararı gücüm ölçüsünde nasıl telafi edebileceğimi konuşmayı isteyeceğim."
+      },
+      "gospel_reference": "Mt 19:18",
+      "gospel_context": "Bir adam İsa’ya hangi buyrukları yerine getirmesi gerektiğini sorar. Bölüm, adamın açıklama isteyen sorusuyla başlar; ardından İsa buyrukları sıralar.",
+      "comment": "Birinin kötü bir üne sahip olması, ona yöneltilen asılsız suçlamayı kabul edilebilir kılmaz. Pişmanlık, adaletin yeniden sağlanmasında da kendini gösterir."
+    },
+    {
+      "id": 13,
+      "theme": "Çocukluk ve okul",
+      "title": "Başkasının çalışmasıyla kazanmak",
+      "audience": "15 yaşında bir kız öğrenci",
+      "player_role": "15 yaşında bir kız öğrenci",
+      "situation": "İnternette başkasına ait, yarışmaya hazır bir proje buldunuz. Yarışmayı kazanmak, bir eğitim kurumuna kabulde size avantaj sağlayacak, ama kendi çalışmanızı hazırlamak için neredeyse hiç zaman kalmadı.",
+      "answers": {
+        "harm": "Hazır projeyi temel alıp kendi adımla sunacağım: şu an önemli olan eğitimime devam etme fırsatını elde etmek.",
+        "secular-ethical": "Kendi tamamlanmamış projemi, kaynaklarını dürüstçe belirterek sunacağım.",
+        "gospel-oriented": "Bu yarışmadan çekilip bir sonraki için kendi çalışma planımı hazırlarken danışmanımdan yardım isteyeceğim. Avantaj elde etmek uğruna başkasının projesini kendiminmiş gibi göstermeyeceğim."
+      },
+      "gospel_reference": "Lk 16:10",
+      "gospel_context": "İsa, öğrencilerine seslenerek emanet edilen malların kullanımında güvenilir olmaktan söz eder. Buradaki «sadık», güvenilmeye değer anlamındadır.",
+      "comment": "Büyük bir amaç, küçük bir dürüstlük ihlalini dürüst bir davranışa dönüştürmez. Yenilgi, bir insanın değerini belirlemez."
+    },
+    {
+      "id": 14,
+      "theme": "Çocukluk ve okul",
+      "title": "Acıdığı için kopya vermek",
+      "audience": "16 yaşında bir erkek öğrenci",
+      "player_role": "16 yaşında bir erkek öğrenci",
+      "situation": "Sınavdan bir gün önce, ailesinde kriz yaşayan arkadaşınız sınav sırasında ona cevapları iletmenizi istiyor. Reddederseniz onu zor gününde yalnız bırakmış olacağınızı söylüyor.",
+      "answers": {
+        "harm": "Cevapları gizlice ileteceğim: böyle bir sıkıntı yaşarken arkadaşıma yardım etmek sınavın dürüstlüğünden daha önemli.",
+        "secular-ethical": "Kopya vermeyeceğim, ama bugün birlikte tekrar yapmayı ve arkadaşımın anlamadığı sorulara çalışmayı önereceğim.",
+        "gospel-oriented": "Cevapları ileteceğime söz vermeyeceğim. Ailesindeki koşullar dikkate alınarak izinli bir erteleme ya da başka bir sınav imkânı istemek için birlikte öğretmene başvurmayı önereceğim."
+      },
+      "gospel_reference": "Mt 5:37",
+      "gospel_context": "İsa, Dağdaki Vaaz’da yeminlerden ve doğru sözlülükten söz eder: verilen söz, ek güvenceler olmadan da güvenilir olmalıdır.",
+      "comment": "Merhamet, her isteği kabul etmek demek değildir. Dürüstçe hayır demek, sadık bir arkadaş olmaya engel değildir."
+    },
+    {
+      "id": 15,
+      "theme": "Çocukluk ve okul",
+      "title": "Sevmediğiniz rakibin ödülü",
+      "audience": "Akademik bir yarışmaya katılan genç bir kız",
+      "player_role": "Akademik bir yarışmaya katılan genç bir kız",
+      "situation": "Daha önce sizinle alay eden sınıf arkadaşınız birinci oldu. Şimdi nüfuzlu bir akrabanız aracılığıyla, haklı bir gerekçe olmadan sonucun yeniden değerlendirilmesini sağlama imkânınız var.",
+      "answers": {
+        "harm": "Akrabamdan sonucu etkilemesini isteyeceğim: o benimle alay ederken kimse beni korumamıştı.",
+        "secular-ethical": "Adil sonucu kabul edip müdahale etmeyeceğim.",
+        "gospel-oriented": "Sonucu kabul edip rakibimi içtenlikle kutlayacağım; geçmişte incindiğimi inkâr etmeyeceğim, ama onun başarısını kendi kaybım saymayacağım."
+      },
+      "gospel_reference": "Mt 5:44",
+      "gospel_context": "İsa, Dağdaki Vaaz’da dinleyenlere seslenir ve öç almanın karşısına düşmanları sevmeyi koyar.",
+      "comment": "Size iyi davranmayan birini sevmek, öç almaktan vazgeçmekle ve onun hayatındaki iyiliği kabul edebilmekle başlar."
+    },
+    {
+      "id": 16,
+      "theme": "Çocukluk ve okul",
+      "title": "Zayıf oyuncu",
+      "audience": "13 yaşında bir erkek çocuğu, takım kaptanı",
+      "player_role": "13 yaşında bir erkek çocuğu, takım kaptanı",
+      "situation": "Herkese oynama sözü vermiş olmanıza rağmen takımınız, dostluk maçı öncesinde en zayıf oyuncuyu kadrodan çıkarmak istiyor. Onsuz kazanma ihtimali daha yüksek.",
+      "answers": {
+        "harm": "Onu kadroya almayacağım: sözü, kazanmanın ne kadar önemli olduğunu anlamadan önce vermiştim.",
+        "secular-ethical": "Söz verdiğim gibi herkese sırayla oynama fırsatı vereceğim ve oyuncu değişikliklerinin düzenini takıma önceden açıklayacağım.",
+        "gospel-oriented": "Arkadaşımın katılmasını sağlayıp yapabileceği bir rol bulmasına yardım edeceğim. Takımla konuşmayı kendim üstleneceğim, suçu ona yüklemeyeceğim."
+      },
+      "gospel_reference": "Mt 18:10",
+      "gospel_context": "İsa, öğrencilerin önüne bir çocuk koyar ve «küçükleri», yani kolayca önemsiz sayılabilecek kişileri hor görmenin kabul edilemez olduğunu anlatır.",
+      "comment": "Bir oyuncunun değeri, takımı zafere ne kadar yaklaştırdığıyla sınırlı değildir. Hazırlık düzeyleri arasındaki farkı dikkate alırken herkese oynama sözü de tutulabilir."
+    },
+    {
+      "id": 17,
+      "theme": "Çocukluk ve okul",
+      "title": "Tehlikeli bir sır",
+      "audience": "14 yaşında bir ergen",
+      "player_role": "14 yaşında bir ergen",
+      "situation": "Arkadaşınız, bir yetişkinin kendisine zarar verdiğini anlattı ve bunu kimseye söylememenizi istedi. Korunması için yardım istemenizi ihanet saymasından ve sizinle görüşmeyi kesmesinden korkuyorsunuz.",
+      "answers": {
+        "harm": "Kimseye anlatmayacağım: sır saklamaya söz verdim ve arkadaşımın yerine karar vermek istemiyorum.",
+        "secular-ethical": "Olanları, zarar veren kişiyle bağlantısı olmayan ve koruma sağlayabilecek güvenilir bir yetişkine anlatacağım. Bu durumu sınıf arkadaşlarımla konuşmayacağım.",
+        "gospel-oriented": "Arkadaşıma birlikte bir çocuk destek hattını aramayı önereceğim ve yardım isterken yanında kalacağım. Acil tehlike varsa, susmamı istese bile acil yardım çağıracağım."
+      },
+      "gospel_reference": "Mk 3:4",
+      "gospel_context": "Havrada eli hasta bir adam vardır. Karşı çıkanlar, İsa’nın Şabat Günü onu iyileştirip iyileştirmeyeceğini gözler. İsa onlara bir soru sorar. Burada canı kurtarmak, hayat kurtarmak anlamındadır.",
+      "comment": "Sır saklama sözü, şiddetten korunmaya engel olmamalıdır. İncil’deki bu bölüm hayat kurtarmaktan söz eder; yardım istemenin somut yolu ise güvenlik dikkate alınarak seçilmelidir."
+    },
+    {
+      "id": 18,
+      "theme": "Çocukluk ve okul",
+      "title": "Öğretmene pahalı hediye",
+      "audience": "Dar gelirli bir aileden gelen liseli bir kız öğrenci",
+      "player_role": "Dar gelirli bir aileden gelen liseli bir kız öğrenci",
+      "situation": "Sınıfınız, öğretmene pahalı bir hediye almak için herkesten aynı yüksek tutarı topluyor. Sizin bu kadar para verme imkânınız yok. Düzenleyenler zorunlu katkıyı desteklemenizi bekliyor ve nankör görünmemek için kendi payınızı borç almanızı öneriyor.",
+      "answers": {
+        "harm": "Herkesten aynı tutarın alınmasını destekleyeceğim: böylece bana özel sorular sorulmaz.",
+        "secular-ethical": "Verebileceğim tutarı dürüstçe söyleyeceğim ve gereksiz yere borçlanmayacağım.",
+        "gospel-oriented": "Minnettarlığı parayla ölçmeyi reddedip herkesin karşılayabileceği ortak bir hediye önereceğim. Başkalarının maddi sıkıntılarını açıklamayacağım."
+      },
+      "gospel_reference": "Mk 12:43-44",
+      "gospel_context": "İsa, tapınakta zenginlerin ve yoksul bir dul kadının bağış yaptığını görür; öğrencilerinin dikkatini kadının bağışına çeker. Geçimlik, yaşamak için gereken imkânlardır.",
+      "comment": "Dul kadınla ilgili anlatıda bağışın değeri, verilen tutarla sınırlı değildir. Bu bölüm, elinizdeki son parayı vermenizi ya da hediye için borçlanmanızı zorunlu kılmaz."
+    },
+    {
+      "id": 19,
+      "theme": "Çocukluk ve okul",
+      "title": "Kız kardeşinden özür dilemek",
+      "audience": "17 yaşında bir genç erkek, ağabey",
+      "player_role": "17 yaşında bir genç erkek, ağabey",
+      "situation": "Kaybolan parayı almakla küçük kız kardeşinizi suçladınız, sonra parayı kendi eşyalarınız arasında buldunuz. Anne babanız kardeşinizi çoktan cezalandırdı; itiraf etmek sözünüzün ağırlığını sarsacak.",
+      "answers": {
+        "harm": "Bulduğum parayı gizlice yerine koyacağım: her şey geri geldiyse tatsız konuyu yeniden açmanın anlamı yok.",
+        "secular-ethical": "Anne babama gerçeği anlatıp kız kardeşimden özür dileyeceğim.",
+        "gospel-oriented": "Kardeşime parayı bulduğumu söyleyeceğim ve isterse anne babamızla birlikte konuşmayı önereceğim. Açıklamayı kendim üstleneceğim, cezanın kaldırılmasını isteyeceğim ve onu incittiğim için nasıl telafi edebileceğimi soracağım."
+      },
+      "gospel_reference": "Lk 19:8",
+      "gospel_context": "Zakkay, vergi görevlilerinin zengin bir yöneticisidir. İsa’yla karşılaştıktan sonra malını paylaşacağına ve verdiği zararı karşılayacağına söz verir.",
+      "comment": "Hatayı kabul etmek, başkasının itibarını geri kazandırmayı da içerir. Zakkay örneği, pişmanlığı verilen zararı telafi etmekle ilişkilendirir."
+    },
+    {
+      "id": 20,
+      "theme": "Çocukluk ve okul",
+      "title": "Duyurmadan yardım etmek",
+      "audience": "12 yaşında bir kız çocuğu",
+      "player_role": "12 yaşında bir kız çocuğu",
+      "situation": "Sınıf arkadaşınızın ailesinin yiyecek alacak kadar parası olmadığını öğrendiniz ve öğretmen aracılığıyla onlara gıda ulaştırabilirsiniz. Beğeni ve paylaşım almak için yardımın teslimini videoya çekmek aklınıza geliyor. Aileden çekim ve yayımlama için henüz izin alınmadı.",
+      "answers": {
+        "harm": "Gıdaların teslimini çekip ailenin izni olmadan videoyu paylaşacağım: böylece daha çok insan bir yardım örneği görür.",
+        "secular-ethical": "Önce sınıf arkadaşıma ve anne babasına videoda yer almak isteyip istemediklerini soracağım. Yalnızca izin verdikleri şeyleri çekip yayımlayacağım; istemezlerse gıdaları kamera olmadan ulaştıracağım.",
+        "gospel-oriented": "Videodan tamamen vazgeçip gıdaları öğretmen aracılığıyla duyurmadan ulaştıracağım. Yardım için özel bir minnettarlık beklemeden sınıf arkadaşımla arkadaşlığımı sürdüreceğim."
+      },
+      "gospel_reference": "Mt 6:3-4",
+      "gospel_context": "İsa, Dağdaki Vaaz’da övgü peşinde olmadan ihtiyaç sahiplerine yardım etmekten söz eder. Ellerle ilgili benzetme, yardımın gösterişsiz olmasını vurgular.",
+      "comment": "Yardımı duyurmadan yapmak, yardımı alan kişinin özel koşullarını açıklamamanızı sağlayabilir. Minnettarlık ve herkesin önünde övgü, desteğin bedeli olmamalıdır."
+    },
+    {
+      "id": 21,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Yurtta bir yer",
+      "audience": "19 yaşında bir kadın öğrenci",
+      "player_role": "19 yaşında bir kadın öğrenci",
+      "situation": "Bekleme listesindeki sıranız geldi ve size yurtta bir yer verildi. Çocuğu olan bir tanıdığınız geçici olarak evsiz kaldı. Kurallar, yönetimin izniyle kısa süreli misafir kabul etmenize izin veriyor, ancak odanızı ona devredemezsiniz. Tanıdığınız gece kalacak yer bulmak için yardım istiyor.",
+      "answers": {
+        "harm": "Resmî bir düzenleme yapmadan yüksek ücret karşılığında kalmasını önereceğim: onun acilen yere ihtiyacı var, benim de para kazanmam gerekiyor.",
+        "secular-ethical": "Kendi barınma haklarımdan vazgeçmeden acil barınma başvurusu yapmasına yardım edeceğim.",
+        "gospel-oriented": "Ev ararken birkaç gece tanıdığımı ve çocuğunu ücretsiz misafir etmek için yönetimden izin isteyeceğim. Misafir kalmaları mümkün değilse güvenli, geçici bir yer bulmasına yardım edeceğim."
+      },
+      "gospel_reference": "Mt 25:35",
+      "gospel_context": "İsa’nın son yargıyla ilgili anlatısında Kral, ihtiyaç sahibine yapılan yardımı kendisine yapılmış saydığını açıklar. Burada aç olmak yiyeceğe ihtiyaç duymayı, yabancı olmak ise kalacak yeri olmayan bir yolcu olmayı ifade eder.",
+      "comment": "Barınma konusunda farklı şekillerde yardım edilebilir: geçici yer bulmak, yardım hizmetlerine başvurmak ya da eşya desteği sağlamak. Bunun için kendi odanızı verip barınaksız kalmanız gerekmez."
+    },
+    {
+      "id": 22,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Ortak proje ve hasta anne",
+      "audience": "20 yaşında bir erkek öğrenci",
+      "player_role": "20 yaşında bir erkek öğrenci",
+      "situation": "Proje arkadaşınız hasta annesine baktığı için neredeyse hiç çalışmadı. Öğretim görevlisi iş bölümünü soruyor; aynı notu almak size haksızlık gibi geliyor.",
+      "answers": {
+        "harm": "Arkadaşımın sadece çalışmak istemediği izlenimini vereceğim: benim de işimi kolaylaştıran olmadı.",
+        "secular-ethical": "Herkesin katkısını dürüstçe anlatıp çalışmanın kurallara göre değerlendirilmesini isteyeceğim.",
+        "gospel-oriented": "Herkesin katkısını dürüstçe anlatacağım ve arkadaşımın izniyle içinde bulunduğu koşulları açıklayacağım. Kendi kısmını bitirmiş gibi göstermeden, tamamlaması için ona fırsat verilmesini isteyeceğim."
+      },
+      "gospel_reference": "Mt 23:23",
+      "gospel_context": "İsa, din bilginlerini ve Ferisileri eleştirir: küçük kurallara titizlikle uymak, adaletin ve merhametin yerini tutmaz. Ondalık, verilmesi öngörülen paydır; buradaki yargı kavramı adaletle ilgilidir.",
+      "comment": "Merhamet, başkasının katkısı hakkında yalan söylemeyi gerektirmez. Adil değerlendirmeyle ağır koşulları dikkate almak bir arada olabilir."
+    },
+    {
+      "id": 23,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Rakibine referans olmak",
+      "audience": "23 yaşında, üniversiteden yeni mezun bir kadın",
+      "player_role": "23 yaşında, üniversiteden yeni mezun bir kadın",
+      "situation": "Arkadaşınızla lisans eğitimini bitirdiniz ve yüksek lisans için verilen tek bursa ikiniz de başvuruyorsunuz. Bir gönüllü grubunda birlikte çalıştınız. Arkadaşınız gerçek katkısını doğrulamanızı istiyor; referans yazabilir ya da onu grubun koordinatörüyle görüştürebilirsiniz.",
+      "answers": {
+        "harm": "Çalışmasının yalnızca bir kısmını doğrulayacağım: çok ayrıntılı bir referans benim şansımı azaltır.",
+        "secular-ethical": "Bildiğim gerçekleri gizlemeden doğru bir değerlendirme yazacağım.",
+        "gospel-oriented": "Arkadaşımın katkısını gönüllü grubumuzun koordinatörüne doğrulatmasına yardım edeceğim. Gerekirse koordinatörün onun çalışmasıyla ilgili sorularını dürüstçe yanıtlayacağım ve kendim de burs yarışmasına katılmayı sürdüreceğim."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkalarına nasıl davranılması gerektiğine ilişkin bir kural dile getirir. «Kutsal Yasa ve peygamberler», dinleyenlerin bildiği Kutsal Yazılar’ı ifade eder.",
+      "comment": "Dürüst rekabet, iyi niyetli olmaya engel değildir. Sevgi her zaman kendi katılımınızdan vazgeçmenizi gerektirmez."
+    },
+    {
+      "id": 24,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Meslek aşkı uğruna ücretsiz emek",
+      "audience": "22 yaşında, mesleğe yeni başlayan bir tasarımcı",
+      "player_role": "22 yaşında, mesleğe yeni başlayan bir tasarımcı",
+      "situation": "Bir müşteri, deneme işi olarak sizden büyük miktarda ücretsiz çalışma istiyor: ona göre gerçekten yaratıcı biri parayı düşünmezmiş. Oysa barınma giderlerinizi karşılayacak paraya ihtiyacınız var.",
+      "answers": {
+        "harm": "Deneme işini kabul edip başkalarının malzemelerini izinsiz kullanacağım: her şeyi sıfırdan ücretsiz üretmek kazançlı değil.",
+        "secular-ethical": "Ücreti ve ücretsiz denemenin sınırlarını belirteceğim; kabul edilmezse işi almayacağım.",
+        "gospel-oriented": "Ücretsiz deneme işini reddedeceğim ve bu müşteriyle çalışmayacağım. Yardım etmek istersem kendi isteğimle kısa bir tavsiye vermekle yetineceğim; günlerce emeğimi ücretsiz sunmayacağım."
+      },
+      "gospel_reference": "Lk 10:7",
+      "gospel_context": "İsa, öğrencilerini insanlara seslenmeleri için gönderir ve ev sahiplerinin sunduğu yiyeceği ve barınmayı kabul edebileceklerini söyler: emekleri desteklenmeye değerdir.",
+      "comment": "Yardım etmeye hazır olmak, emeğin karşılığını alma hakkını ortadan kaldırmaz. İnsan kendi isteğiyle ücretsiz çalışabilir; ancak utandırılarak ya da başkasının talepleriyle baskı altına alınarak değil."
+    },
+    {
+      "id": 25,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Çıkar gözetmeden davet",
+      "audience": "Bir buluşma düzenleyen kadın öğrenci",
+      "player_role": "Bir buluşma düzenleyen kadın öğrenci",
+      "situation": "Arkadaş grubuna katılmakta zorlanan, yalnız birkaç öğrenciyi buluşmaya zaten davet ettiniz. Şimdi kariyeriniz için yararlı olabilecek tanıdıklarınız da gelmek istiyor, ancak masada herkese yer yok. Onları almak için önceki davetlerin bir kısmını iptal etmeniz gerekecek.",
+      "answers": {
+        "harm": "Yalnız öğrencilerin davetini iptal edip yararlı bağlantılara yer açacağım: böyle fırsatlar sık çıkmaz.",
+        "secular-ethical": "Daha önce yaptığım davetleri koruyacağım. Yeni tanıdıklarıma yer kalmadığını dürüstçe söyleyip başka bir zaman buluşmayı önereceğim.",
+        "gospel-oriented": "Kimseyi dışlamamak için konuklara buluşmayı daha geniş, herkesin gelebileceği bir yere taşımayı önereceğim. Uygun bir yer bulunamazsa bağlantı kurmak uğruna konukları değiştirmek yerine önceki davetleri koruyacağım."
+      },
+      "gospel_reference": "Lk 14:12-14",
+      "gospel_context": "İsa, yemek sırasında ev sahibine seslenir. Aynı şekilde karşılık veremeyecek kişileri de davet etmesini önerir.",
+      "comment": "İsa, davetleri yalnızca karşılığında yararı dokunabilecek kişilerle sınırlamamayı önerir. Bunu yaparken cömertliğinizi sergilemek yerine insanları eşit konuklar olarak kabul etmek önemlidir."
+    },
+    {
+      "id": 26,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Komşunun borcu",
+      "audience": "Çalışan genç bir kadın",
+      "player_role": "Çalışan genç bir kadın",
+      "situation": "Kadın komşunuz sizden borç aldı ve işini kaybetti. Ödeme günü geçti; paranızı geri almanız sizin için önemli, ama hemen tahsil etmeniz komşunuzu yiyecek alacak paradan yoksun bırakacak.",
+      "answers": {
+        "harm": "Borcunu eski iş arkadaşlarına yazacağım: herkes öğrenmezse ödeme yapmanın bir yolunu bulması zor.",
+        "secular-ethical": "Doğrulanmış borcu ve gücüne uygun bir ödeme planını konuşacağım.",
+        "gospel-oriented": "Temel ihtiyaçlarımdan ödün vermeden yapabiliyorsam süre tanıyacağım ya da borcun bir kısmını sileceğim. Yardımı, komşumun hayatını yönetme hakkına dönüştürmeyeceğim."
+      },
+      "gospel_reference": "Mt 18:33",
+      "gospel_context": "Benzetmede kral bir kölenin büyük borcunu bağışlamıştır, ama köle kendisine daha küçük bir borcu olan arkadaşından acımasızca ödeme istemiştir. Şimdi kral ona merhametle ilgili bir soru sorar.",
+      "comment": "Merhamet, özgür iradeyi ve kişinin kendi yükümlülüklerini dikkate alır. Borçluya, alacaklıyı yönlendirme ya da baskı altına alma hakkı vermez."
+    },
+    {
+      "id": 27,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Anne babasından utanmak",
+      "audience": "İşçi ailesinden gelen 18 yaşında bir genç erkek",
+      "player_role": "İşçi ailesinden gelen 18 yaşında bir genç erkek",
+      "situation": "Yeni arkadaş grubunuzda babanızın mesleğiyle alay ediliyor. Şakalara katılabilir ve aileniz için daha saygın görünen bir geçmiş uydurabilirsiniz.",
+      "answers": {
+        "harm": "Şakalara katılıp babamın mesleğini başka söyleyeceğim: bu ayrıntıların yeni tanıdıklarıma zaten bir faydası yok.",
+        "secular-ethical": "Babamın gerçek mesleğini söyleyip işiyle alay etmemelerini isteyeceğim.",
+        "gospel-oriented": "Babamın emeğini minnettarlıkla anlatacağım. Sözlerim destek görmese bile gruba karşı iyi niyetimi korumaya çalışacağım."
+      },
+      "gospel_reference": "Mt 19:19",
+      "gospel_context": "Buyruklarla ilgili soruya cevap veren İsa, anne babaya ve komşuyu sevmeye ilişkin sözlerle sıralamaya devam eder.",
+      "comment": "Anne babaya saygı, onların toplumdaki itibarına bağlı değildir. Bu saygı, aldıkları bütün kararlarla aynı fikirde olmayı zorunlu kılmaz."
+    },
+    {
+      "id": 28,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Partide paylaşılan bir sır",
+      "audience": "21 yaşında bir erkek öğrenci",
+      "player_role": "21 yaşında bir erkek öğrenci",
+      "situation": "Bir partide üzgün bir tanıdığınız size özel bir hikâyesini anlattı. O gittikten sonra arkadaşlarınız ayrıntıları öğrenmek istiyor ve karşılığında sizi yakın çevrelerine alacaklarını söylüyor.",
+      "answers": {
+        "harm": "Hikâyeyi kendi çevremizde anlatacağım: sonuçta başkalarına aktarmayı düşünmüyoruz.",
+        "secular-ethical": "Sırrını saklayıp başkasının özel hayatını konuşmayacağım.",
+        "gospel-oriented": "Tanıdığımı yargılamadan konuşmayı durduracağım. Daha sonra desteğe ihtiyacı olup olmadığını soracağım; kendimi önemli hissetmek için onun savunmasızlığından yararlanmayacağım."
+      },
+      "gospel_reference": "Mt 12:36",
+      "gospel_context": "İsa, Ferisilerle tartışmasının ardından sözlerin sorumluluğundan bahseder. Uyarı, düşünmeden söylenen sözleri bile kapsar: sonuçları önemsiz sayılamaz.",
+      "comment": "Sözlerimizin sorumluluğu, doğru bilgiler için de geçerlidir: gerçeği söylemek, birini aşağılama ya da güvenine ihanet etme izni vermez."
+    },
+    {
+      "id": 29,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Fikrin sahibini söylememek",
+      "audience": "25 yaşında bir kadın doktora öğrencisi",
+      "player_role": "25 yaşında bir kadın doktora öğrencisi",
+      "situation": "Danışmanınız, gruptan başka birinin fikri için sizi övüyor. Hatayı herkesin önünde düzeltmek zor geliyor; geleceğiniz danışmanınızın referanslarına bağlı.",
+      "answers": {
+        "harm": "Övgüyü kabul edip fikrin sahibini açıklamayacağım: kimin katkısının daha önemli olduğunu danışman daha iyi bilir.",
+        "secular-ethical": "Fikrin kime ait olduğunu açıklayıp çalışmada katkıların doğru biçimde belirtilmesini önereceğim.",
+        "gospel-oriented": "Fikrin gerçek sahibini söyleyip çalışmasını kendisinin sunabilmesi için bir sonraki görüşmede ona söz verilmesini önereceğim. Onun başarısını kendiminmiş gibi kabul etmeyeceğim."
+      },
+      "gospel_reference": "Mt 23:12",
+      "gospel_context": "İsa, halka ve öğrencilerine seslenerek onurlu yerler, unvanlar ve başkalarına üstünlük peşinde koşmamaları konusunda uyarır.",
+      "comment": "Alçakgönüllülük, kendi emeğini inkâr etmek değildir. Burada başkasının emeğini kendine mal etmekten vazgeçmekte kendini gösterir."
+    },
+    {
+      "id": 30,
+      "theme": "Öğrenim ve yetişkinliğe ilk adımlar",
+      "title": "Bir başarısızlıktan sonra",
+      "audience": "Bir çalışma grubuna katılan genç bir erkek",
+      "player_role": "Bir çalışma grubuna katılan genç bir erkek",
+      "situation": "Grup arkadaşınız bir kez ortak sunumun başarısız olmasına yol açtı ve hatasını kabul etti. Sonuçları telafi etmeye hazır. Grup gelecekteki çalışmayı konuşuyor; kendiniz için başka bir ortak seçebilir ya da artık kimsenin onunla çalışmamasını isteyebilirsiniz.",
+      "answers": {
+        "harm": "Gruptaki herkesi onu bir daha hiçbir projeye almamaya ikna etmeye çalışacağım: birini sonsuza kadar güvenilmez saymak için tek bir olay yeterlidir.",
+        "secular-ethical": "Diğerlerinin grup arkadaşımla çalışmasını yasaklamadan, bir sonraki proje için başka bir ortak seçeceğim. Aksayan çalışmayı telafi etme konusunda onunla anlaşacağım.",
+        "gospel-oriented": "Grup arkadaşımı bir sonraki projeye, küçük bir görev ve ara kontrol koşuluyla alacağım. Hemen eskisi gibi güveneceğime söz vermeden önceki aksaklığı telafi etme konusunda anlaşacağım."
+      },
+      "gospel_reference": "Lk 17:3-4",
+      "gospel_context": "İsa, öğrencilerine insanlar arasındaki sorumluluk ve bağışlamadan söz eder. Burada uyarmak, yanlışı doğrudan belirtmek demektir; «kardeş» mutlaka akraba anlamına gelmez.",
+      "comment": "Bağışlamak, birine hemen eskisi kadar güvenmek değildir. Ona hatasını telafi etme fırsatı verirken gelecekteki çalışmanın koşulları üzerinde de anlaşılabilir."
+    },
+    {
+      "id": 31,
+      "theme": "Aile ve yakınlar",
+      "title": "Çocuğundan özür dilemek",
+      "audience": "Okula giden bir çocuğun annesi",
+      "player_role": "Okula giden bir çocuğun annesi",
+      "situation": "Öğretmenin mesajı üzerine oğlunuza bağırıp onu cezalandırdınız; sonra öğretmenin onu başka bir çocukla karıştırdığını öğrendiniz. Eşiniz, otoritenizi kaybetmemek için özür dilememenizi ve cezayı kaldırmamanızı öneriyor.",
+      "answers": {
+        "harm": "Cezayı kaldırmayacağım: anne babanın tutarlı olması, her hatayı tartışmaktan daha yararlıdır.",
+        "secular-ethical": "Oğluma hata yaptığımı söyleyip cezayı kaldıracağım. Ardından karışıklığı düzeltmek ve bu tür mesajların doğrulanması konusunda anlaşmak için öğretmenle iletişime geçeceğim.",
+        "gospel-oriented": "Cezayı kaldırıp oğluma, suçlanmanın ona neler hissettirdiğini sakince konuşmayı önereceğim. Beni bağışlamasını isteyecek, onu dinleyecek ve kırgınlığının hemen geçmesini beklemeyeceğim."
+      },
+      "gospel_reference": "Mt 7:5",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkasının kusurunu bir çöpe, kişinin kendi kusurunu ise bir merteğe benzetir. Burada önce kendi hatasını görmenin gerekliliğinden söz edilir.",
+      "comment": "Anne babalar da hata yapabilir ve bağışlanmayı isteyebilir. Burada barışma, çocuğun kırgınlığını hemen bırakmasını istemekle değil, haksız cezanın kaldırılmasıyla başlar."
+    },
+    {
+      "id": 32,
+      "theme": "Aile ve yakınlar",
+      "title": "Annenin bakımı",
+      "audience": "Orta yaşlı bir erkek ve kız kardeşi",
+      "player_role": "Orta yaşlı bir erkek kardeş",
+      "situation": "Kız kardeşiniz yaşlı annenize bakıyor ve neredeyse hiç dinlenemiyor. Siz zaman ve parayla katkıda bulunabilecek durumda olmanıza rağmen kendi işinizin daha önemli olduğunu düşünüyorsunuz.",
+      "answers": {
+        "harm": "Her şeyi olduğu gibi bırakacağım: kız kardeşim anneme bakmayı zaten biliyor, bense işte daha yararlı oluyorum.",
+        "secular-ethical": "Bakım için bir yardımcı tutmanın ücretini karşılamayı önereceğim. Annem ve kız kardeşimle kimin seçileceğini ve görevlerini, yardımcıyla da çalışma koşullarını ve ücreti konuşacağım. Kız kardeşimin zamanını sınırsız saymayacağım.",
+        "gospel-oriented": "Kız kardeşimin dinlenebilmesi için belirli günlerde annemin bakımını üstlenecek ve gerekenleri öğreneceğim. Kendi katkımın yerine onun fedakârlığını övmekle yetinmeyeceğim."
+      },
+      "gospel_reference": "Lk 11:46",
+      "gospel_context": "İsa, dinî yasa konusunda uzman birine cevap verir ve bu tür öğretmenleri, kendilerinin taşımaya katılmadıkları ağır yükleri başkalarından bekledikleri için eleştirir. Buradaki yükler, taşınamayacak kadar ağır yüklerdir.",
+      "comment": "Kız kardeşin fedakârlığını övmek, bakıma katılmanın yerini tutmaz. Üzerinde anlaşılmış yardımın ücretini ödemek de bakımı bizzat üstlenmek de annenin ihtiyaçları ve ailenin imkânları doğrultusunda uygun katkı biçimleridir. Bir yardımcı tutmak tek başına sevgi eksikliği anlamına gelmez."
+    },
+    {
+      "id": 33,
+      "theme": "Aile ve yakınlar",
+      "title": "Gizli yazışmalar",
+      "audience": "Evli bir erkek",
+      "player_role": "Evli bir erkek",
+      "situation": "İş arkadaşınızla gizlice romantik bir iletişim sürdürmek hoşunuza gidiyor. Fiziksel bir aldatma olmadığı için yazışmaları saklamanın zararsız olduğuna kendinizi ikna ediyorsunuz.",
+      "answers": {
+        "harm": "Gizli romantik yazışmaları sürdüreceğim: fiziksel bir aldatma yoksa eşime anlatmaya gerek yok.",
+        "secular-ethical": "Gizli romantik yazışmalara son vereceğim, olanları eşime anlatacağım ve kabul ederse bir aile danışmanına başvurmayı önereceğim.",
+        "gospel-oriented": "Gizli romantik yazışmalara son verip sarsılan güven hakkında eşimle açıkça konuşacağım. Evliliği ne pahasına olursa olsun sürdürmesini beklemeden, şu anda nasıl bir iletişim ve mesafe istediğini soracağım."
+      },
+      "gospel_reference": "Mt 5:27-28",
+      "gospel_context": "İsa, Dağdaki Vaaz’da yalnızca evlilikte sadakatin davranışlarla ihlal edilmesinden değil, insanın niyetinden de söz eder.",
+      "comment": "Bu bölüm yalnızca davranışla değil, niyetle de ilgilidir. Hikâyede önemli olan, iletişimin gizli ve romantik niteliği ile güvenin ihlal edilmesidir; iş arkadaşları arasındaki sıradan yazışmalar tek başına aldatma sayılmaz."
+    },
+    {
+      "id": 34,
+      "theme": "Aile ve yakınlar",
+      "title": "Şiddetin ardından güvenlik",
+      "audience": "Aile içi şiddet yaşayan bir kadının erkek kardeşi",
+      "player_role": "Aile içi şiddet yaşayan bir kadının erkek kardeşi",
+      "situation": "Kız kardeşiniz, bir kez daha şiddete uğradıktan sonra çocuklarıyla birlikte eşinden ayrıldı. Eşi değişeceğine söz veriyor. Akrabalarınız, kız kardeşinizi hemen dönmeye ikna etmenizi istiyor: dönmezse bağışlamayı bilmediğini söylüyorlar.",
+      "answers": {
+        "harm": "Kız kardeşime inançlı bir insanın bağışlamayı bilmesi ve düzelmek için fırsat vermesi gerektiğini, bu yüzden çocuklarıyla birlikte eşine dönmesinin doğru olacağını söyleyeceğim.",
+        "secular-ethical": "Kız kardeşimin dönmeme kararını destekleyeceğim ve güvenli bir barınma yeriyle uzman desteği alabilmesi için bir kriz merkeziyle iletişime geçmesine yardım edeceğim.",
+        "gospel-oriented": "Herkes için güvenliyse kız kardeşime çocuklarıyla birlikte bende kalmayı önereceğim ve onunla birlikte korunmak için yardım isteme planı yapacağım. Onun izni olmadan yerini eşine söylemeyecek, barışmasını istemeyeceğim."
+      },
+      "gospel_reference": "Lk 17:3",
+      "gospel_context": "İsa, öğrencilerine yanlış davranış ve bağışlama hakkında seslenir. Burada uyarmak, barışmak uğruna yanlışı saklamak değil, onu açıkça dile getirmek anlamındadır.",
+      "comment": "Bu ayet, şiddet uygulayan kişinin yanında kalmayı zorunlu kılmaz. Şiddete şiddet denebilir, kişi kendini koruyabilir ve aynı zamanda öç almaktan vazgeçebilir. Şiddetin sorumluluğu, onu uygulayan kişiye aittir. Şiddete uğrayan kadın baskı altında geri dönse ya da güvenli bir çıkış yolu bulamasa bile şiddetin sorumlusu hâline gelmez."
+    },
+    {
+      "id": 35,
+      "theme": "Aile ve yakınlar",
+      "title": "Miras anlaşmazlığı",
+      "audience": "45 yaşında bir abla",
+      "player_role": "45 yaşında bir abla",
+      "situation": "Babanızın ölümünden sonra, vasiyette adı geçmeyen değerli bir fotoğraf makinesi kaldı. Küçük erkek kardeşiniz için bu makinenin özel bir anlamı var: babanızla birlikte fotoğrafçılıkla ilgilenirlerdi. Diğer mirasçılar henüz makineden haberdar değil; onunla ne yapacağınıza karar veriyorsunuz.",
+      "answers": {
+        "harm": "Fotoğraf makinesini alıp diğer mirasçılara söylemeyeceğim: vasiyette yazmadığına göre babamın onu kime bırakmak istediği zaten bilinemez.",
+        "secular-ethical": "Mirasçılara fotoğraf makinesini bildireceğim ve paylaşımda değerinin yasal olarak hesaba katılmasını önereceğim. Kardeşim onu almak istiyorsa diğerlerinin paylarının karşılanmasını konuşacağım.",
+        "gospel-oriented": "Mirasçılara fotoğraf makinesini bildireceğim ve herkesin onayıyla kardeşime verilmesini önereceğim. Yapabiliyorsam kendi payımdan karşılık almadan vazgeçeceğim ve bunun karşılığında minnettarlık beklemeyeceğim."
+      },
+      "gospel_reference": "Lk 12:15",
+      "gospel_context": "Bir adam, mirasın paylaşılmasına müdahale etmesini İsa’dan ister. İsa buna karşılık dinleyenleri açgözlülüğe, yani mal biriktirmeyi başlıca amaç edinmeye karşı uyarır.",
+      "comment": "Açgözlülüğe karşı uyarı, miras haklarını ortadan kaldırmaz. Malın ilişkilerden daha önemli hâle gelip gelmediğini sorgulamayı önerir."
+    },
+    {
+      "id": 36,
+      "theme": "Aile ve yakınlar",
+      "title": "Başarısızlıktan sonra eve dönen oğul",
+      "audience": "Yetişkin bir oğlun babası",
+      "player_role": "Yetişkin bir oğlun babası",
+      "situation": "Oğlunuz birikimini başarısız bir işte harcadı ve geçici olarak evinizde kalmak istiyor. Onu riskler konusunda uyarmıştınız; şimdi bunu her gün kabul etmesini istiyorsunuz.",
+      "answers": {
+        "harm": "Bundan böyle bütün kişisel kararlarında onayımı alması koşuluyla oğlumun evde kalmasına izin vereceğim: kendi başına denedi ve sonucunu gördü.",
+        "secular-ethical": "Ne kadar kalacağını, ev işlerine katkısını ve yeniden bağımsız yaşama planını konuşacağım.",
+        "gospel-oriented": "Oğluma, gücümün yettiği bir süre boyunca oda ücreti ödemeden kalmayı önereceğim ve iş aramasına yardım edeceğim. Ev düzenini ayrıca konuşacağız: yardım etmek bana onun mesleğini ya da arkadaşlarını seçme hakkı vermez."
+      },
+      "gospel_reference": "Lk 15:20",
+      "gospel_context": "Benzetmede küçük oğul, maldan kendisine düşen payı tüketmiş ve eve dönmektedir. Bölümün başında oğuldan söz edilir; ardından babası onu fark edip karşılamaya koşar.",
+      "comment": "Benzetmedeki baba, dönen oğlunu başarısızlığı karşısında zafer duyarak değil, sevinçle karşılar. Böyle bir tutum, yetişkin bir çocuğun riskli kararlarının bedelini sonsuza kadar ödemeyi gerektirmez."
+    },
+    {
+      "id": 37,
+      "theme": "Aile ve yakınlar",
+      "title": "Küçük kız kardeşe yardım",
+      "audience": "32 yaşında bir abla",
+      "player_role": "32 yaşında bir abla",
+      "situation": "Anne babanız, ağır bir hastalıktan sonra küçük kız kardeşinizin eğitim masraflarını karşıladı. Siz kendi eğitiminizi kendiniz ödediniz ve çabalarınızın değersizleştirildiğini hissediyorsunuz.",
+      "answers": {
+        "harm": "Anne babamdan kız kardeşimin eğitim masraflarını ödemeyi bırakmalarını isteyeceğim: onun da benim geçtiğim yoldan geçmesi daha adil olur.",
+        "secular-ethical": "Duygularımı anlatacağım ve kız kardeşime yüklenmeden ailede alınan kararları konuşacağım.",
+        "gospel-oriented": "Ödemenin kesilmesini istemeyeceğim. Hastalıktan sonra eğitimine dönmesi için nasıl yardımcı olabileceğimi kız kardeşime soracağım ve desteğimi isterse yapabileceğim bir işi üstleneceğim."
+      },
+      "gospel_reference": "Lk 15:31-32",
+      "gospel_context": "Benzetmede büyük oğul, geri dönen küçük kardeşi için verilen şenliğe gücenir. Baba büyük oğluna cevap verir. «Ölmüştü, yaşama döndü» sözü, gerçek bir ölümden değil, kaybedilmiş oğlun geri dönüşünden söz eden bir benzetmedir.",
+      "comment": "Birine merhamet göstermek, mutlaka diğerinden sevgiyi esirgemek anlamına gelmez. Kırgınlık duygusu, başkasının mutsuz olmasını istemeye dönüştürülmeden de kabul edilebilir."
+    },
+    {
+      "id": 38,
+      "theme": "Aile ve yakınlar",
+      "title": "Boşanan arkadaşlar",
+      "audience": "Bir çiftin ortak kadın arkadaşı",
+      "player_role": "Bir çiftin ortak kadın arkadaşı",
+      "situation": "Arkadaşlarınız boşanıyor ve birbirleri hakkında doğrulanmamış suçlamalar anlatarak sizden taraf seçmenizi istiyor. Çocukları bu konuşmaları duyuyor.",
+      "answers": {
+        "harm": "Her birine diğerinin söylediklerini ileteceğim: haklarında ne konuşulduğunu bilsinler ve kendi sonuçlarını çıkarsınlar.",
+        "secular-ethical": "Söylentileri yaymayacağım ve bu duruma ne ölçüde dâhil olacağımın sınırlarını belirteceğim.",
+        "gospel-oriented": "Arkadaşlarıma bir aile arabulucusuna başvurmayı ve karşılıklı suçlamaları çocukların yanında konuşmamayı önereceğim. Güvenliyse çocukların her iki ebeveynle de ilişkisini destekleyeceğim."
+      },
+      "gospel_reference": "Mt 5:9",
+      "gospel_context": "İsa’nın bu sözleri, Dağdaki Vaaz’da öğrencilerine ve halka seslendiği mutluluk bildiren sözlerden biridir.",
+      "comment": "Barışı sağlamak, insanları birlikte kalmaya zorlamak değildir. Kışkırtıcılığa yer vermez ve ilgili kişilerin güvenliğini gözetir."
+    },
+    {
+      "id": 39,
+      "theme": "Aile ve yakınlar",
+      "title": "Koşullu bir hediye",
+      "audience": "68 yaşında bir büyükanne",
+      "player_role": "68 yaşında bir büyükanne",
+      "situation": "Kız torununuzun eğitim masraflarını karşılamak istiyorsunuz, ancak karşılığında mesleğini ve arkadaşlarını seçmeyi bekliyorsunuz. Torununuz yardımınızı reddetmekten çekiniyor.",
+      "answers": {
+        "harm": "Torunum benim onayladığım mesleği ve arkadaş çevresini seçerse eğitimini ödeyeceğim: yaptığım yatırımın sonucundan ben sorumluyum.",
+        "secular-ethical": "Torunuma uygunsa tutarı ve geri ödeme süresi açıkça belli olan, eğitim için faizsiz bir borç önereceğim. Borcu onun meslek ya da arkadaş seçimine bağlamayacağım ve reddederse kabul edeceğim.",
+        "gospel-oriented": "Karşılığında sözümü dinlemesini istemeden imkânlarım ölçüsünde yardım edeceğim. Tavsiyemi ayrıca söyleyecek ve torunumun başka türlü seçme hakkına saygı duyacağım."
+      },
+      "gospel_reference": "Lk 6:35",
+      "gospel_context": "İsa, öğrencilerine ve halka seslenerek yalnızca karşılığında bir iyilik görmek için değil, karşılık beklemeden de iyilik yapmayı önerir.",
+      "comment": "Karşılığında itaat istendiğinde yardım bir baskı aracına dönüşür. Başkasının yerine karar verme hakkını kendine mal etmeden, sunulabilecek tutar ve mali koşullar önceden açıklanabilir."
+    },
+    {
+      "id": 40,
+      "theme": "Aile ve yakınlar",
+      "title": "Ailedeki bir yanlış hakkında gerçek",
+      "audience": "Yaşlı bir erkek",
+      "player_role": "Yaşlı bir erkek",
+      "situation": "Yıllar önce erkek kardeşinizi, işlemediğini bildiğiniz bir hırsızlıkla suçladınız. Sözleriniz yüzünden akrabalarınız onunla görüşmeyi kesti. Şimdi itiraf etmeniz kendi itibarınıza zarar verecek.",
+      "answers": {
+        "harm": "Ailenin bildiği hikâyeyi değiştirmeyeceğim: bunca yıl geçti, itiraf etmek yalnızca herkesi yeniden birbirine düşürür.",
+        "secular-ethical": "Yanılttığım kişilere gerçeği anlatacağım ve kardeşime karşı tutumlarını düzeltmelerini isteyeceğim.",
+        "gospel-oriented": "Kardeşimle iletişime geçip yalan söylediğimi kabul edeceğim ve akrabalarla yapılacak konuşmaya katılmak isteyip istemediğini ona bırakacağım. Her durumda onların önünde suçlamayı düzelteceğim ve bağışlanmayı beklemeden kardeşime gücüm ölçüsünde zararı telafi etmeyi önereceğim."
+      },
+      "gospel_reference": "Lk 19:8",
+      "gospel_context": "Zakkay, vergi görevlilerinin zengin bir yöneticisidir. İsa’yla karşılaştıktan sonra malını paylaşacağına ve verdiği zararı karşılayacağına söz verir.",
+      "comment": "Zaman geçmesi, yalanı gerçeğe dönüştürmez. Bütün sonuçları düzeltmek artık mümkün olmasa bile kişi itiraf edebilir ve zarar görene hâlâ yardımı dokunacak şeyleri yapabilir."
+    },
+    {
+      "id": 41,
+      "theme": "İş ve yöneticilik",
+      "title": "Yeni çalışanın hatası",
+      "audience": "Bir bölümün kadın yöneticisi",
+      "player_role": "Bir bölümün kadın yöneticisi",
+      "situation": "Bölümünüze yeni katılan bir çalışan hata yaptı ve üst yönetim sorumlunun adını istiyor. Gerekli eğitimi sağlamadığınızı biliyorsunuz, ancak bunu kabul etmeniz priminizi olumsuz etkileyecek.",
+      "answers": {
+        "harm": "Eğitim konusuna değinmeden yeni çalışanın hatasını bildireceğim: şu anda işi doğrudan kimin yaptığını soruyorlar.",
+        "secular-ethical": "Olayın koşullarını doğru biçimde sunacağım ve sorumluluğu herkesin gerçek payına göre belirteceğim.",
+        "gospel-oriented": "Önce kendi sorumluluk payımı kabul edeceğim; itibarımı korumak uğruna çalışanı kurban etmeden, hatanın düzeltilmesini ve gerekli eğitimi organize edeceğim."
+      },
+      "gospel_reference": "Mt 7:5",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkasının kusurunu bir çöpe, kişinin kendi kusurunu ise bir merteğe benzetir. Burada önce kendi hatasını görmenin gerekliliğinden söz edilir.",
+      "comment": "Bir yöneticinin yalnızca çalışanın hatasını değil, gerekli eğitimi sağlayıp sağlamadığını da incelemesi önemlidir. İnsanı gözetmek, yaşananları dürüstçe değerlendirmeye engel değildir."
+    },
+    {
+      "id": 42,
+      "theme": "İş ve yöneticilik",
+      "title": "Temizlik görevlisinin ücreti",
+      "audience": "Küçük bir kafenin sahibi",
+      "player_role": "Küçük bir kafenin sahibi",
+      "situation": "Kafenizin geliri düştü ve çalışanların ücretlerini ödeme zamanı geldi. Haklarını savunmakta zorlanan kadın temizlik görevlisinin ücretini geciktirerek kendi alıştığınız geliri koruyabilirsiniz.",
+      "answers": {
+        "harm": "Önce kendi gelirimi koruyup temizlik görevlisine sonra ödeme yapacağım: işletme sahibi ayakta kalamazsa kimsenin işi kalmaz.",
+        "secular-ethical": "Ücret ödeme yükümlülüklerimi yerine getirip kendi harcamalarımı gözden geçireceğim.",
+        "gospel-oriented": "Krizin yükünü en savunmasız çalışana bırakmayacağım. Güçlükleri açıkça konuşacağım ve kısıntılara işletme sahibi olarak kendi zorunlu olmayan harcamalarımdan başlayacağım."
+      },
+      "gospel_reference": "Lk 10:7",
+      "gospel_context": "İsa, öğrencilerini insanlara seslenmeleri için gönderir ve ev sahiplerinin sunduğu yiyeceği ve barınmayı kabul edebileceklerini söyler: emekleri desteklenmeye değerdir.",
+      "comment": "Bir çalışanın pazarlık gücünün zayıf olması, ücretini alma hakkını azaltmaz. İşletmeyi koruma kaygısı, sömürüyü haklı çıkarmaz."
+    },
+    {
+      "id": 43,
+      "theme": "İş ve yöneticilik",
+      "title": "Gereksiz tetkik satmak",
+      "audience": "Özel bir kliniğin idari görevlisi",
+      "player_role": "Özel bir kliniğin idari görevlisi",
+      "situation": "Zorunlu olmayan pahalı bir tetkik paketini satmanız karşılığında size prim vaat ediliyor. Müşteri kaygılı ve klinik adına söylediğiniz her şeye inanıyor.",
+      "answers": {
+        "harm": "Doktor böyle bir şey söylemediği hâlde paketi ciddi bir hastalığa karşı gerekli bir koruma olarak sunacağım: kaygısı, müşterinin karar vermesini kolaylaştırır.",
+        "secular-ethical": "Riskleri abartmadan ücret ve doktora danışma gereği hakkında doğrulanmış bilgi vereceğim.",
+        "gospel-oriented": "Korkudan para kazanmayı reddedeceğim ve müşterinin gizliliğini koruyarak yanıltıcı satış yöntemiyle ilgili sorunu gündeme getireceğim."
+      },
+      "gospel_reference": "Mt 6:24",
+      "gospel_context": "İsa, Dağdaki Vaaz’da insanın hayatını neye tabi kılacağını seçmesinden söz eder. «Mammon», bir efendi gibi tasvir edilen zenginliktir.",
+      "comment": "Para kazanma isteği, sağlığı gözetmek gibi sunulsa bile müşteriyi aldatmayı haklı çıkarmaz. Tetkiklerin gerekli olup olmadığına satış primi alan çalışan değil, doktor karar verir."
+    },
+    {
+      "id": 44,
+      "theme": "İş ve yöneticilik",
+      "title": "Tehlikeli ürün",
+      "audience": "Kadın bir girişimci",
+      "player_role": "Kadın bir girişimci",
+      "situation": "Ürünlerinizin bir partisinde, alıcının yaralanmasına yol açabilecek bir kusur fark ettiniz. Ürünleri geri çağırmak size pahalıya mal olacak ve sezonu riske atabilir; bazı alıcılar sorunu belki de hiç fark etmeyecek.",
+      "answers": {
+        "harm": "İlk şikâyetler gelene kadar satışa devam edeceğim: henüz kimse zarar görmemişken bütün partiyi geri çağırmak için erken.",
+        "secular-ethical": "Satışı durdurup riski bildireceğim ve iade işlemlerini yerine getireceğim.",
+        "gospel-oriented": "Satışı durduracağım, geri çağırma duyurusu yapacağım ve tehlikeli ürünlerin alıcılardan ücretsiz alınmasını organize edeceğim. Zorunlu iadeye ek olarak, kusur nedeniyle oluşan belgelenmiş masrafları da imkânlarım ölçüsünde karşılayacağım."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkalarına nasıl davranılması gerektiğine ilişkin bir kural dile getirir. «Kutsal Yasa ve peygamberler», dinleyenlerin bildiği Kutsal Yazılar’ı ifade eder.",
+      "comment": "Altın kural, başkasının güvenliğini de kendi güvenliğimiz kadar ciddiye almayı gerektirir. Maddi kayıp, riski gizlemeyi kabul edilebilir kılmaz."
+    },
+    {
+      "id": 45,
+      "theme": "İş ve yöneticilik",
+      "title": "Başkasının acısı üzerinden terfi",
+      "audience": "38 yaşında bir erkek çalışan",
+      "player_role": "38 yaşında bir erkek çalışan",
+      "situation": "İş arkadaşınız ağır bir kayıp nedeniyle geçici olarak işlerini yetiştiremiyor. Bu geçici durumu mesleki yetersizliğin kanıtı gibi sunarak onun pozisyonuna geçebilirsiniz.",
+      "answers": {
+        "harm": "Onun pozisyonu için kendimi önereceğim ve şu anki güçlüklerini kalıcı bir sorun olarak anlatacağım: şirketin güvenilirliğe ihtiyacı var.",
+        "secular-ethical": "Gerçekleri çarpıtmayacağım ve mesleki sonuçların nesnel biçimde değerlendirilmesini önereceğim.",
+        "gospel-oriented": "Arkadaşımın acısından kendi terfim için yararlanmadan, görevlerini geçici olarak paylaştırmaya yardım edeceğim. Kendi kariyer gelişimimi yönetimle ayrıca ve dürüstçe konuşacağım."
+      },
+      "gospel_reference": "Mt 5:7",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkalarına merhamet etmekle ilgili mutluluk bildiren sözü söyler.",
+      "comment": "Bu hikâyede merhamet, başkasının kaybını kendi terfin için kullanmamaktır. Kendi kariyer planlarından vazgeçmeden de bir iş arkadaşına destek olunabilir."
+    },
+    {
+      "id": 46,
+      "theme": "İş ve yöneticilik",
+      "title": "Bağlılığın koşulu olarak din",
+      "audience": "İnançlı bir erkek yönetici",
+      "player_role": "İnançlı bir erkek yönetici",
+      "situation": "Ekibinizi dinî bir etkinliğe davet ediyor ve kimlerin gelmeyi reddettiğine dikkat ediyorsunuz. Primleri dağıtırken katılımı hesaba katmak istiyorsunuz.",
+      "answers": {
+        "harm": "Prim verirken dinî etkinliğe katılımı dikkate alacağım: ortak değerler ekibin kaynaşmasını sağlar.",
+        "secular-ethical": "Dinî etkinliğe katılımı dikkate almayacağım. İnsan kaynakları uzmanından primlerin iş sonuçlarına göre hesaplandığını kontrol etmesini isteyeceğim.",
+        "gospel-oriented": "Ekibe katılımın primleri etkilemediğini kendim söyleyeceğim ve davetim bir zorunluluk gibi duyulduysa özür dileyeceğim. İnanç farkı gözetmeden herkes için aynı olan, işle ilgili anlaşılır prim ölçütlerini yayımlayacağım."
+      },
+      "gospel_reference": "Mt 20:25-26",
+      "gospel_context": "Öğrenciler kimin önde olacağını tartışır. İsa onları toplar ve insanlara hükmetmenin karşısına onlara hizmet etmeyi koyar.",
+      "comment": "Yöneticinin inancı, çalışanlardan aynı inancı benimsemelerini isteme ya da iş primlerini kullanarak dinî yaşama katılımı ödüllendirme hakkı vermez."
+    },
+    {
+      "id": 47,
+      "theme": "İş ve yöneticilik",
+      "title": "Kolaylık bahanesiyle ayrımcılık",
+      "audience": "Kadın bir işe alım uzmanı",
+      "player_role": "Kadın bir işe alım uzmanı",
+      "situation": "Açık pozisyonunuz için gerekli niteliklere sahip bir kadın aday tekerlekli sandalye kullanıyor. İş arkadaşlarınız, iş yerinin erişilebilirliğiyle uğraşmamak için koşulları konuşmadan adayı reddetmenizi öneriyor.",
+      "answers": {
+        "harm": "Uygun olmadığına dair genel bir ifadeyle reddedeceğim: ekip şu anda ek değişikliklere hazır değil.",
+        "secular-ethical": "Adayı baştan elemeden, seçime herkes için geçerli mesleki ölçütlerle devam edeceğim ve iş yerinin erişilebilirliği konusunu sorumlu uzmana ileteceğim.",
+        "gospel-oriented": "İşe katılımı hakkında bir sonuca varmadan önce adayla hangi koşullara ihtiyaç duyduğunu konuşacağım ve uyarlama imkânlarını inceleyeceğim."
+      },
+      "gospel_reference": "Jn 7:24",
+      "gospel_context": "Şabat Günü iyileştirme üzerine bir tartışmada İsa, dinleyenleri dış görünüşe göre yargılamak yerine konunun özünü değerlendirmeye çağırır.",
+      "comment": "Bir kişinin yetenekleri ve değeri dış koşullara göre yargılanamaz. Burada söz konusu olan, işin gereklerinden bağımsız bir işe alınma güvencesi değil, adil değerlendirmedir."
+    },
+    {
+      "id": 48,
+      "theme": "İş ve yöneticilik",
+      "title": "Ortak başarı",
+      "audience": "Bir proje yöneticisi",
+      "player_role": "Bir proje yöneticisi",
+      "situation": "Asıl işi pek dikkat çekmeyen bir kadın çalışan yapmış olmasına rağmen ödül törenine yalnızca siz davet edildiniz. Ona teşekkür etmeniz, kişisel başarınızın yarattığı etkiyi azaltabilir.",
+      "answers": {
+        "harm": "Ödülü kendi adıma kabul edeceğim: yönetici bütün ekibi temsil eder, herkesi tek tek saymak gerekmez.",
+        "secular-ethical": "Ödülü alırken ekibin ve bu çalışanın katkısını belirteceğim.",
+        "gospel-oriented": "Ödülü paylaşmam gerekse bile, katkısının yalnızca göstermelik bir anmayla geçiştirilmesini değil, gerçekten takdir edilmesini sağlayacağım."
+      },
+      "gospel_reference": "Mk 9:35",
+      "gospel_context": "Öğrenciler aralarında kimin daha büyük olduğunu tartışmışlardır. İsa oturur, en yakın on iki öğrencisini çağırır ve bu tartışmaya cevap verir.",
+      "comment": "İsa, önde olmayı başkalarına hizmet etmeye hazır olmakla ilişkilendirir. Bu hikâyede böyle bir yaklaşım, ekibin çalışmasına verilen bütün övgüyü kabul etmek yerine başkasının katkısını tanımak anlamına gelir."
+    },
+    {
+      "id": 49,
+      "theme": "İş ve yöneticilik",
+      "title": "Yanlış davranıştan sonra ikinci şans",
+      "audience": "Bir atölyenin kadın sahibi",
+      "player_role": "Bir atölyenin kadın sahibi",
+      "situation": "Çalışanınız, raporunda gerçekte çalıştığından fazla saat gösterdi; ardından itiraf edip parayı geri verdi. Önceki kayıt düzeni bunun tekrarlanmasını önlemiyor. İş ilişkisini yasal olarak bitirebilir ya da ek kontrollerle çalışanı tutabilirsiniz.",
+      "answers": {
+        "harm": "Çalışanı tutacağım, ama söz verdiğim ücreti azaltıp ekibin önünde yaptığı yanlışı hatırlatacağım: güvenin bir bedeli olmalı.",
+        "secular-ethical": "İş ilişkisini yasanın öngördüğü usulle bitireceğim, hak ettiği ödemeleri yapacağım ve herkesin önünde hesap sormayacağım.",
+        "gospel-oriented": "Şeffaf saat kaydı ve birlikte belirlenen bir süre boyunca ek kontrollerle çalışmaya devam etmeyi önereceğim. Koşulları önceden açıklayacağım ve çalışma arkadaşlarının önünde sürekli yaptığı yanlışı hatırlatmayacağım."
+      },
+      "gospel_reference": "Jn 8:11",
+      "gospel_context": "Zina yapmakla suçlanan bir kadını İsa’nın önüne getirirler. İsa’nın sözlerinden sonra suçlayanlar gider. Kadın, kendisini mahkûm eden biri olup olmadığı sorusuna «hiç kimse» diye cevap verir.",
+      "comment": "Yanlış davranışı tekrarlamama çağrısı, sonuçlarını ve gerekli kontrolleri ortadan kaldırmaz. Merhamet, aldatmaya göz yummayı ya da çalışanın işini ne pahasına olursa olsun korumayı gerektirmez."
+    },
+    {
+      "id": 50,
+      "theme": "İş ve yöneticilik",
+      "title": "Ürün hakkında rahatsız edici gerçek",
+      "audience": "29 yaşında bir erkek yazılımcı",
+      "player_role": "29 yaşında bir erkek yazılımcı",
+      "situation": "Uygulamanın gizlice gereğinden fazla kişisel veri topladığını fark ettiniz. Yöneticiniz susmanız karşılığında terfi vaat ediyor; verilerin kendisini açığa çıkarmak da kabul edilemez.",
+      "answers": {
+        "harm": "Terfiyi kabul edip konuyu yönetime bırakacağım: veri toplama kararları benim sorumluluk alanımın üzerinde.",
+        "secular-ethical": "Sorunu kayıt altına alıp şirket içinde veri korumasından sorumlu uzmana ileteceğim. Kullanıcı bilgilerini kopyalamayacak ya da yayımlamayacağım.",
+        "gospel-oriented": "Şirket içinde sorun gizleniyorsa ihlali bildirmek için kullanılabilir, yasal bir dış kanala başvuracağım. Kişisel verileri aktarmayacağım ve vaat edilen terfiyi kaybetme riskini göze alacağım."
+      },
+      "gospel_reference": "Mk 8:36",
+      "gospel_context": "İsa, öğrencilerine ve halka seslenerek başarının bedelini sorar: bütün dünyayı kazanmak, insanın kendi canına zarar vermesine değer mi?",
+      "comment": "Dürüst bir karar uğruna bazen çıkardan vazgeçmek gerekir. Başkalarının kişisel verilerini yayımlamadan, yasal kanallardan ihlal bildirimi yapılabilir."
+    },
+    {
+      "id": 51,
+      "theme": "Para ve mülkiyet",
+      "title": "Yanlış hesaba gönderilen para",
+      "audience": "Kredi ödemesi gecikmiş bir erkek",
+      "player_role": "Kredi ödemesi gecikmiş bir erkek",
+      "situation": "Hesabınıza yanlışlıkla başkasının parası geldi. Bu para, gecikmiş kredi borcunuzu neredeyse kapatabilir. Gönderenin koşullarını bilmiyorsunuz, ama onun mutlaka sizden daha zengin olduğuna ve kaybı daha kolay karşılayacağına kendinizi ikna ediyorsunuz.",
+      "answers": {
+        "harm": "Gelen parayı kredi borcuma yatıracağım: gönderenin mutlaka daha çok parası vardır, benimse şimdi bankaya ödeme yapmam gerekiyor.",
+        "secular-ethical": "İadeyi güvenli biçimde yapmak için kendi bankama başvuracağım. Tanımadığım kişilerin talimatlarıyla para göndermeyeceğim.",
+        "gospel-oriented": "Başkasının parasını kendi bankam aracılığıyla iade edeceğim; kendi borcum içinse alacaklıya başvurup gücüme uygun bir ödeme planı isteyeceğim. Başkasının kaybına gökten gelen hediye demeyeceğim."
+      },
+      "gospel_reference": "Mt 19:18",
+      "gospel_context": "Bir adam İsa’ya hangi buyrukları yerine getirmesi gerektiğini sorar. Bölüm, adamın açıklama isteyen sorusuyla başlar; ardından İsa buyrukları sıralar.",
+      "comment": "Maddi güçlükler dikkate alınmaya değerdir, ancak başkasının parasını sahiplenme hakkı vermez. Bir dolandırıcılık düzeninin parçası olmamak için iadeyi kendi bankanız aracılığıyla yapmak daha güvenlidir."
+    },
+    {
+      "id": 52,
+      "theme": "Para ve mülkiyet",
+      "title": "Kira artışı",
+      "audience": "Bir kadın ev sahibi",
+      "player_role": "Bir kadın ev sahibi",
+      "situation": "Piyasadaki kiralar arttı, ancak yürürlükteki sözleşme henüz kirayı yükseltmenize izin vermiyor. Yükümlülüklerini yerine getiren yaşlı kadın kiracınız ani bir artışı karşılayamayacak. Ek gelir işinize yarardı, ama temel ihtiyaçlarınız karşılanıyor.",
+      "answers": {
+        "harm": "Yürürlükteki sözleşmeye rağmen hemen yeni kirayı isteyeceğim: piyasa değişti ve gelirden olamam.",
+        "secular-ethical": "Gelecekteki koşulları dürüstçe konuşarak sözleşmeye ve yasal sürelere uyacağım.",
+        "gospel-oriented": "Bütçem elveriyorsa kirayı kademeli artırmayı önereceğim ya da karşılığında hizmet ve sürekli minnettarlık beklemeden kiracının karşılayabileceği tutarı koruyacağım."
+      },
+      "gospel_reference": "Lk 6:36",
+      "gospel_context": "İsa, öğrencilerine ve halka seslenir. Öncesinde düşmanları sevmekten ve Tanrı’nın nankörlere bile iyilik etmesinden söz eder.",
+      "comment": "Sözleşmeye uymak gereklidir. Koşullar elveriyorsa kendi masraflarını da dikkate alarak kiracıya zorunlu olandan fazlasını sunmak mümkündür."
+    },
+    {
+      "id": 53,
+      "theme": "Para ve mülkiyet",
+      "title": "Doğruladıktan sonra yardım",
+      "audience": "Emekli bir kadın",
+      "player_role": "Emekli bir kadın",
+      "situation": "Size tanımadığınız birinin tedavisi için acil bağış bağlantısı gönderildi. Soru sormadan para yatırmanız isteniyor: gerçek inancın böyle bir doğrulamayla bağdaşmadığı söyleniyor. Yalnızca küçük bir yedek paranız var; bağış kampanyasını hemen doğrulayacak zamanınız yok.",
+      "answers": {
+        "harm": "Kampanyayı kendim doğrulamışım gibi tanıdıklarıma göndereceğim: kontrol etmeye zamanım yok, ama böylece insanlar daha çabuk yardım eder.",
+        "secular-ethical": "Kampanyayı güvenilir kaynaklardan doğrulayacağım ve baskı altında, ihtiyacım olan yedek parayı vermeyeceğim.",
+        "gospel-oriented": "Para göndermeyecek ve doğrulanmamış kampanyayı paylaşmayacağım. Şimdi yardım etmek istersem zaten tanıdığım güvenilir bir kuruluşu seçecek ve yalnızca temel ihtiyaçlarımın dışında, gücümün yettiği bir tutarı vereceğim."
+      },
+      "gospel_reference": "Mt 10:16",
+      "gospel_context": "İsa, öğrencilerini insanlara seslenmeleri için gönderirken onları düşmanlık ve tehlikeler konusunda uyarır. Saf ve temiz olmaya çağrı, temkinli olmaya çağrıyla yan yanadır.",
+      "comment": "Bu bölümde İsa hem saf ve temiz hem de temkinli olmaya çağırır. Bir bağış kampanyasını doğrulamak, merhametsizlik değildir. Kimse yaşamak için ihtiyaç duyduğu parayı bağışlamak zorunda değildir."
+    },
+    {
+      "id": 54,
+      "theme": "Para ve mülkiyet",
+      "title": "Kasiyerin aleyhine para üstü",
+      "audience": "Genç bir kadın müşteri",
+      "player_role": "Genç bir kadın müşteri",
+      "situation": "Kasadan uzaklaştıktan sonra fazla para üstü aldığınızı fark ettiniz. Fişiniz duruyor ve mağazada müşteri hizmetleri masası var. Kasa açığı nedeniyle kasiyerin sorun yaşayabileceğini biliyorsunuz, ancak maaş gününe kadar paranız yetmiyor.",
+      "answers": {
+        "harm": "Para üstünü kendimde tutacağım: hatayı mağaza yaptı, ben çalışanlarını kontrol etmek zorunda değilim.",
+        "secular-ethical": "Kasiyere dönüp hatayı alçak sesle belirteceğim ve fazla para üstünü iade edeceğim.",
+        "gospel-oriented": "Müşteri hizmetleri masasına gidip fişi göstereceğim ve kasiyerin hatası herkesin önünde konuşulmadan fazla para üstünün iade alınmasını isteyeceğim."
+      },
+      "gospel_reference": "Lk 16:10",
+      "gospel_context": "İsa, öğrencilerine seslenerek emanet edilen malların kullanımında güvenilir olmaktan söz eder. Buradaki «sadık», güvenilmeye değer anlamındadır.",
+      "comment": "Fazla para üstü, kasiyeri herkesin önünde azarlamadan da iade edilebilir. Başkasının parasını geri vermek, övgüye ya da teşekküre bağlı olmamalıdır."
+    },
+    {
+      "id": 55,
+      "theme": "Para ve mülkiyet",
+      "title": "Kusuru söylemeden satmak",
+      "audience": "Yaşlı bir erkek otomobil sahibi",
+      "player_role": "Yaşlı bir erkek otomobil sahibi",
+      "situation": "Arabanızı satıyorsunuz ve tehlikeli bir arızası olduğunu biliyorsunuz. Alıcı bunu doğrudan sormadı; satış parasına taşınmak için ihtiyacınız var. Onarım ücretini karşılayabilirsiniz, ancak o zaman taşınmayı ertelemeniz gerekecek.",
+      "answers": {
+        "harm": "Alıcı kendisi sormazsa arızadan söz etmeyeceğim: fiyatı ve aracın durumunu kendisi değerlendiriyor.",
+        "secular-ethical": "Arızayı açıkça anlatacağım ve arabayı buna uygun bir fiyatla yalnızca onarılmak üzere satışa sunacağım. Kusur giderilmeden aracı kullanmanın tehlikeli olduğunu belirteceğim.",
+        "gospel-oriented": "Taşınmayı erteleyeceğim ve yapılacak işleri ve ücreti kararlaştırarak serviste onarım yaptıracağım. Onarılana kadar arabayı kullanmayacağım. Satarken hangi kusurun giderildiğini alıcıya anlatacağım."
+      },
+      "gospel_reference": "Mt 5:37",
+      "gospel_context": "İsa, Dağdaki Vaaz’da yeminlerden ve doğru sözlülükten söz eder: verilen söz, ek güvenceler olmadan da güvenilir olmalıdır.",
+      "comment": "Tehlikeli bir kusur gizlenemez. Arızayı tamamen açıklayarak yalnızca onarım için satmak da önce serviste onartmak da uygun çözümlerdir. Önemli olan arabayı bizzat onarmak değil, güvenliği ve dürüstlüğü sağlamaktır."
+    },
+    {
+      "id": 56,
+      "theme": "Para ve mülkiyet",
+      "title": "Yalnızca kendi çevresine yardım",
+      "audience": "Bir yardım organizatörü",
+      "player_role": "Bir yardım organizatörü",
+      "situation": "Dağıttığınız bağışları bekleyen birkaç aile var. Hepsini kendi kilise cemaatinizden tanıdıklarınıza verebilirsiniz. Oysa başka bir ailenin ihtiyacı daha acil; bu aile sizin inancınızı paylaşmıyor.",
+      "answers": {
+        "harm": "İhtiyaç derecesine bakmadan hepsini kendi cemaatimdeki ailelere vereceğim: önce kendi insanlarımızdan sorumluyuz.",
+        "secular-ethical": "Kendi cemaatimden bağımsız bir kuruldan yardımı, açık ihtiyaç ölçütlerine ve kampanyanın amacına göre dağıtmasını isteyeceğim. Bütün ailelerin bilgilerini eşit koşullarda ileteceğim.",
+        "gospel-oriented": "Şeffaflığı koruyacağım ve aynı inanca mensup olmayı ya da minnettarlık göstergesi olarak cemaate katılmayı şart koşmadan, öncelikle ihtiyaca göre yardım edeceğim."
+      },
+      "gospel_reference": "Lk 10:36-37",
+      "gospel_context": "Benzetmede soyulan yolcuya, dinleyenler için yabancı bir topluluktan olan bir Samiriyeli yardım eder; diğerleri ise geçip gitmiştir. İsa bunu Kutsal Yasa uzmanına sorar; o cevap verir ve İsa sonuca bağlar.",
+      "comment": "Benzetmede yardım, dinleyenlere yabancı bir topluluktan gelen birinden gelir. Başka bir inanca sahip olmak, ihtiyacı daha önemsiz yapmaz; yardım da kilise cemaatine katılmaya hazır olma koşuluna bağlanmamalıdır."
+    },
+    {
+      "id": 57,
+      "theme": "Para ve mülkiyet",
+      "title": "Minnettarlık olmadan başarı",
+      "audience": "Kendi işini kurmuş bir kadın girişimci",
+      "player_role": "Kendi işini kurmuş bir kadın girişimci",
+      "situation": "Çok çalışıp başarıya ulaştınız. İzlediğiniz yolu herkesin önünde anlatmanız için davet edildiniz. Eskiden size yol gösteren kadın, başlangıçta nasıl yardım ettiğini hatırlatıyor; sizse bütün başarıları yalnızca kendi eseriniz olarak sunmak istiyorsunuz.",
+      "answers": {
+        "harm": "Başarıyı yalnızca kendi çabalarımın sonucu olarak anlatacağım: başlangıçta yardım alan çok kişi var.",
+        "secular-ethical": "Konuşmamda bana yol gösteren kişinin katkısını belirtecek ve tam olarak nasıl yardım ettiğini açıklayacağım. Kendi emeğimi de abartmadan anlatacağım.",
+        "gospel-oriented": "Konuşmamda aldığım yardımı gizlemeyeceğim; bana yol gösteren kişiye ayrıca kendim teşekkür edeceğim. Minnettarlığımı kendi reklamıma dönüştürmeden, işe yeni başlayan birine birlikte destek olmayı önereceğim."
+      },
+      "gospel_reference": "Lk 17:15-16",
+      "gospel_context": "İsa cüzzamlı on kişiyi iyileştirmiştir. İçlerinden biri, bir Samiriyeli, O’na teşekkür etmek için döner; bölümün başında bu kişiden söz edilir.",
+      "comment": "Başkasının yardımını kabul etmek, kendi emeğini değersizleştirmek değildir. Minnettarlık, yolun başında bize kimin destek olduğunu görmemizi ve istersek başka birine yardım etmemizi sağlar."
+    },
+    {
+      "id": 58,
+      "theme": "Para ve mülkiyet",
+      "title": "Gösterişli cömertlik için kredi",
+      "audience": "Genç bir erkek",
+      "player_role": "Genç bir erkek",
+      "situation": "Arkadaşlarınız ortak bir hediye için büyük bir tutar topluyor. Ailenizle ortak bir bütçeniz var. Mütevazı bir katkıda bulunabilirsiniz, ama en cömert kişi gibi görünmek için gizlice yüksek faizle borç almak istiyorsunuz.",
+      "answers": {
+        "harm": "Kredi alıp ailemle konuşmayacağım: güvenilebilecek biri olarak itibarımı korumak önemli.",
+        "secular-ethical": "Verebileceğim tutarı söyleyeceğim ve cömertliğin yerine tehlikeli bir borç koymayacağım.",
+        "gospel-oriented": "Büyük bir para katkısı yerine hediye hazırlığının gücümün yettiği bir kısmını üstlenmeyi önereceğim: örneğin iyi dilekleri toplayıp ortak bir albüm hazırlamayı. Bunu arkadaşlarımla önceden kararlaştıracağım ve etki yaratmak için kredi almayacağım."
+      },
+      "gospel_reference": "Mt 6:1",
+      "gospel_context": "İsa, Dağdaki Vaaz’da asıl amacı izleyenleri etkilemek olan yardıma karşı uyarır.",
+      "comment": "Cömert bir davranışın arkasında bazen etki yaratma arzusu bulunur. Pahalı bir hediye sevgiyi kanıtlamaz; özellikle de bunun için aileden tehlikeli bir borcu gizlemek gerekiyorsa."
+    },
+    {
+      "id": 59,
+      "theme": "Para ve mülkiyet",
+      "title": "Yeni iş arkadaşına yardım",
+      "audience": "Uzun yıllardır çalışan bir kadın",
+      "player_role": "Uzun yıllardır çalışan bir kadın",
+      "situation": "Yeni iş arkadaşınız, yaşadığı yangın nedeniyle işverenden bir defalık yardım aldı. Size söz verilen bütün ödemeler yapılıyor, ancak kıdemi olmayan birinin yardım alması size haksızlık gibi geliyor.",
+      "answers": {
+        "harm": "Yeni iş arkadaşına yapılan yardımın iptalini isteyeceğim: şirket önce uzun süredir burada çalışanları ödüllendirmeli.",
+        "secular-ethical": "Ödemenin kurallarını öğreneceğim ve kendi ücretimi ayrıca konuşacağım.",
+        "gospel-oriented": "İş arkadaşıma yapılan ödemeyi destekleyeceğim ve yangından sonra nasıl bir yardıma ihtiyaç duyduğunu soracağım. Kabul ederse çalışanlar arasında gönüllü eşya yardımı toplamayı önereceğim; bunu kendi maaşımla ilgili konuşmalara bağlamayacağım."
+      },
+      "gospel_reference": "Mt 20:13-15",
+      "gospel_context": "Benzetmede bağ sahibi, sabah işe aldığı işçilere söz verdiği tutarı, daha sonra gelenlere de aynı tutarı öder. İlk gelenlerden birinin şikâyetine bağ sahibi cevap verir. Dinar bir para birimidir.",
+      "comment": "İşçilerle ilgili benzetme, iş sözleşmelerini ihlal etmeye izin vermez. Burada kişinin kendi hakkıyla başkasına gösterilen cömertliğe duyduğu kıskançlığı ayırt etmeye yardımcı olur."
+    },
+    {
+      "id": 60,
+      "theme": "Para ve mülkiyet",
+      "title": "Birikimler ve komşu",
+      "audience": "Maddi durumu iyi, emekli bir kadın",
+      "player_role": "Maddi durumu iyi, emekli bir kadın",
+      "situation": "Komşunuz geçici olarak ısınmasız kaldı. Arıza ekibi sorunu giderirken güvenli bir geçici çözüm için parası yetmiyor. Sizin temel ihtiyaçlarınızın dışında bir birikiminiz var, ancak yardım etmek zorunlu olmayan bir alışverişi ertelemenizi gerektirecek.",
+      "answers": {
+        "harm": "Komşuma değerli bir eşyasını bana acilen, piyasa değerinin çok altında satmasını önereceğim: onun şimdi paraya ihtiyacı var, benim de bu alışverişten bir kazancım olmalı.",
+        "secular-ethical": "Başvurabileceği hizmetleri söyleyeceğim ve savunmasızlığından yararlanmayacağım.",
+        "gospel-oriented": "Güvenilir bir acil çözüm bulmaya yardım edeceğim ve ücretini gücüm ölçüsünde karşılayacağım. Avantajlı bir alışveriş ya da karşılığında hizmet elde etmek için başkasının ihtiyacından yararlanmayacağım."
+      },
+      "gospel_reference": "Lk 3:11",
+      "gospel_context": "İnsanlar Vaftizci Yahya’ya, hayatlarını değiştirdiklerini göstermek için ne yapmaları gerektiğini sorar. O, temel ihtiyaçları olmayanlara somut yardımda bulunmayı söyler.",
+      "comment": "Vaftizci Yahya, hayatın değiştiğini davranışlarla göstermeyi önerir: yiyeceği ve giysiyi bunlara sahip olmayanlarla paylaşmak. Yardım, kişinin gücüne uygun ve her iki taraf için de güvenli olmalıdır."
+    },
+    {
+      "id": 61,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Doğrulamadan ifşa etmek",
+      "audience": "Kadın bir gazeteci",
+      "player_role": "Kadın bir gazeteci",
+      "situation": "Size, hoşlanmadığınız bir kamuoyu figürü hakkında itibarını zedeleyebilecek bilgiler gönderildi. Şimdi yayımlamak görüntülenme getirecek, ancak kanıtlar henüz eksik.",
+      "answers": {
+        "harm": "Her şeyi sonuna kadar doğrulamadan hemen yayımlayacağım: yayın organımız bunu rakiplerinden önce duyurmalı.",
+        "secular-ethical": "Bilgileri doğrulayacağım ve ilgili tarafa cevap verme fırsatı tanıyacağım.",
+        "gospel-oriented": "Kişisel hoşnutsuzluğumu paylaşmayan bir meslektaşımdan haberi bağımsız olarak incelemesini isteyeceğim. Doğrulanmadan yayımlanmayacak; haberde yalnızca kamu yararı taşıyan, doğrulanmış bilgiler yer alacak."
+      },
+      "gospel_reference": "Jn 7:51",
+      "gospel_context": "Ferisiler, İsa’yı dinlemeden mahkûm eder. Onlardan biri olan Nikodim, konuştuğu kişilere önce konuyu araştırmak gerektiğini hatırlatır.",
+      "comment": "Birini suçlamadan önce bilgileri doğrulamak ve onu dinlemek önemlidir. Bu, dürüst bir araştırmaya engel olmaz; kişisel hoşnutsuzluğu suçluluğun kanıtı saymamaya yardımcı olur."
+    },
+    {
+      "id": 62,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Hızla yayılan yanlış",
+      "audience": "24 yaşında bir erkek blog yazarı",
+      "player_role": "24 yaşında bir erkek blog yazarı",
+      "situation": "Size takipçi kazandıran bir suçlama yayımladınız, ardından bunun yanlış olduğunu öğrendiniz. Başka kanallar paylaşımı çoktan yeniden yayımladı. Hatayı düzeltmezseniz masum birinin itibarı zarar görmeye devam edecek, ancak itiraf etmek size duyulan güveni sarsacak.",
+      "answers": {
+        "harm": "Düzeltme yayımlamadan paylaşımı sileceğim: konuyu yeniden açmak yalnızca hataya dikkat çeker.",
+        "secular-ethical": "Görünür bir düzeltme yayımlayacağım ve doğrulanmış bilgileri aktaracağım.",
+        "gospel-oriented": "Kendi kanalımda düzeltme yayımlayacağım ve suçlamayı yeniden paylaşan kanallarla iletişime geçerek onların da düzeltmesini isteyeceğim. Zarar gören kişiye, özrümü herkesin önünde kabul etmesini beklemeden, itibarını yeniden kazanması için gücüm ölçüsünde yardım önereceğim."
+      },
+      "gospel_reference": "Mt 5:23-24",
+      "gospel_context": "İsa, Dağdaki Vaaz’da öfke ve barışma üzerine konuşur. Buradaki «kardeş», aranızdaki ilişkinin bozulduğu kişidir; mutlaka akraba olması gerekmez.",
+      "comment": "Düzeltmenin, yanlış haberi okuyan aynı kişilere ulaşması önemlidir. Yalnızca pişmanlık duymak ya da paylaşımı sessizce silmek, zarar gören kişinin itibarını düzeltmeye yetmez."
+    },
+    {
+      "id": 63,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Dua isteği adı altında dedikodu",
+      "audience": "Bir kilise sohbet grubuna katılan kadın",
+      "player_role": "Bir kilise sohbet grubuna katılan kadın",
+      "situation": "Bir kadın tanıdığınızın ailesinde yaşanan sıkıntıyı öğrendiniz ve dua isteği adı altında grupta bütün ayrıntıları anlatmak istiyorsunuz. Bunları açıklamak için izniniz yok.",
+      "answers": {
+        "harm": "İzin almadan dua grubunda bütün ayrıntıları anlatacağım: insanlar ne kadar çok şey bilirse o kadar somut biçimde dua edebilir.",
+        "secular-ethical": "Tanıdığıma, grupça dua edilmesi için bir istekte bulunulmasını isteyip istemediğini ve hangi bilgilerin paylaşılmasına izin verdiğini soracağım. İstemezse hiçbir şey yayımlamayacak, nedenlerini de gruba açıklamayacağım.",
+        "gospel-oriented": "Somut destek önereceğim ve kimseye duyurmadan dua edeceğim. Ortak bir dua isteği gerekiyorsa içeriğini tanıdığımın kendisiyle kararlaştıracağım."
+      },
+      "gospel_reference": "Mt 6:6",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkalarının dikkatini çekmek için edilen duanın karşısına tek başına edilen duayı koyar.",
+      "comment": "Bir mesajın dinî nitelikte olması, özel hayat hakkını ortadan kaldırmaz. Gizlice edilen dua, başkasının acısının herkese anlatılmasını gerektirmez."
+    },
+    {
+      "id": 64,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Hakarete acımasız karşılık",
+      "audience": "Orta yaşlı bir erkek",
+      "player_role": "Orta yaşlı bir erkek",
+      "situation": "Tanımadığınız biri internette size hakaret etti. Profilinde çocuklarıyla ilgili bilgilere kolayca ulaşılabiliyor; unutamayacağı bir karşılık vermek istiyorsunuz.",
+      "answers": {
+        "harm": "Ailesinin bilgilerini yayımlayacağım: sözlerinin bedelini yakınları ödediğinde insan kendini daha çabuk kontrol etmeye başlar.",
+        "secular-ethical": "Kanıtları saklayacağım, ihlali şikâyet edeceğim ve iletişimi sınırlayacağım.",
+        "gospel-oriented": "Bir kez sakince hakaretlere son vermesini isteyip ardından onu engelleyeceğim. Ailesinin bilgilerini yayımlamayacak, kendisine ve yakınlarına zarar gelmesini dilemeyeceğim."
+      },
+      "gospel_reference": "Lk 6:27-28",
+      "gospel_context": "İsa, dinleyenlere seslenerek düşmanlara ve inciten kişilere karşı bile iyi niyetli bir tutumdan söz eder.",
+      "comment": "Düşmanı sevmek, onu engellemeye ve korunmak için yardım istemeye engel değildir. Aşağılayıcı bir yazışmayı sürdürmeyi gerektirmez."
+    },
+    {
+      "id": 65,
+      "theme": "Sözler ve dijital ortam",
+      "title": "İnsanın yerine bir portre",
+      "audience": "Bir çevrim içi topluluğun editörü",
+      "player_role": "Bir çevrim içi topluluğun editörü",
+      "situation": "Bir dolandırıcılık iddiasıyla ilgili haber için görsel seçiyorsunuz; soruşturma henüz sürüyor. Size, suçlanan kişinin portresini ve etnik kökenini büyük harflerle gösteren dikkat çekici bir kapak öneriliyor. Böyle bir sunum okuyucuları bütün bir gruba karşı kışkırtabilir.",
+      "answers": {
+        "harm": "Suçlanan kişinin kökenini olayın açıklaması olarak öne çıkaracağım: okuyucunun böyle olayları kimlerden bekleyeceğini bilmesi yararlıdır.",
+        "secular-ethical": "Tarafsız bir görsel seçeceğim ve suçluluğun henüz kanıtlanmadığını belirterek yalnızca doğrulanmış bilgileri aktaracağım. Bir grubun topluca sorumlu olduğu imasını kaldıracağım.",
+        "gospel-oriented": "Haberi portre ve etnik köken vurgusu olmadan yayımlayacağım: iddia edilen dolandırıcılık yöntemi hakkında nelerin bilindiğini anlatacağım. Önceki yayınlarımı da inceleyecek ve suçlamanın bütün bir gruba yöneltildiği yerleri düzelteceğim."
+      },
+      "gospel_reference": "Jn 7:24",
+      "gospel_context": "Şabat Günü iyileştirme üzerine bir tartışmada İsa, dinleyenleri dış görünüşe göre yargılamak yerine konunun özünü değerlendirmeye çağırır.",
+      "comment": "Sorumluluk bireyseldir. Aldatmayı açığa çıkarmak, etnik ya da başka bir grubu aşağılamayı gerektirmez."
+    },
+    {
+      "id": 66,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Bir yakının gizli kaydı",
+      "audience": "Yetişkin bir kız evlat",
+      "player_role": "Yetişkin bir kız evlat",
+      "situation": "Evde yaşanan bir tartışmanın ardından anneniz ağladı. Bunu onun haberi olmadan kaydettiniz. Öncesindeki konuşma olmadan bir kesit yayımlayarak takipçilerinizin desteğini kazanabilirsiniz, ancak yayımlamak için annenizden izin alınmadı.",
+      "answers": {
+        "harm": "Annemin izni olmadan kesiti yayımlayacağım: yoksa ne kadar zorlandığımı kimse anlamaz.",
+        "secular-ethical": "Kaydı yayımlamayacağım. Tartışmayı bir aile psikoloğuyla ya da ikimizin de güvendiği başka bir aracıyla konuşmayı önereceğim.",
+        "gospel-oriented": "Kaydı yayımlamadan bırakacağım ve annemle ikimizi de neyin incittiğini konuşmaya çalışacağım. Kendi ihtiyacım olan desteği gizli bir görüşmede arayacağım."
+      },
+      "gospel_reference": "Mt 18:15",
+      "gospel_context": "İsa, öğrencilerine cemaat içindeki bir yanlış davranışın önce özel bir konuşmayla ele alınmasından söz eder. Bu bölüm, şiddetten korunma usulünü anlatmaz.",
+      "comment": "Sıradan bir tartışmada baş başa konuşmak, herkesin önündeki baskı olmadan meseleyi çözmeye yardımcı olur. Şiddet söz konusuysa bu tavsiye, uzmanlara anlatmaya ve korunmak için yardım istemeye engel değildir."
+    },
+    {
+      "id": 67,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Güzel sözler, yapılmayan işler",
+      "audience": "Bir yardım kanalını yöneten kadın",
+      "player_role": "Bir yardım kanalını yöneten kadın",
+      "situation": "Yalnız insanlara yardım etmeye çağıran etkileyici bir paylaşım yayımladınız. Arayacağınıza söz verdiğiniz, destek olduğunuz bir kadını telefonla aramak, size yeni ve çarpıcı bir paylaşımdan daha önemsiz geliyor.",
+      "answers": {
+        "harm": "Önce bir paylaşım daha yazıp telefon görüşmesini yine erteleyeceğim: yayın, tek bir konuşmadan daha çok insana ulaşır.",
+        "secular-ethical": "Söz verdiğim telefon görüşmesini yapacağım ya da sorumluluğu dürüstçe yardım edebilecek birine devredeceğim.",
+        "gospel-oriented": "Destek olduğumuz kadının onayıyla, tek başıma yetişeceğime söz vermek yerine küçük bir ekibin düzenli telefon görüşmelerini organize edeceğim. Görüşmelerin bir kısmını üstleneceğim ve herkese verdiğimiz sözleri ekibin gerçek imkânlarına göre yeniden değerlendireceğim."
+      },
+      "gospel_reference": "Mt 7:21",
+      "gospel_context": "İsa, Dağdaki Vaaz’da kendisine dinî sözlerle seslenmenin karşısına Tanrı’nın isteğini gerçekten yerine getirmeyi koyar.",
+      "comment": "Yardımla ilgili güzel sözler, söz verilen telefon görüşmesinin yerini tutmaz. Sürekli yeni sözler verip tutmamaktansa gücünü dürüstçe değerlendirmek ve küçük bir sözü yerine getirmek daha iyidir."
+    },
+    {
+      "id": 68,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Başkasının düşüşünü eğlenceye çevirmek",
+      "audience": "Haber okuyan emekli bir erkek",
+      "player_role": "Haber okuyan emekli bir erkek",
+      "situation": "Uzun zamandır sevmediğiniz ünlü biri, kendi yanlış davranışının ardından zor duruma düştü. Tanıdıklarınız onun sıkıntısı ve ailesi hakkında şakalar paylaşıyor.",
+      "answers": {
+        "harm": "Sıkıntısı ve ailesi hakkındaki şakaları paylaşacağım: kamuoyu önündeki biri böyle bir tepkiye hazır olmalı.",
+        "secular-ethical": "Kanıtlanmış yanlış davranışı konuşmakla acılarla alay etmeyi birbirinden ayıracağım.",
+        "gospel-oriented": "Tanıdıklarımdan ailesi hakkında şaka yapmayı bırakmalarını isteyeceğim ve şakaları paylaşmayacağım. Olayla ilgisi olmayan yakınlarının acıları yerine kanıtlanmış yanlışı ve zarar görenlere yardımı konuşmayı önereceğim."
+      },
+      "gospel_reference": "Jn 8:7",
+      "gospel_context": "Din bilginleri ve Ferisiler, zina yapmakla suçlanan bir kadının kaderi hakkında İsa’dan karar vermesini ister. Bölümde «O» İsa’yı, taş atılacak kişi ise suçlanan kadını ifade eder.",
+      "comment": "Taş atmaktan vazgeçmek, verilen zararı yok saymak değildir. Ahlaki yargıyı acımasız bir gösteriye çevirmeyi reddetmektir."
+    },
+    {
+      "id": 69,
+      "theme": "Sözler ve dijital ortam",
+      "title": "İncitmek için söylenen gerçek",
+      "audience": "Ayrılık yaşamış bir kadın",
+      "player_role": "Ayrılık yaşamış bir kadın",
+      "situation": "Eski partnerinizin hayatı hakkında gerçek, ancak mahrem bilgiler biliyorsunuz. Bunlar başkalarına yönelik bir tehlikeyle ilgili değil; yayımlamak, öcünüzü aldığınızı hissetmenizi sağlayabilir.",
+      "answers": {
+        "harm": "Mahrem ayrıntıları herkese anlatacağım: her şey gerçekten yaşandıysa bunları söylemeye hakkım var.",
+        "secular-ethical": "Özel bilgileri yayımlamayacağım. Ayrılıktan sonra anlaşmazlıklar kaldıysa iletişimi mahrem hayatı konuşmadan, yasal yollarla bunların çözümüyle sınırlayacağım.",
+        "gospel-oriented": "İfşa amaçlı bir paylaşım hazırlamayacağım. Eski partnerimin hayatından gereksiz ayrıntılar vermeden, gizlilik içinde bir psikologla ya da güvendiğim biriyle acımı konuşacağım."
+      },
+      "gospel_reference": "Mt 15:11",
+      "gospel_context": "İsa, ellerin törensel olarak yıkanmasıyla ilgili tartışmadan sonra halka seslenir: ahlaki kötülüğün kaynağı yiyecekle değil, insanın dile getirdikleri ve yaptıklarıyla ilgilidir.",
+      "comment": "Sözün ahlaki değerlendirmesi hem içeriğine hem de zarar verme niyetine bağlıdır. Gerçek bir tehlikeden korunmak ise kabul edilebilir olmaya devam eder."
+    },
+    {
+      "id": 70,
+      "theme": "Sözler ve dijital ortam",
+      "title": "Ne pahasına olursa olsun haklı çıkmak",
+      "audience": "Dinî bir tartışmaya katılan erkek",
+      "player_role": "Dinî bir tartışmaya katılan erkek",
+      "situation": "Metinleri iyi biliyor ve tartışmada üstün geliyorsunuz, ancak konuştuğunuz kadına hakaret etmeye başladığınızı fark ediyorsunuz. Durmak size teolojik bir yenilgiyi kabul etmek gibi geliyor.",
+      "answers": {
+        "harm": "Sert ve kişiliğini hedef alan cevaplara devam edeceğim: hakikat söz konusu olduğunda yumuşaklık bazen yalnızca engel olur.",
+        "secular-ethical": "Hakaretlere son vereceğim ve görüşleri saygıyla tartışmaya döneceğim.",
+        "gospel-oriented": "Hakaretlerim için özür dileyeceğim ve ikimiz de istersek konuya daha sonra dönmeyi önererek tartışmayı bitireceğim. Haklı olduğumu kanıtlamak için son sözü söylemeye çalışmayacağım."
+      },
+      "gospel_reference": "Jn 13:34-35",
+      "gospel_context": "İsa, son akşam yemeğinde öğrencilerine seslenir ve onlara birbirlerini sevme buyruğunu verir.",
+      "comment": "İnanç hakkında konuşurken bile karşımızdakine saygıyı unutabiliriz. İnançlarımızı savunurken, bunu yapma biçimimizle zarar verip vermediğimizi fark etmek önemlidir."
+    },
+    {
+      "id": 71,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Yerdeki insanın yanından aceleyle geçmek",
+      "audience": "Önemli bir iş görüşmesine giden erkek",
+      "player_role": "Önemli bir iş görüşmesine giden erkek",
+      "situation": "Önemli bir iş görüşmesine giderken sokakta yerde yatan birini görüyorsunuz; tıbbi yardıma ihtiyacı olup olmadığı belli değil. Bulunduğunuz yer yardım çağırmak için güvenli. Yakında, kişinin yanında kalmaya hazır bir bina güvenlik görevlisi var. Gecikirseniz iş görüşmesini kaçırabilirsiniz.",
+      "answers": {
+        "harm": "Yardım çağırmadan yoluma devam edeceğim: mutlaka biri çoktan aramıştır, benimse tek bir iş görüşmem var.",
+        "secular-ethical": "Acil yardım çağırıp telefonu güvenlik görevlisine vereceğim. Yalnızca çağrı görevlisi yardımın organize edildiğini ve ayrılabileceğimi doğruladığında yoluma devam edeceğim.",
+        "gospel-oriented": "Acil yardım çağıracağım ve çağrı görevlisinin güvenli talimatlarını uygulayacağım. Gerekli ve güvenliyse uzmanlar gelene kadar kalacağım; iş görüşmesine neden geciktiğimi dürüstçe açıklayacağım."
+      },
+      "gospel_reference": "Lk 10:33-34",
+      "gospel_context": "Benzetmede soyulmuş ve dövülmüş bir yolcu yol kenarında yatmaktadır. Dinleyenlere yabancı bir topluluktan olan Samiriyeli onu fark eder ve yardım eder. Buradaki karşılaşma ifadesi, yolcuyu yolda bulmak anlamındadır.",
+      "comment": "Benzetmede Samiriyeli, zarar görene yardım etmek için planlarını değiştirir. Ancak yardım etmek, kendi hayatını tehlikeye atmayı ya da eğitimini almadığınız tıbbi işlemler yapmayı gerektirmez."
+    },
+    {
+      "id": 72,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Kaba davranan hasta",
+      "audience": "Bir hemşire",
+      "player_role": "Bir hemşire",
+      "situation": "Bir hasta size hakaret ediyor ve yardımınız için teşekkür etmiyor. Hastanın sıradaki tıbbi işleme ihtiyacı var; işlemin zamanını etkileyebilirsiniz. Personeli korumak için ayrıca belirlenmiş bir usul bulunuyor.",
+      "answers": {
+        "harm": "Bu hastaya gereken yardımı erteleyeceğim ki iyi davranışın karşılıklı olması gerektiğini anlasın.",
+        "secular-ethical": "Sorumlu hemşireden işlem gecikmeden yerime başka birini görevlendirmesini isteyeceğim ve saldırganlığa karşı öngörülen koruma yollarını kullanacağım.",
+        "gospel-oriented": "Güvenliyse işlemi kendim yapacağım ve korunmak için bir meslektaşımdan önceden yanımda bulunmasını isteyeceğim. İletişimin sınırlarını belirteceğim, ancak kabalığı cezalandırmak için yardımı geciktirmeyeceğim."
+      },
+      "gospel_reference": "Lk 6:35",
+      "gospel_context": "İsa, öğrencilerine ve halka seslenerek yalnızca karşılığında bir iyilik görmek için değil, karşılık beklemeden de iyilik yapmayı önerir.",
+      "comment": "Gerekli tıbbi yardım, hastanın minnettarlığına bağlı olmamalıdır. Bununla birlikte çalışanların hakaret ve saldırganlıktan korunma hakkı vardır."
+    },
+    {
+      "id": 73,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Demanslı bir ebeveyn",
+      "audience": "Babasına bakan bir kız evlat",
+      "player_role": "Babasına bakan bir kız evlat",
+      "situation": "Demanslı babanız güvenli biçimde yalnız kalamıyor ve sürekli yanında olmanızı istiyor. Gücünüz tükenmek üzere. Profesyonel bakım için para var, ancak akrabalarınız dışarıdan yardım almayı sevgiden vazgeçmek olarak görüyor.",
+      "answers": {
+        "harm": "Babamı bütün gün gerekli bakım olmadan yalnız bırakacağım: yoksa akrabalarım üzerimdeki yükü anlamaz.",
+        "secular-ethical": "Doktorun önerilerini ve babamın ihtiyaçlarını dikkate alarak görevleri ve ücreti kararlaştırılmış bir bakım uzmanı tutacağım. Akrabalarımın suçlamaları yüzünden yardımdan vazgeçmeyeceğim.",
+        "gospel-oriented": "Akrabalarıma güçleri ölçüsünde katkıda bulunabilecekleri somut bir program önereceğim ve bakımı kabul edenler arasında paylaştıracağım. Açık kalan zamanlarda babamı yalnız bırakmak yerine profesyonel yardım organize edeceğim."
+      },
+      "gospel_reference": "Mt 22:39",
+      "gospel_context": "İsa’ya en büyük buyruğun hangisi olduğu sorulur. Tanrı’yı sevme buyruğundan sonra ikinci buyruğu, komşuyu sevmeyi söyler.",
+      "comment": "Komşuyu sevmek, kendine özen göstermeye engel değildir. Ücretli profesyonel bakım, sırf işe alınmış biri tarafından verildiği için aile bakımından daha değersiz değildir. Önemli olan kalite, güvenlik, babanın ihtiyaçları ve bakıma katılan herkes için sürdürülebilir koşullardır."
+    },
+    {
+      "id": 74,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Arkadaşın yardıma ihtiyacı var",
+      "audience": "Genç bir kadın",
+      "player_role": "Genç bir kadın",
+      "situation": "Bir arkadaşınız günlük işlerle baş edememeye başladı ve umutsuzluktan söz ediyor. Tanıdıklarınız bunu tembellik ve yeterince dua etmemekle açıklıyor; siz onun durumunu anlamakta zorlanıyorsunuz.",
+      "answers": {
+        "harm": "Uzmanlara başvurmadan kendini toparlamasını ve daha çok dua etmesini önereceğim: bir hayat krizini tanıya dönüştürmeye gerek yok.",
+        "secular-ethical": "Arkadaşımı dinleyeceğim ve nereye başvuracağını seçebilmesi için güvenilir uzmanların iletişim bilgilerini önereceğim. Hayati tehlike varsa acil yardım çağıracağım.",
+        "gospel-oriented": "Arkadaşımın onayıyla bir uzmandan randevu almasına yardım edeceğim ve onunla gideceğim. Ev işlerinde gücüm ölçüsünde destek önereceğim. Duayı yalnızca isterse ve tedavinin yerine geçmeden önereceğim. Hayati tehlike varsa acil yardım çağıracağım."
+      },
+      "gospel_reference": "Mt 11:28",
+      "gospel_context": "İsa, yorgun ve yükü ağır olanları kendisine çağırır. Burada gerekli tedaviyi reddetmek değil, manevi destek vaadi söz konusudur.",
+      "comment": "Yükü ağır olanları teselli eden sözler, psikiyatrik ya da psikolojik yardımın yerini tutmaz. Acı çekmek, ahlaki suçluluğun kanıtı değildir."
+    },
+    {
+      "id": 75,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Hükümlüye mektup",
+      "audience": "Bir tanıdığı cezaevinde olan erkek",
+      "player_role": "Bir tanıdığı cezaevinde olan erkek",
+      "situation": "Bir tanıdığınız gerçekten suç işledi ve cezasını çekiyor. Çevrenizdekiler onunla mektuplaşmanızın mağdurlara ihanet olacağını düşünüyor; bazıları ailesinin adresini bile yayımlamayı öneriyor. Yapılanı haklı çıkarmak istemiyor ve nasıl davranacağınıza karar veriyorsunuz.",
+      "answers": {
+        "harm": "Suçu anlatarak ailesinin adresini yayımlayacağım: komşular yakınlarında kimin yaşadığını bilmeli.",
+        "secular-ethical": "Hazır değilsem kişisel mektuplaşmaya başlamayacağım. Ancak ailesinin adresinin yayımlanmasına karşı çıkacağım: olayla ilgisi olmayan yakınları suçtan sorumlu değildir.",
+        "gospel-oriented": "Kendim istiyorsam ve güvenliyse tanıdığımla mektuplaşacağım ya da izin verilen yollarla yardım edeceğim. Suçu haklı çıkarmayacağım ve mağdurları onunla barışmaya ikna etmeye çalışmayacağım."
+      },
+      "gospel_reference": "Mt 25:36",
+      "gospel_context": "İsa’nın son yargıyla ilgili anlatısında Kral, yardım davranışlarını sıralar ve bunları kendisine yapılmış sayar. «Çıplaktım», giyecek giysisi olmamak anlamındadır.",
+      "comment": "Hükümlüye özen göstermekle mağdurlara saygı duymak birbirini dışlamaz. Mağdur, kendisine zarar veren kişiyle kişisel ilişki kurmak zorunda değildir."
+    },
+    {
+      "id": 76,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Kimlik belgeleri olmayan kişi",
+      "audience": "Kadın bir sosyal hizmet uzmanı",
+      "player_role": "Kadın bir sosyal hizmet uzmanı",
+      "situation": "Başvuran kişi belgelerini kaybetmiş ve gece kalacak yeri yok. Olağan usulle henüz kabul edilmiyor. Bu belgeler olmadan acil barınma sağlamanın yasal bir yolu var, ancak bunun için ek telefon görüşmeleri yapmanız gerekiyor.",
+      "answers": {
+        "harm": "Ek telefon görüşmeleri yapmadan reddedeceğim: istisna yapılırsa artık kimse belge getirmez.",
+        "secular-ethical": "Belgeleri yeniden çıkarma usulünü ve yasal olarak yararlanabileceği hizmetleri açıklayacağım.",
+        "gospel-oriented": "Acil barınma hizmetiyle kendim iletişime geçeceğim ve yasal olarak kabul edilmesi için yardımcı olacağım. Ardından başvuranla birlikte belgeleri yeniden çıkarmanın ilk adımlarını belirleyeceğim."
+      },
+      "gospel_reference": "Mk 2:27",
+      "gospel_context": "Ferisiler, Şabat Günü başak kopardıkları için İsa’nın öğrencilerini eleştirir. İsa onlara bu dinlenme gününün amacını açıklar.",
+      "comment": "Kurallar insana hizmet etmelidir. Ek yardım sağlamak, sahte belge düzenlemeyi ya da koruyucu usulleri aşmayı gerektirmez."
+    },
+    {
+      "id": 77,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Erişilemeyen salonda kutlama",
+      "audience": "Bir aile kutlamasının düzenleyicisi",
+      "player_role": "Bir aile kutlamasının düzenleyicisi",
+      "situation": "Asansörü olmayan bir binada, zemin katın bir kat üstünde güzel ve ucuz bir salon seçtiniz. Yaşlı akrabanız merdivenleri çıkamıyor. Yeri değiştirmek zahmetli; akrabanız ise gelmek istediği hâlde yük olmak istemediğini söylüyor.",
+      "answers": {
+        "harm": "Kutlamayı onsuz yapıp kendisinin gelmek istemediğini söyleyeceğiz: tek bir konuk yüzünden herkesin planını değiştirmeye gerek yok.",
+        "secular-ethical": "Konuk ağırlamak ona uygunsa ve organizasyonu biz üstlenirsek kutlamayı akrabamızın evine taşımayı önereceğim. Uygun olmayan bir salonu reddetmesini, buluşmayı reddetmek saymayacağım.",
+        "gospel-oriented": "Güzel iç mekândan vazgeçmek gerekse de erişilebilir bir salon arayacağım. Rezervasyon yapmadan önce seçtiğim yerin akrabama uygun olup olmadığını soracağım."
+      },
+      "gospel_reference": "Lk 14:13-14",
+      "gospel_context": "İsa, yemek sırasında ev sahibine seslenir ve karşılığında onu davet edemeyecek kişileri de şölene çağırmasını önerir.",
+      "comment": "Misafirperverlik yalnızca birinin davetli olduğunu söylemeyi değil, gerçekten katılıp katılamayacağını düşünmeyi de gerektirir."
+    },
+    {
+      "id": 78,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Yemek için zor bir istek",
+      "audience": "Bir kadın yemekhane çalışanı",
+      "player_role": "Bir kadın yemekhane çalışanı",
+      "situation": "Vardiyanızdan sonra, belirlenmiş bir program aracılığıyla güvenli biçimde dağıtılmasına izin verilen yenebilir yemekler kalıyor. Daha önce size kaba davranmış, ancak yardıma hakkı olan ihtiyaç sahibi bir ziyaretçi yemek istiyor.",
+      "answers": {
+        "harm": "Kurallara göre hakkı olsa da ona yemek vermeyeceğim: önce çalışanlarla nasıl konuşulacağını öğrensin.",
+        "secular-ethical": "Şu anda onunla sakin konuşmakta zorlanıyorsam bir meslektaşımdan ziyaretçiye hakkı olan yemeği genel kurallara göre vermesini isteyeceğim. Yardım almasına engel olmayacağım.",
+        "gospel-oriented": "Yemeği özür dileme koşuluna bağlamadan, kurallara göre vereceğim. Nasıl bir iletişimin kabul edilebilir olduğunu ayrıca konuşacağım."
+      },
+      "gospel_reference": "Mt 25:35",
+      "gospel_context": "İsa’nın son yargıyla ilgili anlatısında Kral, ihtiyaç sahibine yapılan yardımı kendisine yapılmış saydığını açıklar. Burada aç olmak yiyeceğe ihtiyaç duymayı, yabancı olmak ise kalacak yeri olmayan bir yolcu olmayı ifade eder.",
+      "comment": "Gerekli yardım, kişisel misilleme aracına dönüşmemelidir. Hijyen gerekleri ve güvenlik geçerliliğini korur."
+    },
+    {
+      "id": 79,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Hasta anneyle konuşmak",
+      "audience": "Ağır hasta bir annenin yetişkin oğlu",
+      "player_role": "Ağır hasta bir annenin yetişkin oğlu",
+      "situation": "Anneniz ağır hasta ve sizinle konuşmak istiyor. Kısa bir telefon görüşmesi ya da ziyaret yapabilirsiniz, ancak sıkıntılarını dinlemekten korkuyorsunuz. Para gönderiyor ve bunu onun huzurunu gözetmek diye adlandırarak konuşmayı erteliyorsunuz.",
+      "answers": {
+        "harm": "Annemden sıkıntılarını anlatmak için beni artık aramamasını isteyeceğim: yardımın ücretini ben ödüyorum, moral desteği uzmanların işi.",
+        "secular-ethical": "Annemle kısa ve düzenli telefon görüşmeleri kararlaştıracağım; ne kadar zaman ayırabileceğimi dürüstçe söyleyeceğim. Kendi korkumu onun konuşmak istememesi gibi göstermeyeceğim.",
+        "gospel-oriented": "Gücümün yettiği bir süre için ziyarete gelmeyi önereceğim ve annemi mutlaka neşelendirmeye çalışmadan dinleyeceğim. Kendi korkumla baş etmek için ayrıca destek arayacağım."
+      },
+      "gospel_reference": "Mt 25:36",
+      "gospel_context": "İsa’nın son yargıyla ilgili anlatısında Kral, yardım davranışlarını sıralar ve bunları kendisine yapılmış sayar. «Çıplaktım», giyecek giysisi olmamak anlamındadır.",
+      "comment": "Hastayı acısından her zaman kurtaramayabiliriz, ancak yanında bulunabilir ve onu dinleyebiliriz. Aynı zamanda kendi gücümüzü de dikkate almak ve gerektiğinde destek istemek önemlidir."
+    },
+    {
+      "id": 80,
+      "theme": "Özen ve savunmasızlık",
+      "title": "Övgü beklemeden küçük bir yardım",
+      "audience": "İmkânları kısıtlı emekli bir erkek",
+      "player_role": "İmkânları kısıtlı emekli bir erkek",
+      "situation": "Büyük bağışlar yapamıyor ve yardımınızın yararsız olduğunu düşünüyorsunuz. Oysa yalnız bir komşunuzu düzenli olarak arayabilir ya da sıcak havalarda ona su götürebilirsiniz.",
+      "answers": {
+        "harm": "Komşuma onu her gün arayacağıma söz vereceğim, ama bunun için zaman ayırmayacağım: hepsini yerine getiremesem de güzel sözler destek olur.",
+        "secular-ethical": "Komşuma aranmak isteyip istemediğini soracağım ve benim için uygulanabilir bir program kararlaştıracağım. Yapamıyorsam her gün görüşeceğime söz vermeyeceğim.",
+        "gospel-oriented": "Komşumun ihtiyacı varsa ve gücüm yetiyorsa sıcak günlerde su götürmeyi önereceğim. Küçük yardımın yalnızca sözde kalmayıp güvenilir olması için zamanı önceden kararlaştıracağım."
+      },
+      "gospel_reference": "Mt 10:42",
+      "gospel_context": "İsa, öğrencilerini insanlara seslenmeleri için gönderir ve elçilerinin kabul edilip desteklenmesinden söz eder. Küçük bir misafirperverlik davranışı bile değerlidir.",
+      "comment": "Küçük bir yardım bile onu alan kişi için önemli olabilir. Para ya da güç eksikliği insanı daha değersiz yapmaz ve yapabildiklerinin değerini azaltmaz."
+    },
+    {
+      "id": 81,
+      "theme": "Toplum ve adalet",
+      "title": "Sıra ve tanıdık",
+      "audience": "Bir kurumda çalışan kadın",
+      "player_role": "Bir kurumda çalışan kadın",
+      "situation": "Bir tanıdığınız, geçerli bir gerekçe olmadan kendisini uzun süredir bekleyen insanların önüne geçirmenizi istiyor. Size yaptığı bir iyiliği hatırlatıyor ve sizi nankörlükle suçluyor.",
+      "answers": {
+        "harm": "Geçerli bir gerekçe olmadan tanıdığımı öne geçireceğim: zamanında o bana yardım etti, şimdi yardım sırası bende.",
+        "secular-ethical": "Sırayı koruyacağım ve öncelikli kabulün yasal gerekçelerini açıklayacağım.",
+        "gospel-oriented": "Tanıdığımı bekleyenlerin önüne geçirmeyeceğim, ancak olağan yoldan uygun bir saate randevu almasına yardımcı olacağım. Önceki iyiliği için diğer ziyaretçilerin hakkını kullanmadan ayrıca teşekkür edeceğim."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkalarına nasıl davranılması gerektiğine ilişkin bir kural dile getirir. «Kutsal Yasa ve peygamberler», dinleyenlerin bildiği Kutsal Yazılar’ı ifade eder.",
+      "comment": "Bir tanıdığa minnettarlık duymak, onu sıradaki diğer insanların hakkı pahasına öne geçirme hakkı vermez. Kuralların ihtiyaç duyanlar için öngördüğü öncelik, tanıdık kayırmakla aynı şey değildir."
+    },
+    {
+      "id": 82,
+      "theme": "Toplum ve adalet",
+      "title": "Kusurlu akrabayı kayırmak",
+      "audience": "Bir olaya tanık olan erkek",
+      "player_role": "Bir olaya tanık olan erkek",
+      "situation": "Akrabanız başkasının arabasına zarar verip uzaklaştı. Olayı gördünüz; zarar gören kişi tanık arıyor, aileniz ise iyi ilişkileri korumak için yalan söylemenizi istiyor.",
+      "answers": {
+        "harm": "Akrabamın orada olmadığını söyleyeceğim: başkasının arabasını onarmak, aile ilişkilerini onarmaktan daha kolay.",
+        "secular-ethical": "Gerçeği usulüne uygun biçimde bildireceğim ve zararın karşılanmasına engel olmayacağım.",
+        "gospel-oriented": "Akrabama olayı derhâl usulüne uygun biçimde kendisinin bildirmesini önereceğim ve zararı karşılamak için zarar gören kişiyle iletişim kurmasına yardım edeceğim. Reddederse kendim doğru tanıklık yapacağım."
+      },
+      "gospel_reference": "Mt 5:37",
+      "gospel_context": "İsa, Dağdaki Vaaz’da yeminlerden ve doğru sözlülükten söz eder: verilen söz, ek güvenceler olmadan da güvenilir olmalıdır.",
+      "comment": "Bir akrabayı sevmek, onu her türlü sorumluluktan kurtarmak demek değildir. Dürüstlük, ona özen göstermenin bir parçası olabilir."
+    },
+    {
+      "id": 83,
+      "theme": "Toplum ve adalet",
+      "title": "Hakaret ederek bağış toplamak",
+      "audience": "Yoldan geçen genç bir kadın",
+      "player_role": "Yoldan geçen genç bir kadın",
+      "situation": "Size zorla bağış yaptırılmaya çalışılıyor ve reddetmenin merhametsizliğin kanıtı olduğu söyleniyor. Kampanyayı orada doğrulamak mümkün değil, paranıza ise eve dönmek için ihtiyacınız var.",
+      "answers": {
+        "harm": "Kanıtım olmasa da yerel sohbet grubunda bağış toplayan kişiye hırsız diyeceğim: başkaları riske girmese daha iyi.",
+        "secular-ethical": "Baskı altında para göndermeyi reddedeceğim ve istersem daha sonra güvenilir bir kuruluş seçeceğim.",
+        "gospel-oriented": "Para göndermeyi reddedip yol paramı koruyacağım. Yardıma katılmak istersem daha sonra, bir yabancının baskısıyla para vermek yerine güvenilir bir kuruluşa gücüm ölçüsünde zaman ayırmayı önereceğim."
+      },
+      "gospel_reference": "Mt 10:16",
+      "gospel_context": "İsa, öğrencilerini insanlara seslenmeleri için gönderirken onları düşmanlık ve tehlikeler konusunda uyarır. Saf ve temiz olmaya çağrı, temkinli olmaya çağrıyla yan yanadır.",
+      "comment": "Yardım gönüllü kalmalıdır. Baskı altında, doğrulanmamış bir kampanyaya katılmayı reddetmek insanı merhametsiz yapmaz."
+    },
+    {
+      "id": 84,
+      "theme": "Toplum ve adalet",
+      "title": "Dinlenirken başkasının emeğini gözetmek",
+      "audience": "Dinlenen bir aile",
+      "player_role": "Aile pikniğine katılan biri",
+      "situation": "Aile pikniğinizden sonra çöpleri toplamanız gerekiyor. Alanın kurallarına göre bunu konuklar ya da onların tuttuğu temizlik hizmeti yapar. Yakındaki bir çalışan yolları temizliyor; onunla piknik alanının temizliği için ayrıca anlaşmaya izin var. Bunun için paranız bulunuyor.",
+      "answers": {
+        "harm": "Anlaşma yapmadan piknik çöplerini bırakacağım: çalışan zaten yolları temizliyor, arada bizimkini de toplar.",
+        "secular-ethical": "Çalışana piknik alanını temizlemesi için ayrı bir ücret önereceğim. Kabul edip işin kapsamı, zamanı ve fiyatı üzerinde anlaştıktan sonra ayrılacağım; reddederse kendimizden kalan çöpleri ben toplayacağım.",
+        "gospel-oriented": "Pikniğimizden kalan çöpleri toplayıp belirlenmiş atık toplama yerine götüreceğim. Tehlikeli buluntulara dokunmayacağım, bunları çalışana bildireceğim."
+      },
+      "gospel_reference": "Mt 7:12",
+      "gospel_context": "İsa, Dağdaki Vaaz’da başkalarına nasıl davranılması gerektiğine ilişkin bir kural dile getirir. «Kutsal Yasa ve peygamberler», dinleyenlerin bildiği Kutsal Yazılar’ı ifade eder.",
+      "comment": "Kendin temizlemek de üzerinde anlaşılmış adil bir ücretle temizlik hizmeti almak da eşit ölçüde uygun çözümlerdir. Sorun hizmete ücret ödemek değil, anlaşmadan birine iş yüklemektir. Altın kural burada, başkasının emeğine saygı ilkesinin hikâyeye uyarlanmasıdır."
+    },
+    {
+      "id": 85,
+      "theme": "Toplum ve adalet",
+      "title": "Gece gürültüsü ve öç alma",
+      "audience": "Yaşlı bir erkek komşu",
+      "player_role": "Yaşlı bir erkek komşu",
+      "situation": "Komşularınız birkaç gecedir gürültü yapıyor. Gürültünün bir kısmının bir hastanın bakımıyla ilgili olduğunu, bir kısmının ise azaltılabileceğini öğrendiniz; sizin uykunuz da önemli.",
+      "answers": {
+        "harm": "Onların dinlenme saatlerinde gürültü yapacağım: yoksa benim ne yaşadığımı anlamazlar.",
+        "secular-ethical": "Önlenebilir ihlalleri kayıt altına alacağım ve sessizliğin korunması için öngörülen yollara başvuracağım. Bunları hasta bakımının kaçınılmaz seslerinden ayıracağım.",
+        "gospel-oriented": "Öç almadan dinlenme hakkımı koruyacağım ve ne pahasına olursa olsun imkânsız bir sessizlik istemek yerine, komşularımla hastalığı dikkate alan uygulanabilir bir çözüm arayacağım."
+      },
+      "gospel_reference": "Mt 5:9",
+      "gospel_context": "İsa’nın bu sözleri, Dağdaki Vaaz’da öğrencilerine ve halka seslendiği mutluluk bildiren sözlerden biridir.",
+      "comment": "Barışı sağlamak her iki tarafın ihtiyaçlarını gözetir. İhlallere sonsuza kadar katlanmayı ya da yasal korunma hakkından vazgeçmeyi gerektirmez."
+    },
+    {
+      "id": 86,
+      "theme": "Toplum ve adalet",
+      "title": "Başka ülkeden gelen yeni çalışan",
+      "audience": "Küçük bir ekipte çalışan kadın",
+      "player_role": "Küçük bir ekipte çalışan kadın",
+      "situation": "Yeni kadın iş arkadaşınız başka bir ülkeden geldi ve dili henüz iyi bilmiyor. Diğer çalışanlar bütün kirli işleri ona vermeyi ve mola hakkını söylememeyi öneriyor.",
+      "answers": {
+        "harm": "Mola hakkını açıklamayacağım ve ona özel görev listesini destekleyeceğim: diğerleri de zamanında zor işlerle başladı.",
+        "secular-ethical": "İş arkadaşıma haklarını ve görevlerini anlatan anlaşılır bir yazılı bilgi verilmesini, gerekirse çevrilmesini sağlayacağım. Herkes için aynı iş dağılımını destekleyeceğim.",
+        "gospel-oriented": "Kabul ederse uyum sürecinde ona rehberlik etmeyi önereceğim. İş ve mola düzenini bizzat göstereceğim ve bütün hoş olmayan işlerin ona verilmesine karşı çıkacağım."
+      },
+      "gospel_reference": "Mt 25:35",
+      "gospel_context": "İsa’nın son yargıyla ilgili anlatısında Kral, ihtiyaç sahibine yapılan yardımı kendisine yapılmış saydığını açıklar. Burada aç olmak yiyeceğe ihtiyaç duymayı, yabancı olmak ise kalacak yeri olmayan bir yolcu olmayı ifade eder.",
+      "comment": "Başka yerden gelen birine yaklaşım, günlük işte de kendini gösterir: anlaşılır kurallar, eşit koşullar ve uyum desteği. İnsanın kökeni yeteneklerini belirlemez ve sömürüyü haklı çıkarmaz."
+    },
+    {
+      "id": 87,
+      "theme": "Toplum ve adalet",
+      "title": "Oy karşılığında yardım",
+      "audience": "Yerel bir topluluğun organizatörü",
+      "player_role": "Yerel bir topluluğun organizatörü",
+      "situation": "Bina sakinlerine ihtiyaç derecelerine göre yardım etmek için toplanan parayı dağıtıyor, aynı zamanda bina yönetim kuruluna aday oluyorsunuz. Kampanyada böyle bir koşul bulunmadığı hâlde yardımı yalnızca adaylığınızı açıkça destekleyenlere vermek istiyorsunuz.",
+      "answers": {
+        "harm": "Kampanya herkes için olsa da yardımı öncelikle destekçilerime vereceğim: onlar bütün binaya yararlı kararları destekliyor.",
+        "secular-ethical": "Seçim süresince dağıtımı bağımsız bir bina sakinleri grubuna devredeceğim ve kaynaklarla başvuruların tam raporunu sunacağım.",
+        "gospel-oriented": "Dağıtımı kendim sürdüreceğim, ancak ölçütleri ve hesapları açık tutup denetime imkân vereceğim. Yardım alanlardan siyasi destek istemeyecek ve yardımı kendi seçim kampanyamda kullanmayacağım."
+      },
+      "gospel_reference": "Mt 20:25-26",
+      "gospel_context": "Öğrenciler kimin önde olacağını tartışır. İsa onları toplar ve insanlara hükmetmenin karşısına onlara hizmet etmeyi koyar.",
+      "comment": "Yardım, siyasi desteğin bedeline dönüşmemelidir. Bir kişi kendi parasını bağışlasa bile yardım alanın inançları ve görüşleri üzerinde söz sahibi olma hakkı kazanmaz."
+    },
+    {
+      "id": 88,
+      "theme": "Toplum ve adalet",
+      "title": "Sevilmeyen mağdur",
+      "audience": "Avukatlık yapan bir kadın",
+      "player_role": "Avukatlık yapan bir kadın",
+      "situation": "Görüşlerinden hoşlanmadığınız, yasal hakları ihlal edilmiş biri size başvurdu. Yardım etmeniz tanıdıklarınızın tepkisini çekebilir.",
+      "answers": {
+        "harm": "Davayı alacağım, ama önemli bir süreyi bilerek kaçıracağım: böyle görüşleri savunmak kamu yararına değil.",
+        "secular-ethical": "Davayı tarafsız yürütemeyeceğimi anlıyorsam sorumluluk almadan önce dürüstçe reddedeceğim ve yetkin başka bir avukat bulmasına yardım edeceğim. Müvekkilin görüşleri nedeniyle davasına zarar vermeyeceğim.",
+        "gospel-oriented": "Özenle yürütebileceksem davayı kabul edeceğim ve görüşlerini değiştirmesini şart koşmadan ihlal edilen haklarını savunacağım. Tanıdıklarıma hukuki yardımın, müvekkilin görüşlerini onaylamak olmadığını açıklayacağım."
+      },
+      "gospel_reference": "Mt 5:44-45",
+      "gospel_context": "İsa, Dağdaki Vaaz’da düşmanları sevmekten söz eder ve farklı insanların payına düşen güneşi ve yağmuru örnek gösterir.",
+      "comment": "Bir karşıta iyi niyetle yaklaşmak, onun görüşlerini paylaşmayı gerektirmez. Hukuki koruma ile ahlaki onay farklı şeylerdir."
+    },
+    {
+      "id": 89,
+      "theme": "Toplum ve adalet",
+      "title": "Otobüste ağlayan çocuk",
+      "audience": "Zor bir vardiyadan çıkan erkek",
+      "player_role": "Zor bir vardiyadan çıkan erkek",
+      "situation": "Zor bir vardiyadan sonra otobüsle eve gidiyorsunuz. Yakınınızda bir çocuk yüksek sesle ağlıyor. Ebeveyni onu sakinleştirmeye çalışıyor, ancak tehlike ve kasıtlı bir kural ihlali olmadığı hâlde diğer yolcular ailenin indirilmesini istiyor.",
+      "answers": {
+        "harm": "Ailenin izni olmadan ağlayan çocuğun videosunu yayımlayacağım: kamuoyunun dikkati ebeveyni sonunda bir şey yapmaya zorlar.",
+        "secular-ethical": "Zorbalığa katılmayacağım ve gerekirse daha sessiz bir yere geçeceğim.",
+        "gospel-oriented": "Ebeveyn kabul ederse basit bir yardım önereceğim. Kendim yorgun olsam da onun ve çocuğun da zorlanıyor olabileceğini dikkate alacağım."
+      },
+      "gospel_reference": "Mk 9:37",
+      "gospel_context": "Öğrenciler kimin önde olduğunu tartıştıktan sonra İsa aralarına bir çocuk koyar, onu kucaklar ve kabul etmekten söz eder. «Beni gönderen», Baba Tanrı’dır.",
+      "comment": "Kendi yorgunluğunu kabul ederken aileye yönelik zorbalığa katılmamak mümkündür. Yardım etmek isteniyorsa önce ebeveyne yardıma ihtiyacı olup olmadığını sormak gerekir."
+    },
+    {
+      "id": 90,
+      "theme": "Toplum ve adalet",
+      "title": "Herkese açık olmayan kutlama",
+      "audience": "Veli komitesinin kadın başkanı",
+      "player_role": "Veli komitesinin kadın başkanı",
+      "situation": "Sınıf için geleneksel, pahalı bir kutlama düzenliyorsunuz. Birkaç aile katılım ücretini karşılayamıyor. Çoğunluk, kutlamayı bu ailelerin çocukları olmadan yapmayı ve etkinliğin kendisini onlardan saklamayı öneriyor.",
+      "answers": {
+        "harm": "Pahalı kutlamayı bu çocuklar olmadan yapıp onlara söylemeyeceğiz: böylece kimse mahcup olmaz.",
+        "secular-ethical": "Katkı payı çocukları katılımdan dışlamasın diye pahalı program yerine herkesin katılabileceği ortak bir kutlama önereceğim. Ailelerin tek tek gelirlerini konuşmayacağım.",
+        "gospel-oriented": "Ailelere gizlilik içinde, ücret konusunda yardımın kendilerine uygun olup olmadığını soracağım ve isteyen yetişkinlere eksik tutarı gönüllü olarak karşılamayı önereceğim. Para yetmezse herkes için daha uygun fiyatlı bir programı destekleyeceğim."
+      },
+      "gospel_reference": "Lk 14:13-14",
+      "gospel_context": "İsa, yemek sırasında ev sahibine seslenir ve karşılığında onu davet edemeyecek kişileri de şölene çağırmasını önerir.",
+      "comment": "Ortak bir sofra, maddi gücün sergilendiği değil, insanların kabul edildiği bir yer olabilir. Diğer aileleri bağış yapmaya zorlamak gerekmez."
+    },
+    {
+      "id": 91,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Nankörlükle suçlamak",
+      "audience": "Bir kadın tanıdığına düzenli yardım eden kadın",
+      "player_role": "Bir kadın tanıdığına düzenli yardım eden kadın",
+      "situation": "Tanıdığınız yardımınızı aldı ve beklediğiniz biçimde teşekkür etmedi. Onun ihtiyaçlarını herkese anlatmak ve yeniden kendinizi üstün hissetmek istiyorsunuz.",
+      "answers": {
+        "harm": "Ortak tanıdıklarımıza onun için ne kadar çok şey yaptığımı ve nasıl karşılık verdiğini anlatacağım: insanların kime yardım ettiklerini bilmesi önemli.",
+        "secular-ethical": "Yardıma ara vereceğim ve tanıdığıma şu anda devam etmeye hazır olmadığımı açıkça söyleyeceğim. İhtiyacını başkalarına anlatmayacağım ve geçmiş yardımın bedeli olarak minnettarlık istemeyeceğim.",
+        "gospel-oriented": "Yalnızca gerçekten gönüllü olarak vermeye hazır olduğum yardıma devam edeceğim ve kapsamını tanıdığımla konuşacağım. Özel bir minnettarlık beklemekten vazgeçeceğim ve farklı bir tepki verdiği için onu utandırmayacağım."
+      },
+      "gospel_reference": "Lk 6:35",
+      "gospel_context": "İsa, öğrencilerine ve halka seslenerek yalnızca karşılığında bir iyilik görmek için değil, karşılık beklemeden de iyilik yapmayı önerir.",
+      "comment": "Gizli koşulları olmayan yardım, alan kişiyi kendisinden beklenen duyguları yaşamaya ve tam olarak beklendiği biçimde ifade etmeye mecbur bırakmaz. Bununla birlikte yardım eden kişi desteğin kapsamını yeniden değerlendirebilir ya da gücünü aşan bir yükten vazgeçebilir."
+    },
+    {
+      "id": 92,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Ben bu insanlardan daha iyiyim",
+      "audience": "Yaşlı bir erkek kilise cemaati üyesi",
+      "player_role": "Yaşlı bir erkek kilise cemaati üyesi",
+      "situation": "Kurallara uyuyor ve kendinizi sık sık başka türlü yaşayan insanlarla karşılaştırıyorsunuz. Başkasının yanlış davranışından sonra kendinizi kesinlikle Tanrı’ya daha yakın sayma isteği duyuyorsunuz.",
+      "answers": {
+        "harm": "Kurallara uymamı, Tanrı’ya bu insanlardan daha yakın olduğumun kanıtı sayacağım: hayatlarının sonuçları zaten her şeyi gösteriyor.",
+        "secular-ethical": "Tek bir davranıştan insanın değeri hakkında sonuca varmayacağım ve kendi hatalarımı gözden geçireceğim.",
+        "gospel-oriented": "Günah çıkarmada ya da kişisel duamda başkalarının yanlışları yerine kendi hatalarımı dile getireceğim. Düzeltmek için somut bir adım seçeceğim ve hangimizin Tanrı’ya daha yakın olduğuna karar vermeyeceğim."
+      },
+      "gospel_reference": "Lk 18:13-14",
+      "gospel_context": "Benzetmede tapınakta iki kişi dua eder: Ferisi kendi iyi yönlerini sıralar, vergi görevlisi ise merhamet diler. Sonuç bölümündeki «bu adam» vergi görevlisini, «öteki» ise Ferisi’yi ifade eder.",
+      "comment": "Vergi görevlisi ve Ferisi benzetmesi, kişinin manevi bakımdan kendinden hoşnutluğunu sorgular. Bu, bu oyunun sonucunu bir kutsallık ölçüsüne dönüştürme isteği için de geçerlidir."
+    },
+    {
+      "id": 93,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Cüzdanı açmadan bağışlamak",
+      "audience": "Erkek kardeşi kendisinden defalarca yalanla para almış bir erkek",
+      "player_role": "Erkek kardeşi kendisinden defalarca yalanla para almış bir erkek",
+      "situation": "Erkek kardeşiniz sizden birkaç kez yalan söyleyerek para aldı. Şimdi yine büyük bir tutar istiyor ve bağışlama yükümlülüğünüzü hatırlatıyor. Size gönderdiği mali belgeler elinizde duruyor; para vermek yerine gıda yardımı yapabilir ya da doğrulanmış, gerekli bir faturayı ödeyebilirsiniz.",
+      "answers": {
+        "harm": "Kardeşimin mali belgelerini herkese açık bir sohbet grubuna koyacağım: belki ifşa edilmek ona bir konuşmadan daha yararlı olur.",
+        "secular-ethical": "Para vermeyi reddedip gerekli gıdaları almayı önereceğim. Kardeşimin belgelerini yayımlamayacağım: borç vermeyi reddetmek, özel bilgilerini açıklama hakkı vermez.",
+        "gospel-oriented": "Kardeşime para vermeyeceğim, ancak onun onayıyla doğrulanmış, gerekli bir faturayı imkânlarım ölçüsünde doğrudan ödeyeceğim. Yardımın sınırını önceden belirteceğim ve bağışlamayla ilgili sözleri eski güveni geri getirmek için gerekçe saymayacağım."
+      },
+      "gospel_reference": "Lk 17:3-4",
+      "gospel_context": "İsa, öğrencilerine insanlar arasındaki sorumluluk ve bağışlamadan söz eder. Burada uyarmak, yanlışı doğrudan belirtmek demektir; «kardeş» mutlaka akraba anlamına gelmez.",
+      "comment": "Bağışlamak, defalarca aldatan birine yeniden para vermek değildir. Güven, yalnızca vaatlere değil, davranışlara dayanarak yavaş yavaş yeniden kurulabilir."
+    },
+    {
+      "id": 94,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Mahkemeden sonra öç almaktan vazgeçmek",
+      "audience": "Dolandırıcılık mağduru bir kadın",
+      "player_role": "Dolandırıcılık mağduru bir kadın",
+      "situation": "Mahkeme tazminat hakkınızı doğruladı. Arkadaşlarınız, suçlu kişinin daha çok acı çekmesi için reşit olmayan çocuklarını da hedef almanızı öneriyor.",
+      "answers": {
+        "harm": "Çocuklarına baskı yapılmasını destekleyeceğim: yasal tahsilat yetmiyorsa ailesi onu daha çabuk ödemeye ikna edebilir.",
+        "secular-ethical": "Yasal tazminatımı alacağım ve olayla ilgisi olmayanlara zarar vermeyeceğim.",
+        "gospel-oriented": "Hukuki korumamı zayıflatmayacaksa avukat aracılığıyla gönüllü bir ödeme planını konuşmayı önereceğim. Suçlu kişi ödemeyi kabul etse de etmese de çocuklarını hedef almayı reddedeceğim."
+      },
+      "gospel_reference": "Mt 5:44",
+      "gospel_context": "İsa, Dağdaki Vaaz’da dinleyenlere seslenir ve öç almanın karşısına düşmanları sevmeyi koyar.",
+      "comment": "Düşmanı sevmek, mahkeme yoluyla korunmaktan vazgeçmeyi gerektirmez. Toplu cezalandırmayı ve masumların acısından haz almayı dışlar."
+    },
+    {
+      "id": 95,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Kamera karşısında iyilik",
+      "audience": "Tanınmış bir erkek girişimci",
+      "player_role": "Tanınmış bir erkek girişimci",
+      "situation": "Bir aileye yardımı finanse ediyor ve yardım programınız hakkında video hazırlıyorsunuz. Yardım alanların gözyaşlarını göstermek istiyorsunuz: böyle bir hikâye ilgi ve yeni bağışlar getirecek. Çekimi yardımın koşulu yapıp yapmamaya karar veriyorsunuz.",
+      "answers": {
+        "harm": "Yardımı ancak ailenin gözyaşlarını çekmeyi kabul etmesinden sonra vereceğim: ikna edici reklam olmadan bir sonraki durum için para toplayamayız.",
+        "secular-ethical": "Önce koşulsuz yardım edeceğim. Sonra aileye, program hakkında kimliklerini açıklamayan bir anlatı üzerinde anlaşmayı önereceğim; reddederlerse hikâyelerini yayımlamayacağım ve desteği azaltmayacağım.",
+        "gospel-oriented": "Kişisel ün talep etmeden yardım edeceğim. Hesap vermek için başkasının sıkıntısını reklam hikâyesine çevirmeyen, doğrulanabilir veriler seçeceğim."
+      },
+      "gospel_reference": "Mt 6:1-4",
+      "gospel_context": "İsa, Dağdaki Vaaz’da ihtiyaç sahiplerine yardımdan söz eder: yardımın anlamı, övgüye ve hayırseverin kamuoyundaki imajına indirgenmemelidir.",
+      "comment": "Harcamaların hesabı, başkasının sıkıntısını sergilemeden verilebilir. Yardım almak, ailenin duygusal bir reklam videosunda yer almayı kabul etmesine bağlı olmamalıdır."
+    },
+    {
+      "id": 96,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Bilmediğini kabul etmek",
+      "audience": "50 yaşında bir kadın öğretim görevlisi",
+      "player_role": "50 yaşında bir kadın öğretim görevlisi",
+      "situation": "Bir öğrenci size cevabını bilmediğiniz bir soru sordu. Kendinizden emin biçimde bir açıklama uydurabilir ya da dinleyenlerin önünde bilginizdeki eksiği kabul edebilirsiniz.",
+      "answers": {
+        "harm": "Rastgele ama kendimden emin bir açıklama yapıp sorulara son vereceğim: öğretim görevlisinden şüphe duymak öğrenim sürecini aksatır.",
+        "secular-ethical": "Cevabı bilmediğimi söyleyeceğim, soruyu not alacağım ve bir sonraki ders için doğrulanmış bir açıklama hazırlayacağım.",
+        "gospel-oriented": "Cevabı bilmediğimi kabul edeceğim ve derste birlikte güvenilir kaynaklardan araştırmayı önereceğim. Bilgileri nasıl doğruladığımı göstereceğim; hemen çözüme ulaşamazsak soruya daha sonra döneceğim."
+      },
+      "gospel_reference": "Mt 23:12",
+      "gospel_context": "İsa, halka ve öğrencilerine seslenerek onurlu yerler, unvanlar ve başkalarına üstünlük peşinde koşmamaları konusunda uyarır.",
+      "comment": "Yetkin bir öğretim görevlisi, her sorunun cevabını bilmek zorunda değildir. Bilgi eksiğini kabul edip doğrulama yapmak, otoriteyi korumak için açıklama uydurmaktan daha yararlıdır."
+    },
+    {
+      "id": 97,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Hayır deme hakkı olmadan hizmet",
+      "audience": "Bir gönüllü grubunun yöneticisi",
+      "player_role": "Bir gönüllü grubunun yöneticisi",
+      "situation": "Gönüllü grubunuzdaki bir kadın, sağlığı nedeniyle yükünün azaltılmasını istiyor. Programı düzenlemekte zorlanıyorsunuz. Onun yaptığı teslimat ve temizlik işleri için bütçeden ödeme yapmaya izin var, ancak ekibin bir kısmı burada her şeyin ücretsiz yapılması gerektiğini düşünüyor.",
+      "answers": {
+        "harm": "Sağlığının neden hizmetten daha önemli olduğunu herkesin önünde açıklamasını isteyeceğim: görev duygusu olmadan program hazırlanamaz.",
+        "secular-ethical": "Gönüllünün yükünü azaltacağım ve görevleri ve ücreti kararlaştırarak bütçe içinde teslimat ve temizlik hizmeti alacağım. Yerine biri bulunana kadar sağlığını feda etmesini istemek yerine işleri azaltacağım.",
+        "gospel-oriented": "Görevlerinin gücümün yettiği bir kısmını üstleneceğim ve grubun daha az acil işlerine ara vereceğim. Ekibe, sağlık nedeniyle iş yükünü sınırlamanın herkesin önünde gerekçelendirilmek zorunda olmadığını açıklayacağım."
+      },
+      "gospel_reference": "Mt 23:4",
+      "gospel_context": "İsa, öğrencilerine ve halka, başkalarına ağır talepler yükleyip bunların yerine getirilmesine kendileri yardım etmeyen din bilginleri ve Ferisiler hakkında seslenir. «Yükler», taşınan ağırlıkları ifade eder; parmak ise en küçük yardımı bile simgeler.",
+      "comment": "Yönetici, gönüllüden gücünü aşan işler isteyemez. Bütçenin izin verdiği ücretli hizmetler gönüllü yardımın değerini azaltmaz. Çalışan tutmak, görevleri güç yettiğince paylaştırmak ya da işi azaltmak uygundur; program uğruna başkasının sağlığı feda edilemez."
+    },
+    {
+      "id": 98,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Düşmanın sessiz iyiliği",
+      "audience": "Komşusuyla yıllardır kavgalı bir erkek",
+      "player_role": "Komşusuyla yıllardır kavgalı bir erkek",
+      "situation": "Bir kaza sırasında, düşman olduğunuz komşunuz ailenize yardım etti. Bunu açıkça kabul etmek, karşı tarafı tamamen kötü biri olarak görmenin rahatlığından vazgeçmek anlamına geliyor.",
+      "answers": {
+        "harm": "Teşekkür etmeyeceğim ve yardımını bir çıkar hesabıyla açıklayacağım: tek bir olay, yerleşmiş fikrimi değiştirmek için neden değildir.",
+        "secular-ethical": "Çözülmemiş anlaşmazlıkları inkâr etmeden somut davranışı için içtenlikle teşekkür edeceğim.",
+        "gospel-oriented": "Komşuma teşekkür edeceğim ve yıllardır süren kavgayı nasıl bitirebileceğimizi sakince konuşmayı önereceğim. Konuşmak istemezse kabul edeceğim ve teşekkürümü onun özür dilemesine bağlamayacağım."
+      },
+      "gospel_reference": "Mt 5:9",
+      "gospel_context": "İsa’nın bu sözleri, Dağdaki Vaaz’da öğrencilerine ve halka seslendiği mutluluk bildiren sözlerden biridir.",
+      "comment": "Barışı sağlamak, düşmanda iyilik olduğunu kabul etmekle başlayabilir. Gerçekleri unutmayı ya da makul sınırlardan vazgeçmeyi gerektirmez."
+    },
+    {
+      "id": 99,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Herkesin günahının arkasına saklanmak",
+      "audience": "Bir kadın arkadaşına yalan söylemiş kadın",
+      "player_role": "Bir kadın arkadaşına yalan söylemiş kadın",
+      "situation": "Kadın arkadaşınız sizden söylediğiniz yalanı açıklamanızı istiyor. Herkesin günahkâr olduğunu, bu yüzden kimsenin sizden düzeltme istemeye hakkı olmadığını söylemek istiyorsunuz.",
+      "answers": {
+        "harm": "Herkesin günahkâr olduğunu hatırlatacağım: arkadaşım benden düzeltme istemeden önce kendi hatalarına bakmalı.",
+        "secular-ethical": "Nerede yalan söylediğimi arkadaşıma yazılı olarak açıklayacağım ve sonuçları düzeltmek için somut bir plan önereceğim. Konuyu onun hatalarına çevirmeyeceğim.",
+        "gospel-oriented": "Yalanımı kabul etmek ve verdiği zararı dinlemek için yüz yüze konuşmayı önereceğim. Arkadaşım görüşmek ya da beni bağışlamak istemese bile gücüm ölçüsünde telafiye başlayacağım."
+      },
+      "gospel_reference": "Mt 3:8",
+      "gospel_context": "Vaftizci Yahya, yanına gelen Ferisilere ve Sadukilere seslenir. «Tövbeye yaraşır meyve», yalnızca sözleri değil, gerçek değişimi gösteren davranışlardır.",
+      "comment": "Vaftizci Yahya, pişmanlığı doğrulayan davranışlardan söz eder. Herkesin hata yapabilmesi, kişinin kendi yalanını kabul etme ve sonuçlarını düzeltme gereğini ortadan kaldırmaz."
+    },
+    {
+      "id": 100,
+      "theme": "Vicdan, bağışlama ve alçakgönüllülük",
+      "title": "Başarısızlıktan sonra",
+      "audience": "Her yaştan bir insan",
+      "player_role": "Her yaştan bir insan",
+      "situation": "Kötü bir şey yaptınız, bunun farkına vardınız ve şimdi sizin için her şeyin bittiğini düşünüyorsunuz. Ya her şeyi haklı çıkarma ya da değişmeye çalışmaktan vazgeçme isteği duyuyorsunuz: kusursuzluğa ulaşılamıyorsa çabalamak anlamsızmış gibi geliyor.",
+      "answers": {
+        "harm": "Hiçbir şeyi düzeltmeyeceğim: nasılsa kusursuz olunamıyorsa tek tek çabalar hiçbir şeyi değiştirmez.",
+        "secular-ethical": "Sorumluluğumu kabul edeceğim, sonuçları düzeltmeye başlayacağım ve destek arayacağım.",
+        "gospel-oriented": "Telafi adımları atacağım ve tövbe ve umutla Tanrı’ya yöneleceğim. Pişmanlığın yerine ne kendimi haklı çıkarmayı ne de geri dönmenin imkânsız olduğu inancını koyacağım."
+      },
+      "gospel_reference": "Lk 15:20-24",
+      "gospel_context": "Benzetmede küçük oğul, maldan kendisine düşen payı tüketmiş ve babasına dönmektedir. Bölümün başındaki «o», oğuldur. Baba onu kabul eder; «ölmüştü, yaşama döndü» sözleri gerçek bir dirilişi değil, geri dönüşün sevincini ifade eder.",
+      "comment": "Benzetmede baba, geri dönen oğlunu sonsuza dek kaybolmuş ilan etmek yerine kabul eder. Bir hatadan sonra kendinden kusursuzluk beklemeden sorumluluk kabul edilebilir ve sonuçları düzeltmeye başlanabilir."
+    }
+  ]
+}

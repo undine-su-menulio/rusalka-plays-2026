@@ -3,6 +3,8 @@
   const meta = window.FEBRUARY_PATTERNS;
   const $ = id => document.getElementById(id);
   const set = window.FebruaryText.set;
+  const locale = window.FebruaryI18n;
+  const t = locale.t;
   const kinds = { harm: 'harm', 'secular-ethical': 'fair', 'gospel-oriented': 'gospel' };
   let model = null;
   let exportAssetsPromise = null;
@@ -17,9 +19,9 @@
     }).catch(error => { exportAssetsPromise = null; throw error; });
     return exportAssetsPromise;
   }
-  function valueNames(story) {
+  function valueNames(story, translate = t, language = locale.lang) {
     const labels = [...meta.support, ...meta.counter].filter(axis => story.patterns.includes(axis.id)).map(axis => axis.label);
-    return ([...labels, ...story.other].join('; ') || 'по этому ответу не удалось определить').toLocaleLowerCase('ru');
+    return ([...labels, ...story.other].map(value => translate(value)).join('; ') || translate('по этому ответу не удалось определить')).toLocaleLowerCase(language);
   }
   const groups = [
     { title: 'Поддержка и сотрудничество', axes: meta.support, color: '#46665b' },
@@ -31,7 +33,7 @@
       const card = cards.find(card => card.id === answer.id);
       const entry = meta.answers[`${answer.id}/${kinds[answer.kind]}`];
       if (!card || !entry) throw new Error('Нет разметки выбранного ответа');
-      return { title: card.title, answer: answer.text, ...entry };
+      return { title: locale.card(card).title, answer: locale.lang === 'ru' ? answer.text : locale.answer(card, answer.kind), ...entry };
     });
     const axes = groups.map(group => group.axes.map(axis => ({ ...axis,
       count: stories.filter(story => story.patterns.includes(axis.id)).length,
@@ -41,7 +43,7 @@
     return { stories, axes };
   }
 
-  function radar(axes, color, width = 560) {
+  function radar(axes, color, width = 560, fontFamily = 'Comfortaa, GamesCJK, sans-serif', translate = t, language = locale.lang) {
     const n = axes.length, cx = width / 2, cy = 200;
     const radius = Math.min(125, width * .23);
     const escape = value => value.replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[char]));
@@ -56,14 +58,18 @@
     };
     const polygon = value => axes.map((_, i) => point(i, value).join(',')).join(' ');
     const measure = document.createElement('canvas').getContext('2d');
-    measure.font = '400 15px Comfortaa, sans-serif';
+    measure.font = `400 15px ${fontFamily}`;
     const labelBoxes = [];
     let body = '';
     for (let level = 1; level <= 5; level++) body += `<polygon points="${polygon(level)}" fill="none" stroke="#d8d1c5"/>`;
     axes.forEach((axis, i) => {
       const [x, y] = point(i, 5);
       const angle = -Math.PI / 2 + i * Math.PI * 2 / n;
-      const words = (lines[axis.id] || [axis.label]).map(window.FebruaryText.format);
+      const words = (lines[axis.id] || [axis.label]).flatMap(line => {
+        const label = window.FebruaryText.format(translate(line));
+        return language === 'ru' ? [label] : window.FebruaryText.wrap(label,
+          value => measure.measureText(value).width, Math.min(150, width * .34));
+      });
       const halfWidth = Math.max(...words.map(line => measure.measureText(line).width)) / 2 + 2;
       const tx = Math.max(halfWidth + 8, Math.min(width - halfWidth - 8, cx + Math.cos(angle) * (radius + 65)));
       let ty = cy + Math.sin(angle) * (radius + 36) - (words.length - 1) * 9;
@@ -76,14 +82,14 @@
       }
       labelBoxes.push(box);
       body += `<path d="M${cx},${cy}L${x},${y}" stroke="#d8d1c5"/>`;
-      body += `<text x="${tx}" y="${ty}" text-anchor="middle" font-family="Comfortaa, sans-serif" font-size="15" font-weight="400" fill="#303d37">${words.map((line, index) => `<tspan x="${tx}" dy="${index ? 20 : 0}">${escape(line)}</tspan>`).join('')}</text>`;
+      body += `<text x="${tx}" y="${ty}" text-anchor="middle" font-family="${escape(fontFamily)}" font-size="15" font-weight="400" fill="#303d37">${words.map((line, index) => `<tspan x="${tx}" dy="${index ? 20 : 0}">${escape(line)}</tspan>`).join('')}</text>`;
     });
     body += `<polygon points="${axes.map((axis, i) => point(i, axis.count).join(',')).join(' ')}" fill="${color}" fill-opacity=".18" stroke="${color}" stroke-width="2.5"/>`;
     axes.forEach((axis, i) => {
       const [x, y] = point(i, axis.count);
       body += `<circle cx="${x}" cy="${y}" r="3.5" fill="${color}"/>`;
     });
-    const description = axes.map(axis => `${axis.label}: ${axis.count} из 5`).join('; ');
+    const description = axes.map(axis => translate('{label}: {count} из 5', { label: translate(axis.label), count: axis.count })).join('; ');
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} 400" role="img" aria-label="${escape(description)}"><title>${escape(description)}</title>${body}</svg>`;
   }
 
@@ -113,10 +119,11 @@
       const item = element('li');
       item.append(element('h4', story.title), element('p', story.answer, 'result-answer'));
       const values = element('p', '', 'result-values');
-      values.append(element('strong', 'Ценности: '));
-      values.append(document.createTextNode(`${valueNames(story)}.`));
+      values.append(element('strong', 'Ценности:'));
+      values.append(document.createTextNode(` ${valueNames(story)}.`));
       item.append(values);
-      if (story.risks.length) item.append(element('p', `В этом действии отмечено: ${story.risks.join('; ').toLocaleLowerCase('ru')}.`, 'result-consequences'));
+      if (story.risks.length) item.append(element('p', t('В этом действии отмечено: {risks}.',
+        { risks: story.risks.map(value => t(value)).join('; ').toLocaleLowerCase(locale.lang) }), 'result-consequences'));
       list.append(item);
     });
     view.append(heading, list);
@@ -146,13 +153,14 @@
     if (!model) return;
     $('download-result').disabled = true;
     const report = model;
+    const translate = locale.translator();
+    const language = locale.lang;
     set($('download-status'), 'Готовим картинку…');
     try {
       await document.fonts.ready;
       const assets = await exportAssets();
       const fontData = assets.font;
-      const exportFont = new FontFace('FebruaryExport', `url(${fontData})`);
-      document.fonts.add(await exportFont.load());
+      const fonts = await window.FebruaryExportFonts.load(fontData, JSON.stringify([report, groups, language === 'zh' ? '中文' : '']));
       const canvas = document.createElement('canvas');
       canvas.width = 1800;
       canvas.height = 6000;
@@ -161,16 +169,12 @@
       ctx.fillStyle = '#293d32';
       let y = 95;
       function text(value, size = 28, width = 1610, x = 95) {
-        ctx.font = `${size}px FebruaryExport, sans-serif`;
+        value = translate(value);
+        ctx.font = `${size}px ${fonts.canvasFamily}`;
         ctx.fillStyle = '#293d32';
-        const words = window.FebruaryText.format(value).split(' ');
-        let line = '';
-        for (const word of words) {
-          if (line && ctx.measureText(line + ' ' + word).width > width) {
-            ctx.fillText(line, x, y); y += size * 1.6; line = word;
-          } else line += (line ? ' ' : '') + word;
+        for (const line of window.FebruaryText.wrap(value, line => ctx.measureText(line).width, width)) {
+          ctx.fillText(line, x, y); y += size * 1.6;
         }
-        if (line) { ctx.fillText(line, x, y); y += size * 1.6; }
       }
       text('НА МЕСТЕ ДРУГОГО · ПЯТЬ ИСТОРИЙ', 24);
       if (report.interior) {
@@ -196,7 +200,7 @@
         text(groups[i].title, 27, 790, x);
         const top = y + 12;
         const image = new Image();
-        const svg = radar(report.axes[i], groups[i].color).replace('<title>', `<style>@font-face{font-family:Comfortaa;src:url('${fontData}') format('truetype');font-weight:400}</style><title>`);
+        const svg = radar(report.axes[i], groups[i].color, 560, fonts.radarFamily, translate, language).replace('<title>', fonts.svgStyle + '<title>');
         await new Promise((resolve, reject) => { image.onload = resolve; image.onerror = reject; image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); });
         ctx.drawImage(image, x, top, 810, 579);
       }
@@ -206,9 +210,10 @@
       y += 25; text('Ваши решения', 38);
       report.stories.forEach((story, index) => {
         y += 28; text(`${index + 1}. ${story.title}`, 32);
-        text(`Ваш выбор: ${story.answer}`, 25);
-        text(`Ценности: ${valueNames(story)}.`, 24);
-        if (story.risks.length) text(`Отмеченные действия и риски: ${story.risks.join('; ')}.`, 24);
+        text(translate('Ваш выбор: {answer}', { answer: story.answer }), 25);
+        text(translate('Ценности: {values}.', { values: valueNames(story, translate, language) }), 24);
+        if (story.risks.length) text(translate('Отмеченные действия и риски: {risks}.',
+          { risks: story.risks.map(value => translate(value)).join('; ') }), 24);
       });
       if (y + 70 > canvas.height) throw new Error('Report exceeds export canvas');
       const cropped = document.createElement('canvas');
@@ -218,7 +223,7 @@
       if (!blob) throw new Error('PNG unavailable');
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
-      link.href = url; link.download = 'На-месте-другого-мои-решения.png';
+      link.href = url; link.download = translate('На-месте-другого-мои-решения.png');
       document.body.append(link); link.click(); link.remove();
       setTimeout(() => URL.revokeObjectURL(url), 60000);
       set($('download-status'), 'Картинка подготовлена. Если загрузка не началась, проверьте разрешение браузера на скачивание.');

@@ -72,6 +72,8 @@
         }
       }
       check(Array.from(home.querySelectorAll('.month-card')).every((a,i) => new URL(a.href).pathname === new URL(paths[i]).pathname), `Game destinations unchanged: ${language}`);
+      const february = home.querySelector('.month-card[href^="games/february/index.html"]');
+      check(february && new URL(february.href).searchParams.get('lang') === language, `February receives homepage language: ${language}`);
       for(const a of home.querySelectorAll('.month-card')) {
         const url=new URL(a.href);
         if(url.searchParams.has('lang')) check(url.searchParams.get('lang')===language, `Game receives homepage language: ${language}`);
