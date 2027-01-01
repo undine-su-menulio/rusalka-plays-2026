@@ -294,10 +294,15 @@
     const api = win[month[0].toUpperCase() + month.slice(1) + 'I18n'];
     const visible = element => element.getClientRects().length && win.getComputedStyle(element).visibility !== 'hidden';
     const untranslated = [];
+    // The live catch announcement deliberately includes the original word.
+    // Exempt only the exact fully localized template plus current learning aid,
+    // not arbitrary Cyrillic in the live region or elsewhere in the interface.
+    const vocabularyAnnouncement = month === 'november' ? LateMonthAdapter.vocabularyAnnouncement(doc,win) : null;
     const walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT); let node;
     while ((node = walker.nextNode())) {
       const element = node.parentElement;
       if (!visible(element) || element.closest('.languages,script,style,noscript,[translate="no"]')) continue;
+      if (month === 'november' && element.id === 'announcement' && node.textContent === vocabularyAnnouncement) continue;
       if (language !== 'ru' && /[А-Яа-яЁё]/.test(node.textContent)) untranslated.push(node.textContent.trim());
     }
     if (language !== 'ru') for (const element of doc.querySelectorAll('[aria-label],[title],[placeholder],[alt]')) {
@@ -314,6 +319,7 @@
       overflow, untranslated, missing: [...(api.missing || [])], errors: [...win.fixtureStats.errors],
       dialog: modal?.id || null, trust: doc.getElementById('trust')?.textContent};
     check(result.language === language, 'Fixture language');
+    if (['october','november','december'].includes(month)) LateMonthAdapter.inspect(month,doc,win,check);
     if (month === 'july') {
       const collator = new Intl.Collator(language,{sensitivity:'base'});
       for (const id of ['roster','places']) {
@@ -344,11 +350,13 @@
     check(!overflow && !untranslated.length && !result.missing.length && !result.errors.length, JSON.stringify(result));
     return result;
   }
+  let stopCapturePaint = () => {};
   async function show(month = 'march', view = 'menu', language = 'en', width = 1280, options = {}) {
+    stopCapturePaint();
     status.stage = 'load'; status.current = {month, view, language, width};
     frame.width = width; frame.height = width < 640 ? 844 : 900;
     const doc = await MemoryFrame.load(frame, `../games/${month}/index.html`, language,
-      {randomValue: 0, randomSeed: ['june','july'].includes(month) ? 2026 : undefined, clock: month === 'april', silentAudio: ['april','may','june','july'].includes(month), manualFrames: ['may','july'].includes(month)});
+      {randomValue: 0, randomSeed: ['june','july','october','november','december'].includes(month) ? 2026 : undefined, clock: month === 'april', silentAudio: ['april','may','june','july'].includes(month), manualMedia: ['october','november','december'].includes(month), manualFrames: ['may','july','october','november','december'].includes(month)});
     const win = frame.contentWindow;
     status.stage = 'fonts'; await doc.fonts.ready;
     status.stage = 'paint'; await painted(win);
@@ -358,6 +366,7 @@
     else if (month === 'may') await may(view, doc, win, options);
     else if (month === 'june') await june(view, doc, win, options);
     else if (month === 'july') await july(view, doc, win, options);
+    else if (['october','november','december'].includes(month)) await LateMonthAdapter.show(month,view,doc,win,check);
     else throw Error('Review adapter missing: ' + month);
     status.stage = 'images';
     await Promise.all([...doc.images].filter(image => image.getClientRects().length && image.getAttribute('src')).map(image => image.decode()));
@@ -368,12 +377,31 @@
     await Promise.all(doc.getAnimations().filter(animation =>
       Number.isFinite(animation.effect.getComputedTiming().endTime)
     ).map(animation => animation.finished.catch(() => {})));
-    if (options.bottom) {
+    if (options.section && month === 'july') {
+      const list = doc.getElementById(view === 'places' ? 'places' : 'roster');
+      check(list && list.children[options.section], 'July: requested visible list section');
+      list.children[options.section].scrollIntoView({block:'start'});
+    } else if (options.bottom) {
       const surface = doc.querySelector('dialog[open],#overlay:not([hidden]) .panel:not([hidden])') || doc.scrollingElement;
       surface.scrollTop = surface.scrollHeight;
     } else if (view !== 'validation') win.scrollTo(0, 0);
     window.scrollTo(0, 0);
     const result = inspect(month, view, language, width, doc, win);
+    if (options.capturePaint) {
+      check(typeof win.fixtureFrames?.repaint === 'function', 'Capture: same-clock repaint available');
+      // Screenshot scrollbar changes can resize/clear a canvas. Redraw through
+      // the original queued controller at the SAME clock, never advancing media,
+      // physics or scores. Native paint remains active in the manual-clock fixture.
+      let active = true;
+      stopCapturePaint = () => { active = false; };
+      const repaint = () => {
+        if (!active) return;
+        win.fixtureFrames.repaint();
+        win.fixtureFrames.paint(repaint);
+      };
+      win.fixtureFrames.paint(repaint);
+      await painted(win);
+    }
     status.stage = 'done'; status.result = result;
     return result;
   }
@@ -387,7 +415,7 @@
     status.matrix = {month, results, done: false, checks: 0};
     const assert = (ok, message) => { status.matrix.checks++; check(ok, message); };
     for (const width of [320, 390, 1280]) for (const language of ['ru','en','el','tr','zh']) {
-      for (const view of month === 'april'
+      for (const view of ['october','november','december'].includes(month) ? LateMonthAdapter.views(month) : month === 'april'
         ? ['menu','game','selected','blocked','hint','undo','no-moves','shuffle','pause','finish','overtime','finish-overtime']
         : month === 'may' ? ['menu','game','discovery','fall','pause','resume','home','ending','finish','replay']
         : month === 'june' ? ['menu','game','hint','loupe','found','pause','help','resume','restart','duplicate','level-finish','finish','replay']
@@ -396,14 +424,14 @@
         try {
           const result = await enqueue(month, view, language, width);
           const win = frame.contentWindow, doc = frame.contentDocument, api = win[month[0].toUpperCase() + month.slice(1) + 'I18n'];
-          const snapshot = () => JSON.stringify(month === 'july' ? {
+          const snapshot = () => JSON.stringify(['october','november','december'].includes(month) ? LateMonthAdapter.snapshot(doc,win) : month === 'july' ? {
             game: {...win.JulyGame.snapshot(),lang:undefined},
             screens: [...doc.querySelectorAll('#welcome-screen,#people-screen,#places-screen,#match-screen,#overlay,#pause-panel,#finish-panel')].map(element => [element.id,element.hidden,element.inert]),
             people: [...doc.querySelectorAll('#roster > button')].map(button => [button.dataset.index,button.dataset.role,button.getAttribute('aria-pressed')]).sort(),
             places: [...doc.querySelectorAll('#places > button')].map(button => [button.dataset.index,button.getAttribute('aria-pressed')]).sort(),
             roles: ['role-player','role-partner'].map(id => doc.getElementById(id).getAttribute('aria-pressed')),
             previews: ['player-preview','partner-preview'].map(id => doc.getElementById(id).getAttribute('src')),
-            results: ['time','hits','rally','result-hits','result-best','result-drops'].map(id => doc.getElementById(id).textContent),
+            results: ['time','hits','rally',...(!doc.getElementById('overlay').hidden && !doc.getElementById('finish-panel').hidden ? ['result-hits','result-best','result-drops'] : [])].map(id => doc.getElementById(id).textContent),
             music: [doc.getElementById('background-music').currentTime,doc.getElementById('background-music').volume,doc.getElementById('background-music').muted],
             memory: [...win.testMemory].filter(([key]) => !key.includes('language')),
           } : month === 'june' ? {
@@ -435,7 +463,7 @@
             pressed: [...doc.querySelectorAll('#actions button')].map(button => [button.dataset.action, button.disabled, button.getAttribute('aria-pressed')]),
             memory: [...win.testMemory].filter(([key]) => !key.includes('language'))});
           const saved = snapshot(), random = win.fixtureStats.random, writes = win.fixtureStats.writes.length;
-          const controls = [...doc.querySelectorAll('#actions button,.horse-option input,#horse-name,#board .tile,#canvas,#route > span,#background-music,#stage,dialog,.object-button,.item-card,#scene,#lens,#roster > button,#places > button,#court')];
+          const controls = [...doc.querySelectorAll('#actions button,.horse-option input,#horse-name,#board .tile,#canvas,#route > span,#background-music,#stage,dialog,.object-button,.item-card,#scene,#lens,#roster > button,#places > button,#court,.game button,.collected-card,#caught-words > li')];
           for (const next of ['en','el','tr','zh','ru']) {
             if (month === 'june' || month === 'july') doc.getElementById('lang-'+next).click();
             else api.setLanguage(next);
@@ -444,6 +472,13 @@
             assert(win.fixtureStats.random === random, `${view}: language does not draw randomness`);
             assert(controls.every(element => element.isConnected), `${view}: controls retained`);
             inspect(month, view, next, width, doc, win);
+            if (month === 'july' && ['ending','finish'].includes(view)) {
+              assert(doc.getElementById('match-announcement').textContent === api.t('finishAnnouncement', {
+                hits: doc.getElementById('result-hits').textContent,
+                best: doc.getElementById('result-best').textContent,
+              }), `${view}: finish announcement follows language`);
+            }
+            if (month === 'july' && view === 'replay') assert(doc.getElementById('match-announcement').textContent === '', 'Replay: old announcement cleared');
           }
           assert(win.fixtureStats.writes.slice(writes).every(key => key.includes('language')), 'Language switch: no game storage writes');
           results.push({...result, switched: true});

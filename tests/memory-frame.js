@@ -27,13 +27,33 @@ globalThis.MemoryFrame = Object.freeze({async load(frame, path, language = 'ru',
       window.fixtureClock=Object.freeze({advance:milliseconds=>{offset+=milliseconds}});
     }` : ''}
     ${options.silentAudio ? `HTMLMediaElement.prototype.play=function(){return Promise.resolve()};` : ''}
+    ${options.manualMedia ? `{
+      const records=new Map();let frozen=false;
+      const record=media=>{if(!records.has(media))records.set(media,{time:0,paused:true});return records.get(media)};
+      Object.defineProperties(HTMLMediaElement.prototype,{
+        currentTime:{configurable:true,get(){return record(this).time},set(value){record(this).time=Number(value)}},
+        paused:{configurable:true,get(){return record(this).paused}},
+        duration:{configurable:true,get(){return NaN}}
+      });
+      HTMLMediaElement.prototype.play=function(){record(this).paused=false;return Promise.resolve()};
+      HTMLMediaElement.prototype.pause=function(){record(this).paused=true};
+      window.fixtureMedia=Object.freeze({
+        advance:seconds=>{if(!frozen)for(const item of records.values())if(!item.paused)item.time+=seconds},
+        seek:seconds=>{for(const item of records.values())item.time=seconds},
+        freeze:value=>{frozen=!!value},
+        snapshot:()=>[...records].map(([media,item])=>({src:media.getAttribute('src'),time:item.time,paused:item.paused,volume:media.volume,muted:media.muted}))
+      });
+    }` : ''}
     ${options.manualFrames ? `{
       let clock=0,next=0; const queue=new Map(),paint=requestAnimationFrame.bind(window);
       window.requestAnimationFrame=callback=>{queue.set(++next,callback);return next};
       window.cancelAnimationFrame=id=>queue.delete(id);
-      window.fixtureFrames=Object.freeze({paint,advance:(seconds,step=1/120)=>{
+      window.fixtureFrames=Object.freeze({paint,repaint:()=>{
+        const work=[...queue.values()];queue.clear();for(const callback of work)callback(clock);
+      },advance:(seconds,step=1/120)=>{
         for(let elapsed=0;elapsed<seconds-1e-9;elapsed+=step){
-          clock+=Math.min(step,seconds-elapsed)*1000;
+           const delta=Math.min(step,seconds-elapsed);clock+=delta*1000;
+           window.fixtureMedia?.advance(delta);
           const work=[...queue.values()];queue.clear();for(const callback of work)callback(clock);
         }
       }});

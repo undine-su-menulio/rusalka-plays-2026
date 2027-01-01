@@ -14,6 +14,7 @@
   let target=null,last=0,accumulator=0,messageKey='',messageUntil=0,loadSerial=0;
   const ENDING_SECONDS=2.8;
   let ending=null;
+  let announcement=null;
   lang=GameLocale.initial('july');
   const t=(key,vars={})=>(window.JULY_I18N[lang][key]||key).replace(/\{(\w+)\}/g,(_,k)=>vars[k]??'');
   const name=p=>p[lang];
@@ -63,6 +64,7 @@
     document.querySelectorAll('[data-label]').forEach(el=>{el.setAttribute('aria-label',t(el.dataset.label));});
     $('fullscreen').title=t('fullscreen');$('pause').title=t('pause');
     renderSelection();if(model){matchLabels();hud();renderResults();draw();}
+    if(announcement)$('match-announcement').textContent=t(announcement.key,announcement.vars);
     if(state==='loading')$('start').textContent=t('loading');
     if(!$('load-error').hidden)$('load-error').textContent=t('loadError');
   }
@@ -121,7 +123,7 @@
     try{
       await Promise.all([people[player].id,people[partner].id,places[place].id,'ball'].map(id=>ready(asset(id))));
       if(serial!==loadSerial)return;
-      model=new Rally();state='playing';show('match');matchLabels();messageKey='serve';messageUntil=2;last=0;accumulator=0;
+      model=new Rally();announcement=null;$('match-announcement').textContent='';state='playing';show('match');matchLabels();messageKey='serve';messageUntil=2;last=0;accumulator=0;
       window.JulyMusic.start();
       hud();draw();$('court').focus({preventScroll:true});
       window.dispatchEvent(new Event('july-start'));
@@ -140,13 +142,16 @@
     $('finish-pair').textContent=`${name(people[player])} & ${name(people[partner])} · ${name(places[place])}`;
     $('result-hits').textContent=model.hits;$('result-best').textContent=model.best;$('result-drops').textContent=model.drops;
   }
+  function announce(key,vars){
+    announcement={key,vars};$('match-announcement').textContent=t(key,vars);
+  }
   function finish(){
     if(state!=='playing')return;
     state='ending';clearInput();last=0;accumulator=0;
     ending={elapsed:0,ball:{...model.ball}};
     $('match-screen').inert=true;
     hud();renderResults();
-    $('match-announcement').textContent=t('finishAnnouncement',{hits:model.hits,best:model.best});
+    announce('finishAnnouncement',{hits:model.hits,best:model.best});
     if(reducedMotion.matches)completeFinish();
   }
   function completeFinish(){
@@ -215,7 +220,7 @@
       while(accumulator>=1/120&&state==='playing'){
         model.step(1/120,{direction,target});accumulator-=1/120;
         if(model.event==='drop'){messageKey='newServe';messageUntil=model.elapsed+1.6;}
-        if(model.event==='hit'&&model.hits%5===0)$('match-announcement').textContent=t('scoreAnnouncement',{hits:model.hits,rally:model.streak});
+        if(model.event==='hit'&&model.hits%5===0)announce('scoreAnnouncement',{hits:model.hits,rally:model.streak});
         if(model.done)finish();
       }
       hud();draw();

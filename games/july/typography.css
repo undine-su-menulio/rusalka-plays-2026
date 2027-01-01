@@ -1,3 +1,5 @@
+.place span { overflow-wrap: anywhere; }
+
 /* Shared monthly scale (January / April / June), with an airy July palette.
    Kept local: July can be published independently of the other games. */
 .court-artwork::after {
